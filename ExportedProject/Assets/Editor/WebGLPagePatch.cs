@@ -17,6 +17,41 @@ public class WebGLPagePatch : IPostprocessBuildWithReport
 
     private const string Marker = "// WebGLPagePatch: adaptive render size";
 
+    private const string Anchor = "var container = document.querySelector(\"#unity-container\");";
+
+    private const string PointerLockMarker = "// WebGLPagePatch: pointer lock shim";
+
+    // Chrome rate-limits requestPointerLock and rejects requests made too soon after the previous one
+    // (switching in and out of the window, or clicking the canvas twice quickly). Unity 2020 does not
+    // handle that rejection: it reaches the JS error handler and shows the fatal "An error occurred
+    // running the Unity content on this page" overlay, which stops the game. Debounce the request and
+    // swallow the rejection, so losing pointer lock is just a lost nicety and never a crash.
+    private const string PointerLockSnippet =
+@"      " + PointerLockMarker + @"
+      // Chrome rate-limits requestPointerLock and rejects requests made too soon after the last one.
+      // Unity 2020 does not handle that rejection and escalates it to a fatal ""error occurred
+      // running the Unity content"" overlay, so the request is debounced and made non-fatal here.
+      (function () {
+        var proto = window.Element && Element.prototype;
+        if (!proto || !proto.requestPointerLock) return;
+        var original = proto.requestPointerLock, last = 0;
+        proto.requestPointerLock = function () {
+          if (document.pointerLockElement === this) return Promise.resolve();
+          var now = performance.now();
+          if (now - last < 1200) return Promise.resolve();
+          last = now;
+          try {
+            var result = original.apply(this, arguments);
+            if (result && typeof result.catch === 'function') result.catch(function () { });
+            return result;
+          } catch (e) {
+            return Promise.resolve();
+          }
+        };
+      })();
+
+";
+
     private const string Snippet =
 @"      " + Marker + @"
       var csNative = window.devicePixelRatio || 1;
@@ -83,7 +118,17 @@ public class WebGLPagePatch : IPostprocessBuildWithReport
         string index = Path.Combine(report.summary.outputPath, "index.html");
         if (!File.Exists(index)) return;
         string html = File.ReadAllText(index).Replace("\r\n", "\n");
-        if (html.Contains(Marker)) return;
+        if (html.Contains(Marker))
+        {
+            // Patched by an earlier run: only make sure the pointer-lock shim is there as well.
+            if (!html.Contains(PointerLockMarker) && html.Contains(Anchor))
+            {
+                html = html.Replace(Anchor, PointerLockSnippet + Anchor);
+                File.WriteAllText(index, html);
+                Debug.Log("WebGLPagePatch: pointer lock shim added to " + index);
+            }
+            return;
+        }
 
         const string mobileCheck = "      if (/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)) {";
         const string thenLine = "        }).then((unityInstance) => {\n";
@@ -107,6 +152,7 @@ public class WebGLPagePatch : IPostprocessBuildWithReport
         html = html.Replace("canvas.style.height = \"600px\";", "canvas.style.height = \"100%\";");
         html = html.Replace("          loadingBar.style.display = \"none\";\n",
             "          loadingBar.style.display = \"none\";\n          fullscreenButton.style.display = \"flex\";\n");
+        html = html.Replace(Anchor, PointerLockSnippet + Anchor);
         File.WriteAllText(index, html);
         Debug.Log("WebGLPagePatch: adaptive render size added to " + index);
     }
