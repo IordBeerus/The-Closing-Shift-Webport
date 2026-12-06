@@ -1,8 +1,8 @@
-// After a WebGL build, patches index.html:
+﻿// After a WebGL build, patches index.html:
 //  - The game fills the whole browser window (no page around it); the custom fullscreen button sits in the corner.
-//  - Adaptive render size: starts at a pixel budget (default 650,000 px, override with ?pixels=N), then
-//    lowers the resolution below 42 FPS and raises it (up to the screen's real pixel density) above 56 FPS.
-//    Starts again from the budget whenever the window size changes or fullscreen is toggled.
+//  - Fixed render size: the scale is chosen once from a pixel budget (default 650,000 px, override with
+//    ?pixels=N) and then left alone. It must not be changed while the game runs: doing so makes the engine
+//    recreate its offscreen framebuffer, which shows up as a black frame plus a hitch.
 //  - Custom loading bar, no Unity logo/footer/title bar, and the tab title/icon of the game.
 using System.IO;
 using System.Text.RegularExpressions;
@@ -15,7 +15,7 @@ public class WebGLPagePatch : IPostprocessBuildWithReport
 {
     public int callbackOrder { get { return 100; } }
 
-    private const string Marker = "// WebGLPagePatch: adaptive render size";
+    private const string Marker = "// WebGLPagePatch: fixed render size";
 
     private const string Anchor = "var container = document.querySelector(\"#unity-container\");";
 
@@ -52,36 +52,23 @@ public class WebGLPagePatch : IPostprocessBuildWithReport
 
 ";
 
+    // The scale is applied exactly once. Changing Module.devicePixelRatio while the game runs makes the
+    // engine recreate its offscreen framebuffer ("Recreating Offscreen FBO"), which shows up as a black
+    // frame plus a hitch; the old version re-applied it from a 1 s interval whenever the frame rate
+    // crossed 42/56 FPS, so the game flashed black and stuttered again and again. Setting it once, right
+    // after the engine starts (before the first visible frame), avoids all of that.
     private const string Snippet =
 @"      " + Marker + @"
       var csNative = window.devicePixelRatio || 1;
       var csPixelBudget = 650000;
       (function () { var m = /[?&]pixels=(\d+)/.exec(location.search); if (m) csPixelBudget = parseInt(m[1], 10); })();
-      var csScale = csNative, csKey = """", csLow = 0, csHigh = 0, csFrames = 0, csLast = performance.now();
       function csBudgetScale(w, h) { return Math.min(csNative, Math.sqrt(csPixelBudget / Math.max(1, w * h))); }
-      config.devicePixelRatio = csBudgetScale(window.innerWidth, window.innerHeight);
+      var csScale = csBudgetScale(window.innerWidth, window.innerHeight);
+      config.devicePixelRatio = csScale;
       function csApply() {
         var inst = window.closingShiftInstance;
         if (inst && inst.Module) inst.Module.devicePixelRatio = csScale;
       }
-      function csCountFrame() { csFrames++; requestAnimationFrame(csCountFrame); }
-      requestAnimationFrame(csCountFrame);
-      setInterval(function () {
-        var now = performance.now(), fps = csFrames * 1000 / (now - csLast);
-        csFrames = 0; csLast = now;
-        if (document.hidden || !window.closingShiftInstance) return;
-        var w = canvas.clientWidth || window.innerWidth, h = canvas.clientHeight || window.innerHeight, key = w + ""x"" + h;
-        if (key !== csKey) { // first run, window resized, or fullscreen toggled: start again from the pixel budget
-          csKey = key; csLow = 0; csHigh = 0;
-          csScale = csBudgetScale(w, h);
-          csApply();
-          return;
-        }
-        if (fps < 10) return; // loading hitch, not a steady frame rate
-        if (fps < 42) { csLow++; csHigh = 0; } else if (fps > 56) { csHigh++; csLow = 0; } else { csLow = 0; csHigh = 0; }
-        if (csLow >= 2 && csScale > 0.6) { csScale = Math.max(0.6, csScale * 0.9); csLow = 0; csApply(); }
-        else if (csHigh >= 3 && csScale < csNative) { csScale = Math.min(csNative, csScale * 1.05); csHigh = 0; csApply(); }
-      }, 1000);
 
 ";
 
