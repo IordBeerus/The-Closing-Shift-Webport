@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 18a56f8cf61169ada17d045b46e30643, type: 3}
+  m_Name: MKGlowResources
+  m_EditorClassIdentifier:
+  _lensSurfaceDirtTextureDefault: {fileID: 2800000, guid: db474bb63d6132445b49acb2ef92b597, type: 3}
+  _lensSurfaceDiffractionTextureDefault: {fileID: 2800000, guid: 682dbd0a722e4044584fffc203cd6e2e, type: 3}
+  _lensFlareColorRampDefault: {fileID: 2800000, guid: 9fdfdac01180acf40b203cf86db6ef26, type: 3}
+  _selectiveRenderShader: {fileID: 4800000, guid: 964d42a14b21e1a4289155efc5433590, type: 3}
+  _sm20Shader: {fileID: 4800000, guid: f5a2f4c875cfc1a4aa923b197878b27b, type: 3}
+  _sm25Shader: {fileID: 4800000, guid: 8ba29fcf265f74747b04758e488ff920, type: 3}
+  _sm30Shader: {fileID: 4800000, guid: 01e757c34a56f8f4fa9c2fd596b11f6c, type: 3}
+  _sm35Shader: {fileID: 4800000, guid: 5553213c8fd01f44ba35bb6465990b21, type: 3}
+  _sm40Shader: {fileID: 4800000, guid: 9c225bb521b6e2a4d98a8659d783c5f5, type: 3}
+  _sm40GeometryShader: {fileID: 0}
+  _computeShader: {fileID: 0}
+  _computeShaderGles: {fileID: 0}

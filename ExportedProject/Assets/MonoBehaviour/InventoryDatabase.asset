@@ -1,0 +1,1173 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 464fd446bb552d7fe666cfa9950f114c, type: 3}
+  m_Name: InventoryDatabase
+  m_EditorClassIdentifier:
+  ItemDatabase:
+  - Title: Apple
+    ID: 0
+    Description: An apple is a sweet, edible fruit which can heal 5HP, when you eat it.
+    itemType: 1
+    itemSprite: {fileID: 21300000, guid: 36f50d30c41ba6c49aaef42c7403261a, type: 2}
+    dropObject: {fileID: 1709254077376921, guid: 15f9863ce70c1fe4bac6b78a380d0b2d, type: 2}
+    packDropObject: {fileID: 1709254077376921, guid: 3e0516651a7c1124db2106f2266295e4, type: 2}
+    itemToggles:
+      isStackable: 1
+      isUsable: 1
+      isCombinable: 0
+      isDroppable: 1
+      canInspect: 0
+      canBindShortcut: 1
+      CombineGetItem: 0
+      CombineNoRemove: 0
+      CombineGetSwItem: 0
+      UseItemSwitcher: 0
+    itemSounds:
+      useSound: {fileID: 8300000, guid: 1138a10183a8fa5479e1e09f4c88a44d, type: 3}
+      combineSound: {fileID: 0}
+      soundVolume: 1
+    itemSettings:
+      maxItemCount: 0
+      useSwitcherID: -1
+      healAmount: 5
+    combineSettings: []
+  - Title: Banana
+    ID: 1
+    Description: A banana is an edible fruit which can heal 10HP, when you eat it.
+    itemType: 1
+    itemSprite: {fileID: 21300000, guid: 6dadc51a09d4a0a48afb800b00289232, type: 2}
+    dropObject: {fileID: 1709254077376921, guid: 6be9b8f8162b5364691a1028f1770e0c, type: 2}
+    packDropObject: {fileID: 1709254077376921, guid: 3e0516651a7c1124db2106f2266295e4, type: 2}
+    itemToggles:
+      isStackable: 1
+      isUsable: 1
+      isCombinable: 0
+      isDroppable: 1
+      canInspect: 0
+      canBindShortcut: 1
+      CombineGetItem: 0
+      CombineNoRemove: 0
+      CombineGetSwItem: 0
+      UseItemSwitcher: 0
+    itemSounds:
+      useSound: {fileID: 8300000, guid: b9bd99cd964009440a58a50056f7ac99, type: 3}
+      combineSound: {fileID: 0}
+      soundVolume: 1
+    itemSettings:
+      maxItemCount: 0
+      useSwitcherID: -1
+      healAmount: 10
+    combineSettings: []
+  - Title: Pear
+    ID: 2
+    Description: A sweet fruit, usually with a green skin and a lot of juice, that has a round base and is slightly pointed towards the stem. It can heal 15HP, when you eat it.
+    itemType: 1
+    itemSprite: {fileID: 21300000, guid: 629f971bdc6c2dc4ba66f62aa92bacff, type: 2}
+    dropObject: {fileID: 1709254077376921, guid: e357f930f901f104d8134e29707a6967, type: 2}
+    packDropObject: {fileID: 1709254077376921, guid: 3e0516651a7c1124db2106f2266295e4, type: 2}
+    itemToggles:
+      isStackable: 1
+      isUsable: 1
+      isCombinable: 0
+      isDroppable: 1
+      canInspect: 0
+      canBindShortcut: 1
+      CombineGetItem: 0
+      CombineNoRemove: 0
+      CombineGetSwItem: 0
+      UseItemSwitcher: 0
+    itemSounds:
+      useSound: {fileID: 8300000, guid: b9bd99cd964009440a58a50056f7ac99, type: 3}
+      combineSound: {fileID: 0}
+      soundVolume: 1
+    itemSettings:
+      maxItemCount: 0
+      useSwitcherID: -1
+      healAmount: 15
+    combineSettings: []
+  - Title: Pashtet Conserve
+    ID: 3
+    Description: Conserve filled with pashtet which can heal 15HP, when you eat it.
+    itemType: 1
+    itemSprite: {fileID: 21300000, guid: 964edd54baf58594eb0bb7463eeea1c7, type: 2}
+    dropObject: {fileID: 1709254077376921, guid: 853cd0f7507dc254ebfe564ae888d4ba, type: 2}
+    packDropObject: {fileID: 1709254077376921, guid: 3e0516651a7c1124db2106f2266295e4, type: 2}
+    itemToggles:
+      isStackable: 1
+      isUsable: 1
+      isCombinable: 0
+      isDroppable: 1
+      canInspect: 0
+      canBindShortcut: 1
+      CombineGetItem: 0
+      CombineNoRemove: 0
+      CombineGetSwItem: 0
+      UseItemSwitcher: 0
+    itemSounds:
+      useSound: {fileID: 8300000, guid: b9bd99cd964009440a58a50056f7ac99, type: 3}
+      combineSound: {fileID: 0}
+      soundVolume: 1
+    itemSettings:
+      maxItemCount: 0
+      useSwitcherID: -1
+      healAmount: 15
+    combineSettings: []
+  - Title: Fish Conserve
+    ID: 4
+    Description: Conserve filled with fish fillets which can heal 15HP, when you eat it.
+    itemType: 1
+    itemSprite: {fileID: 21300000, guid: 3f169b4d4cd99834eabd5bd11b512bd1, type: 2}
+    dropObject: {fileID: 1709254077376921, guid: 56004bf45da3c264e97f668fe8753c33, type: 2}
+    packDropObject: {fileID: 1709254077376921, guid: 3e0516651a7c1124db2106f2266295e4, type: 2}
+    itemToggles:
+      isStackable: 1
+      isUsable: 1
+      isCombinable: 0
+      isDroppable: 1
+      canInspect: 0
+      canBindShortcut: 1
+      CombineGetItem: 0
+      CombineNoRemove: 0
+      CombineGetSwItem: 0
+      UseItemSwitcher: 0
+    itemSounds:
+      useSound: {fileID: 8300000, guid: b9bd99cd964009440a58a50056f7ac99, type: 3}
+      combineSound: {fileID: 0}
+      soundVolume: 1
+    itemSettings:
+      maxItemCount: 0
+      useSwitcherID: -1
+      healAmount: 15
+    combineSettings: []
+  - Title: Fish Can
+    ID: 5
+    Description: Can filled with fish which can heal 20HP, when you eat it.
+    itemType: 1
+    itemSprite: {fileID: 21300000, guid: 2cfe5dbb813ed77498b5a852a00959fb, type: 2}
+    dropObject: {fileID: 1709254077376921, guid: 4f40052e02fd21d4194cb267046e5457, type: 2}
+    packDropObject: {fileID: 1709254077376921, guid: 740dbcd5db708794780fe37cc2d23caa, type: 2}
+    itemToggles:
+      isStackable: 1
+      isUsable: 1
+      isCombinable: 0
+      isDroppable: 1
+      canInspect: 0
+      canBindShortcut: 1
+      CombineGetItem: 0
+      CombineNoRemove: 0
+      CombineGetSwItem: 0
+      UseItemSwitcher: 0
+    itemSounds:
+      useSound: {fileID: 8300000, guid: 245e03a7f6896bc4d88e89aa90634571, type: 3}
+      combineSound: {fileID: 0}
+      soundVolume: 1
+    itemSettings:
+      maxItemCount: 0
+      useSwitcherID: -1
+      healAmount: 20
+    combineSettings: []
+  - Title: Cola Drink
+    ID: 6
+    Description: Carbonated soft drink which can heal 10HP, when you drink it.
+    itemType: 1
+    itemSprite: {fileID: 21300000, guid: d6446ad243c016a4183193213ff7d689, type: 2}
+    dropObject: {fileID: 1709254077376921, guid: ffc4db1cc34e9d44889b9b9edb0049c3, type: 2}
+    packDropObject: {fileID: 1709254077376921, guid: 3e0516651a7c1124db2106f2266295e4, type: 2}
+    itemToggles:
+      isStackable: 1
+      isUsable: 1
+      isCombinable: 0
+      isDroppable: 1
+      canInspect: 0
+      canBindShortcut: 1
+      CombineGetItem: 0
+      CombineNoRemove: 0
+      CombineGetSwItem: 0
+      UseItemSwitcher: 0
+    itemSounds:
+      useSound: {fileID: 8300000, guid: bceb81182f82ab343bec61ef7199b451, type: 3}
+      combineSound: {fileID: 0}
+      soundVolume: 1
+    itemSettings:
+      maxItemCount: 0
+      useSwitcherID: -1
+      healAmount: 10
+    combineSettings: []
+  - Title: Energy Drink
+    ID: 7
+    Description: An energy drink is a type of drink containing sugar and stimulant compounds, usually caffeine which can heal 15HP, when you drink it.
+    itemType: 1
+    itemSprite: {fileID: 21300000, guid: 5a19b70362005cd45b1e45118736d9a0, type: 2}
+    dropObject: {fileID: 1709254077376921, guid: 61ea8120fa7099d4c8409a60e4949d26, type: 2}
+    packDropObject: {fileID: 1709254077376921, guid: 3e0516651a7c1124db2106f2266295e4, type: 2}
+    itemToggles:
+      isStackable: 1
+      isUsable: 1
+      isCombinable: 0
+      isDroppable: 1
+      canInspect: 0
+      canBindShortcut: 1
+      CombineGetItem: 0
+      CombineNoRemove: 0
+      CombineGetSwItem: 0
+      UseItemSwitcher: 0
+    itemSounds:
+      useSound: {fileID: 8300000, guid: bceb81182f82ab343bec61ef7199b451, type: 3}
+      combineSound: {fileID: 0}
+      soundVolume: 1
+    itemSettings:
+      maxItemCount: 0
+      useSwitcherID: -1
+      healAmount: 15
+    combineSettings: []
+  - Title: Water
+    ID: 8
+    Description: Pure Water which heals 5HP, when you drink it.
+    itemType: 1
+    itemSprite: {fileID: 21300000, guid: 156bc4a9e77c2d642a5f6c95b8b0aee3, type: 2}
+    dropObject: {fileID: 1709254077376921, guid: d20168eb8d40cbe4da695ed2b8efe49d, type: 2}
+    packDropObject: {fileID: 1709254077376921, guid: 3e0516651a7c1124db2106f2266295e4, type: 2}
+    itemToggles:
+      isStackable: 1
+      isUsable: 1
+      isCombinable: 0
+      isDroppable: 1
+      canInspect: 0
+      canBindShortcut: 1
+      CombineGetItem: 0
+      CombineNoRemove: 0
+      CombineGetSwItem: 0
+      UseItemSwitcher: 0
+    itemSounds:
+      useSound: {fileID: 8300000, guid: 3fa991e9c9bb0844a873fefdb096e173, type: 3}
+      combineSound: {fileID: 0}
+      soundVolume: 1
+    itemSettings:
+      maxItemCount: 0
+      useSwitcherID: -1
+      healAmount: 5
+    combineSettings: []
+  - Title: Med Kit
+    ID: 9
+    Description: Med Kit is an equipment that is used to give medical treatment, it heals 50HP.
+    itemType: 1
+    itemSprite: {fileID: 21300000, guid: 9c15409772d8eff4d87ca564fa18762f, type: 2}
+    dropObject: {fileID: 1709254077376921, guid: aea0750caa1a13c49b08af7135fc8857, type: 2}
+    packDropObject: {fileID: 1709254077376921, guid: 3e0516651a7c1124db2106f2266295e4, type: 2}
+    itemToggles:
+      isStackable: 1
+      isUsable: 1
+      isCombinable: 0
+      isDroppable: 1
+      canInspect: 0
+      canBindShortcut: 1
+      CombineGetItem: 0
+      CombineNoRemove: 0
+      CombineGetSwItem: 0
+      UseItemSwitcher: 0
+    itemSounds:
+      useSound: {fileID: 0}
+      combineSound: {fileID: 0}
+      soundVolume: 1
+    itemSettings:
+      maxItemCount: 4
+      useSwitcherID: -1
+      healAmount: 50
+    combineSettings: []
+  - Title: First AID KIT
+    ID: 10
+    Description: First AID KIT is an equipment that is used to give medical treatment, it fully heals your wounds.
+    itemType: 1
+    itemSprite: {fileID: 21300000, guid: 94586ee227183b045a82a1963096f194, type: 2}
+    dropObject: {fileID: 1709254077376921, guid: aed341b5b993c6942a30c2f2ba97e1a5, type: 2}
+    packDropObject: {fileID: 1709254077376921, guid: 3e0516651a7c1124db2106f2266295e4, type: 2}
+    itemToggles:
+      isStackable: 1
+      isUsable: 1
+      isCombinable: 0
+      isDroppable: 1
+      canInspect: 0
+      canBindShortcut: 1
+      CombineGetItem: 0
+      CombineNoRemove: 0
+      CombineGetSwItem: 0
+      UseItemSwitcher: 0
+    itemSounds:
+      useSound: {fileID: 0}
+      combineSound: {fileID: 0}
+      soundVolume: 1
+    itemSettings:
+      maxItemCount: 2
+      useSwitcherID: -1
+      healAmount: 100
+    combineSettings: []
+  - Title: Blood Bag
+    ID: 11
+    Description: Plastic Blood Bag containing 0.7 liters of blood which can be used for transfusion that can heal 35HP.
+    itemType: 1
+    itemSprite: {fileID: 21300000, guid: 04231cca4a9d2f24fadd39ea087e93bc, type: 2}
+    dropObject: {fileID: 1709254077376921, guid: 102a9b0f7b8442e4198952d2ef2268ce, type: 2}
+    packDropObject: {fileID: 1709254077376921, guid: 3e0516651a7c1124db2106f2266295e4, type: 2}
+    itemToggles:
+      isStackable: 1
+      isUsable: 1
+      isCombinable: 0
+      isDroppable: 1
+      canInspect: 1
+      canBindShortcut: 1
+      CombineGetItem: 0
+      CombineNoRemove: 0
+      CombineGetSwItem: 0
+      UseItemSwitcher: 0
+    itemSounds:
+      useSound: {fileID: 0}
+      combineSound: {fileID: 0}
+      soundVolume: 1
+    itemSettings:
+      maxItemCount: 5
+      useSwitcherID: -1
+      healAmount: 35
+    combineSettings: []
+  - Title: Gauze
+    ID: 12
+    Description: A thin, translucent fabric with a loose open weave which can stop bleeding and heal 15HP.
+    itemType: 1
+    itemSprite: {fileID: 21300000, guid: 27bbc6b4ed012f940a09dfe8b7c77fd3, type: 2}
+    dropObject: {fileID: 1709254077376921, guid: b15e2b7f2b9a57f4fa5e2b6805df4a07, type: 2}
+    packDropObject: {fileID: 1709254077376921, guid: ed06a25492df5c74eb1d3313782390ea, type: 2}
+    itemToggles:
+      isStackable: 1
+      isUsable: 1
+      isCombinable: 0
+      isDroppable: 1
+      canInspect: 0
+      canBindShortcut: 1
+      CombineGetItem: 0
+      CombineNoRemove: 0
+      CombineGetSwItem: 0
+      UseItemSwitcher: 0
+    itemSounds:
+      useSound: {fileID: 0}
+      combineSound: {fileID: 0}
+      soundVolume: 1
+    itemSettings:
+      maxItemCount: 0
+      useSwitcherID: -1
+      healAmount: 15
+    combineSettings: []
+  - Title: Hydrocodone Pills
+    ID: 13
+    Description: A Hydrocodone Pills used to treat moderate to severe pain and cough, it can heal 25HP.
+    itemType: 1
+    itemSprite: {fileID: 21300000, guid: 02b65326ee24d724f89315f009a70b8b, type: 2}
+    dropObject: {fileID: 1709254077376921, guid: 5653f058bd7598f4ab517da7ac85283f, type: 2}
+    packDropObject: {fileID: 1709254077376921, guid: 3e0516651a7c1124db2106f2266295e4, type: 2}
+    itemToggles:
+      isStackable: 1
+      isUsable: 1
+      isCombinable: 0
+      isDroppable: 1
+      canInspect: 0
+      canBindShortcut: 1
+      CombineGetItem: 0
+      CombineNoRemove: 0
+      CombineGetSwItem: 0
+      UseItemSwitcher: 0
+    itemSounds:
+      useSound: {fileID: 8300000, guid: b9bd99cd964009440a58a50056f7ac99, type: 3}
+      combineSound: {fileID: 0}
+      soundVolume: 1
+    itemSettings:
+      maxItemCount: 0
+      useSwitcherID: -1
+      healAmount: 25
+    combineSettings: []
+  - Title: Hydromorphone Pills
+    ID: 14
+    Description: A Hydromorphone Pills used to help relieve moderate to severe pain. It heals 20HP.
+    itemType: 1
+    itemSprite: {fileID: 21300000, guid: c9d996bc1aae4a644ac7a2e227ee0436, type: 2}
+    dropObject: {fileID: 1709254077376921, guid: f8843a2602f0b1e4893f283302803cc5, type: 2}
+    packDropObject: {fileID: 1709254077376921, guid: 3e0516651a7c1124db2106f2266295e4, type: 2}
+    itemToggles:
+      isStackable: 1
+      isUsable: 1
+      isCombinable: 0
+      isDroppable: 1
+      canInspect: 0
+      canBindShortcut: 1
+      CombineGetItem: 0
+      CombineNoRemove: 0
+      CombineGetSwItem: 0
+      UseItemSwitcher: 0
+    itemSounds:
+      useSound: {fileID: 8300000, guid: b9bd99cd964009440a58a50056f7ac99, type: 3}
+      combineSound: {fileID: 0}
+      soundVolume: 1
+    itemSettings:
+      maxItemCount: 0
+      useSwitcherID: -1
+      healAmount: 20
+    combineSettings: []
+  - Title: Herb
+    ID: 15
+    Description: "A plant containing phytochemicals that help heal small wounds.\r\nIt heals 15HP, but you can make a herbal medicine by combining with oil."
+    itemType: 1
+    itemSprite: {fileID: 21300000, guid: 131409ec93fab9746a10190b4c122b49, type: 2}
+    dropObject: {fileID: 1709254077376921, guid: 18ab94ffbbbadb748b382647c3a77f73, type: 2}
+    packDropObject: {fileID: 1709254077376921, guid: 3e0516651a7c1124db2106f2266295e4, type: 2}
+    itemToggles:
+      isStackable: 1
+      isUsable: 1
+      isCombinable: 1
+      isDroppable: 1
+      canInspect: 0
+      canBindShortcut: 1
+      CombineGetItem: 1
+      CombineNoRemove: 0
+      CombineGetSwItem: 0
+      UseItemSwitcher: 0
+    itemSounds:
+      useSound: {fileID: 8300000, guid: b9bd99cd964009440a58a50056f7ac99, type: 3}
+      combineSound: {fileID: 0}
+      soundVolume: 1
+    itemSettings:
+      maxItemCount: 0
+      useSwitcherID: -1
+      healAmount: 15
+    combineSettings:
+    - combineWithID: 16
+      resultCombineID: 17
+      combineSwitcherID: 0
+  - Title: Oil
+    ID: 16
+    Description: Oil used to combine with herb to make a Herbal Medicine.
+    itemType: 0
+    itemSprite: {fileID: 21300000, guid: d4064dcf1a94e4d4f8fc7c348a81a279, type: 2}
+    dropObject: {fileID: 1709254077376921, guid: d6e2970e2b420994c830f4e2cee9d7b2, type: 2}
+    packDropObject: {fileID: 1709254077376921, guid: 3e0516651a7c1124db2106f2266295e4, type: 2}
+    itemToggles:
+      isStackable: 1
+      isUsable: 0
+      isCombinable: 1
+      isDroppable: 1
+      canInspect: 0
+      canBindShortcut: 0
+      CombineGetItem: 1
+      CombineNoRemove: 0
+      CombineGetSwItem: 0
+      UseItemSwitcher: 0
+    itemSounds:
+      useSound: {fileID: 0}
+      combineSound: {fileID: 0}
+      soundVolume: 1
+    itemSettings:
+      maxItemCount: 0
+      useSwitcherID: -1
+      healAmount: 0
+    combineSettings:
+    - combineWithID: 15
+      resultCombineID: 17
+      combineSwitcherID: 0
+  - Title: Herbal Medicine
+    ID: 17
+    Description: Herbal Medicine mixed with Oil which is used to heal wounds and treat with pain. It heals 50HP.
+    itemType: 1
+    itemSprite: {fileID: 21300000, guid: 6cda00d5fa9fc9f4292a7a8cebb34355, type: 2}
+    dropObject: {fileID: 0}
+    packDropObject: {fileID: 0}
+    itemToggles:
+      isStackable: 1
+      isUsable: 1
+      isCombinable: 0
+      isDroppable: 0
+      canInspect: 0
+      canBindShortcut: 1
+      CombineGetItem: 0
+      CombineNoRemove: 0
+      CombineGetSwItem: 0
+      UseItemSwitcher: 0
+    itemSounds:
+      useSound: {fileID: 8300000, guid: b9bd99cd964009440a58a50056f7ac99, type: 3}
+      combineSound: {fileID: 0}
+      soundVolume: 1
+    itemSettings:
+      maxItemCount: 0
+      useSwitcherID: -1
+      healAmount: 50
+    combineSettings: []
+  - Title: Medicine
+    ID: 18
+    Description: Healing disinfection medicine which can be used to heal 40HP.
+    itemType: 1
+    itemSprite: {fileID: 21300000, guid: bece6925b9af1cd43bb816db5ed50187, type: 2}
+    dropObject: {fileID: 1709254077376921, guid: 807d6349affe771438ac4b543d3ac4bb, type: 2}
+    packDropObject: {fileID: 1709254077376921, guid: 3e0516651a7c1124db2106f2266295e4, type: 2}
+    itemToggles:
+      isStackable: 1
+      isUsable: 1
+      isCombinable: 0
+      isDroppable: 1
+      canInspect: 0
+      canBindShortcut: 1
+      CombineGetItem: 0
+      CombineNoRemove: 0
+      CombineGetSwItem: 0
+      UseItemSwitcher: 0
+    itemSounds:
+      useSound: {fileID: 0}
+      combineSound: {fileID: 0}
+      soundVolume: 1
+    itemSettings:
+      maxItemCount: 0
+      useSwitcherID: -1
+      healAmount: 40
+    combineSettings:
+    - combineWithID: 19
+      resultCombineID: 20
+      combineSwitcherID: 0
+  - Title: Empty Syringe
+    ID: 19
+    Description: Empty Syringe, which can be combined with medicine to create healing syringe.
+    itemType: 0
+    itemSprite: {fileID: 21300000, guid: 639d123419d23cb46baf4505997a6a08, type: 2}
+    dropObject: {fileID: 1709254077376921, guid: 3157c4243e420364490f42d2e2caece8, type: 2}
+    packDropObject: {fileID: 1709254077376921, guid: ed06a25492df5c74eb1d3313782390ea, type: 2}
+    itemToggles:
+      isStackable: 1
+      isUsable: 0
+      isCombinable: 1
+      isDroppable: 1
+      canInspect: 0
+      canBindShortcut: 0
+      CombineGetItem: 1
+      CombineNoRemove: 0
+      CombineGetSwItem: 0
+      UseItemSwitcher: 0
+    itemSounds:
+      useSound: {fileID: 0}
+      combineSound: {fileID: 0}
+      soundVolume: 1
+    itemSettings:
+      maxItemCount: 0
+      useSwitcherID: -1
+      healAmount: 0
+    combineSettings:
+    - combineWithID: 18
+      resultCombineID: 20
+      combineSwitcherID: 0
+  - Title: Healing Syringe
+    ID: 20
+    Description: Healing Syringe, which contains healing medicine that can be used to heal 60HP.
+    itemType: 1
+    itemSprite: {fileID: 21300000, guid: 4c8dc4c351b15ac478cd95d752c51a59, type: 2}
+    dropObject: {fileID: 0}
+    packDropObject: {fileID: 0}
+    itemToggles:
+      isStackable: 1
+      isUsable: 1
+      isCombinable: 0
+      isDroppable: 0
+      canInspect: 0
+      canBindShortcut: 1
+      CombineGetItem: 0
+      CombineNoRemove: 0
+      CombineGetSwItem: 0
+      UseItemSwitcher: 0
+    itemSounds:
+      useSound: {fileID: 8300000, guid: dbd909c2b3d85d94a92a0b2f04db22b6, type: 3}
+      combineSound: {fileID: 0}
+      soundVolume: 0.5
+    itemSettings:
+      maxItemCount: 0
+      useSwitcherID: -1
+      healAmount: 60
+    combineSettings: []
+  - Title: Battery
+    ID: 21
+    Description: Battery which can be used to power electric items.
+    itemType: 2
+    itemSprite: {fileID: 21300000, guid: efbd9495d86ad8a4e8114b8ff4c480af, type: 2}
+    dropObject: {fileID: 1709254077376921, guid: 3b560e0316cf9d24d8e28370e4525edb, type: 2}
+    packDropObject: {fileID: 1709254077376921, guid: ed06a25492df5c74eb1d3313782390ea, type: 2}
+    itemToggles:
+      isStackable: 1
+      isUsable: 0
+      isCombinable: 1
+      isDroppable: 1
+      canInspect: 0
+      canBindShortcut: 0
+      CombineGetItem: 0
+      CombineNoRemove: 0
+      CombineGetSwItem: 0
+      UseItemSwitcher: 0
+    itemSounds:
+      useSound: {fileID: 0}
+      combineSound: {fileID: 0}
+      soundVolume: 1
+    itemSettings:
+      maxItemCount: 5
+      useSwitcherID: -1
+      healAmount: 0
+    combineSettings:
+    - combineWithID: 26
+      resultCombineID: 0
+      combineSwitcherID: 0
+  - Title: Petrol Oil
+    ID: 22
+    Description: Petrol Oil which can be combined with Oil Lamp to Increase light life.
+    itemType: 2
+    itemSprite: {fileID: 21300000, guid: 6216f23fa4db70f4bab290935bba65fb, type: 2}
+    dropObject: {fileID: 1709254077376921, guid: 6b2b199288c84b0479a3894c99a316e5, type: 2}
+    packDropObject: {fileID: 1709254077376921, guid: 3e0516651a7c1124db2106f2266295e4, type: 2}
+    itemToggles:
+      isStackable: 1
+      isUsable: 0
+      isCombinable: 1
+      isDroppable: 1
+      canInspect: 1
+      canBindShortcut: 0
+      CombineGetItem: 0
+      CombineNoRemove: 0
+      CombineGetSwItem: 0
+      UseItemSwitcher: 0
+    itemSounds:
+      useSound: {fileID: 0}
+      combineSound: {fileID: 0}
+      soundVolume: 1
+    itemSettings:
+      maxItemCount: 0
+      useSwitcherID: -1
+      healAmount: 0
+    combineSettings:
+    - combineWithID: 27
+      resultCombineID: 0
+      combineSwitcherID: 1
+  - Title: Zippo Lighter
+    ID: 23
+    Description: Lighter which can be used to kindle items.
+    itemType: 0
+    itemSprite: {fileID: 21300000, guid: e6f708f1de7578a4789cae6e1ffe2904, type: 2}
+    dropObject: {fileID: 1709254077376921, guid: c00bd433a3325ab4791b09d9b7024e12, type: 2}
+    packDropObject: {fileID: 1709254077376921, guid: 3e0516651a7c1124db2106f2266295e4, type: 2}
+    itemToggles:
+      isStackable: 1
+      isUsable: 0
+      isCombinable: 1
+      isDroppable: 1
+      canInspect: 0
+      canBindShortcut: 0
+      CombineGetItem: 0
+      CombineNoRemove: 1
+      CombineGetSwItem: 1
+      UseItemSwitcher: 0
+    itemSounds:
+      useSound: {fileID: 8300000, guid: 6cb21c7a1ee1ed84682e6c092c8010d6, type: 3}
+      combineSound: {fileID: 0}
+      soundVolume: 1
+    itemSettings:
+      maxItemCount: 0
+      useSwitcherID: -1
+      healAmount: 0
+    combineSettings:
+    - combineWithID: 28
+      resultCombineID: 0
+      combineSwitcherID: 2
+  - Title: Red Keycard
+    ID: 24
+    Description: Keycard which can be used to grant access to a red security level.
+    itemType: 0
+    itemSprite: {fileID: 21300000, guid: b69cff11ddbd52743948c7015028c21c, type: 2}
+    dropObject: {fileID: 0}
+    packDropObject: {fileID: 0}
+    itemToggles:
+      isStackable: 0
+      isUsable: 0
+      isCombinable: 0
+      isDroppable: 0
+      canInspect: 0
+      canBindShortcut: 0
+      CombineGetItem: 0
+      CombineNoRemove: 0
+      CombineGetSwItem: 0
+      UseItemSwitcher: 0
+    itemSounds:
+      useSound: {fileID: 0}
+      combineSound: {fileID: 0}
+      soundVolume: 1
+    itemSettings:
+      maxItemCount: 0
+      useSwitcherID: -1
+      healAmount: 0
+    combineSettings: []
+  - Title: 9mm Rounds
+    ID: 25
+    Description: A 9mm rounds used for weapons with barrel of 9mm diameter.
+    itemType: 4
+    itemSprite: {fileID: 21300000, guid: 2b0febae0f9496a468aba08da2c36949, type: 2}
+    dropObject: {fileID: 0}
+    packDropObject: {fileID: 0}
+    itemToggles:
+      isStackable: 1
+      isUsable: 0
+      isCombinable: 0
+      isDroppable: 1
+      canInspect: 0
+      canBindShortcut: 0
+      CombineGetItem: 0
+      CombineNoRemove: 0
+      CombineGetSwItem: 0
+      UseItemSwitcher: 0
+    itemSounds:
+      useSound: {fileID: 0}
+      combineSound: {fileID: 0}
+      soundVolume: 1
+    itemSettings:
+      maxItemCount: 0
+      useSwitcherID: -1
+      healAmount: 0
+    combineSettings: []
+  - Title: Flashlight
+    ID: 26
+    Description: A flashlight is a small electric light which gets its power from batteries and which you can carry in your hand.
+    itemType: 5
+    itemSprite: {fileID: 21300000, guid: b19df14501644694b9e343ea1a2806cb, type: 2}
+    dropObject: {fileID: 1709254077376921, guid: 8994350ab1a9ca1429a77e01616a8785, type: 2}
+    packDropObject: {fileID: 0}
+    itemToggles:
+      isStackable: 0
+      isUsable: 1
+      isCombinable: 0
+      isDroppable: 1
+      canInspect: 0
+      canBindShortcut: 0
+      CombineGetItem: 0
+      CombineNoRemove: 0
+      CombineGetSwItem: 0
+      UseItemSwitcher: 1
+    itemSounds:
+      useSound: {fileID: 0}
+      combineSound: {fileID: 0}
+      soundVolume: 1
+    itemSettings:
+      maxItemCount: 0
+      useSwitcherID: 0
+      healAmount: 0
+    combineSettings: []
+  - Title: Oil Lamp
+    ID: 27
+    Description: Oil Lamp is a lamp in a metal frame with glass sides and with a handle on top, it produce light by burning petrol oil.
+    itemType: 5
+    itemSprite: {fileID: 21300000, guid: c708b9e1b2b223f4dbe99920be9b9d06, type: 2}
+    dropObject: {fileID: 1709254077376921, guid: d87de922a864ed649bd7b55c44195c21, type: 2}
+    packDropObject: {fileID: 0}
+    itemToggles:
+      isStackable: 0
+      isUsable: 1
+      isCombinable: 0
+      isDroppable: 1
+      canInspect: 0
+      canBindShortcut: 0
+      CombineGetItem: 0
+      CombineNoRemove: 0
+      CombineGetSwItem: 0
+      UseItemSwitcher: 1
+    itemSounds:
+      useSound: {fileID: 0}
+      combineSound: {fileID: 0}
+      soundVolume: 1
+    itemSettings:
+      maxItemCount: 0
+      useSwitcherID: 1
+      healAmount: 0
+    combineSettings: []
+  - Title: Candle
+    ID: 28
+    Description: Candle which can be used to light dark places.
+    itemType: 0
+    itemSprite: {fileID: 21300000, guid: eeddff30a1ac58d46b9bfc75cc4bd513, type: 2}
+    dropObject: {fileID: 0}
+    packDropObject: {fileID: 0}
+    itemToggles:
+      isStackable: 1
+      isUsable: 0
+      isCombinable: 1
+      isDroppable: 0
+      canInspect: 0
+      canBindShortcut: 0
+      CombineGetItem: 0
+      CombineNoRemove: 0
+      CombineGetSwItem: 1
+      UseItemSwitcher: 0
+    itemSounds:
+      useSound: {fileID: 0}
+      combineSound: {fileID: 8300000, guid: 6cb21c7a1ee1ed84682e6c092c8010d6, type: 3}
+      soundVolume: 1
+    itemSettings:
+      maxItemCount: 0
+      useSwitcherID: -1
+      healAmount: 0
+    combineSettings:
+    - combineWithID: 17
+      resultCombineID: 0
+      combineSwitcherID: 2
+  - Title: Glock18
+    ID: 29
+    Description: Glock18 pistol.
+    itemType: 3
+    itemSprite: {fileID: 21300000, guid: 772df12acd5e2d44c87cae1f6c491d5d, type: 2}
+    dropObject: {fileID: 1709254077376921, guid: 64521459c50d6de4ba4a490f95f344f8, type: 2}
+    packDropObject: {fileID: 0}
+    itemToggles:
+      isStackable: 0
+      isUsable: 1
+      isCombinable: 0
+      isDroppable: 1
+      canInspect: 0
+      canBindShortcut: 1
+      CombineGetItem: 0
+      CombineNoRemove: 0
+      CombineGetSwItem: 0
+      UseItemSwitcher: 1
+    itemSounds:
+      useSound: {fileID: 0}
+      combineSound: {fileID: 0}
+      soundVolume: 1
+    itemSettings:
+      maxItemCount: 0
+      useSwitcherID: 3
+      healAmount: 0
+    combineSettings: []
+  - Title: Axe
+    ID: 30
+    Description: Axe which can help to defend yourself if you run out of ammo.
+    itemType: 0
+    itemSprite: {fileID: 21300000, guid: 0c23eca95d611d6449b5096263ea9761, type: 2}
+    dropObject: {fileID: 1709254077376921, guid: 62da405a01350704daf2050c47c41bb3, type: 2}
+    packDropObject: {fileID: 0}
+    itemToggles:
+      isStackable: 0
+      isUsable: 1
+      isCombinable: 0
+      isDroppable: 0
+      canInspect: 0
+      canBindShortcut: 1
+      CombineGetItem: 0
+      CombineNoRemove: 0
+      CombineGetSwItem: 0
+      UseItemSwitcher: 1
+    itemSounds:
+      useSound: {fileID: 0}
+      combineSound: {fileID: 0}
+      soundVolume: 1
+    itemSettings:
+      maxItemCount: 0
+      useSwitcherID: 4
+      healAmount: 0
+    combineSettings: []
+  - Title: Door Key
+    ID: 31
+    Description: A key for the some door.
+    itemType: 0
+    itemSprite: {fileID: 21300000, guid: 5396e98dcc897604dbc45b1260108034, type: 2}
+    dropObject: {fileID: 0}
+    packDropObject: {fileID: 0}
+    itemToggles:
+      isStackable: 0
+      isUsable: 0
+      isCombinable: 0
+      isDroppable: 0
+      canInspect: 0
+      canBindShortcut: 0
+      CombineGetItem: 0
+      CombineNoRemove: 0
+      CombineGetSwItem: 0
+      UseItemSwitcher: 0
+    itemSounds:
+      useSound: {fileID: 0}
+      combineSound: {fileID: 0}
+      soundVolume: 1
+    itemSettings:
+      maxItemCount: 0
+      useSwitcherID: -1
+      healAmount: 0
+    combineSettings: []
+  - Title: Long Door Key
+    ID: 32
+    Description: A long door key which can be used to unlock some door.
+    itemType: 0
+    itemSprite: {fileID: 21300000, guid: 47ddcb226a95c6744aa6fca5be773d6e, type: 2}
+    dropObject: {fileID: 0}
+    packDropObject: {fileID: 0}
+    itemToggles:
+      isStackable: 0
+      isUsable: 0
+      isCombinable: 0
+      isDroppable: 0
+      canInspect: 0
+      canBindShortcut: 0
+      CombineGetItem: 0
+      CombineNoRemove: 0
+      CombineGetSwItem: 0
+      UseItemSwitcher: 0
+    itemSounds:
+      useSound: {fileID: 0}
+      combineSound: {fileID: 0}
+      soundVolume: 1
+    itemSettings:
+      maxItemCount: 0
+      useSwitcherID: -1
+      healAmount: 0
+    combineSettings: []
+  - Title: Room Key
+    ID: 33
+    Description: A key which can be used to unlock some room.
+    itemType: 0
+    itemSprite: {fileID: 21300000, guid: 71e0d5a4e0bdcb54b89740d4b525ed5e, type: 2}
+    dropObject: {fileID: 0}
+    packDropObject: {fileID: 0}
+    itemToggles:
+      isStackable: 0
+      isUsable: 0
+      isCombinable: 0
+      isDroppable: 0
+      canInspect: 0
+      canBindShortcut: 0
+      CombineGetItem: 0
+      CombineNoRemove: 0
+      CombineGetSwItem: 0
+      UseItemSwitcher: 0
+    itemSounds:
+      useSound: {fileID: 0}
+      combineSound: {fileID: 0}
+      soundVolume: 1
+    itemSettings:
+      maxItemCount: 0
+      useSwitcherID: -1
+      healAmount: 0
+    combineSettings: []
+  - Title: Old Drawer Key
+    ID: 34
+    Description: A old drawer key which can be used to unlock one of drawers.
+    itemType: 0
+    itemSprite: {fileID: 21300000, guid: fe1d6a9e591d29a45844383b725b05ff, type: 2}
+    dropObject: {fileID: 0}
+    packDropObject: {fileID: 0}
+    itemToggles:
+      isStackable: 0
+      isUsable: 0
+      isCombinable: 0
+      isDroppable: 0
+      canInspect: 0
+      canBindShortcut: 0
+      CombineGetItem: 0
+      CombineNoRemove: 0
+      CombineGetSwItem: 0
+      UseItemSwitcher: 0
+    itemSounds:
+      useSound: {fileID: 0}
+      combineSound: {fileID: 0}
+      soundVolume: 1
+    itemSettings:
+      maxItemCount: 0
+      useSwitcherID: -1
+      healAmount: 0
+    combineSettings: []
+  - Title: Shotgun
+    ID: 35
+    Description: It's a Shotgun.
+    itemType: 3
+    itemSprite: {fileID: 0}
+    dropObject: {fileID: 0}
+    packDropObject: {fileID: 0}
+    itemToggles:
+      isStackable: 0
+      isUsable: 1
+      isCombinable: 0
+      isDroppable: 0
+      canInspect: 0
+      canBindShortcut: 1
+      CombineGetItem: 0
+      CombineNoRemove: 0
+      CombineGetSwItem: 0
+      UseItemSwitcher: 1
+    itemSounds:
+      useSound: {fileID: 0}
+      combineSound: {fileID: 0}
+      soundVolume: 1
+    itemSettings:
+      maxItemCount: 0
+      useSwitcherID: 5
+      healAmount: 0
+    combineSettings: []
+  - Title: Shotgun Shells
+    ID: 36
+    Description: Shotgun Shells.
+    itemType: 4
+    itemSprite: {fileID: 0}
+    dropObject: {fileID: 0}
+    packDropObject: {fileID: 0}
+    itemToggles:
+      isStackable: 1
+      isUsable: 0
+      isCombinable: 0
+      isDroppable: 1
+      canInspect: 0
+      canBindShortcut: 0
+      CombineGetItem: 0
+      CombineNoRemove: 0
+      CombineGetSwItem: 0
+      UseItemSwitcher: 0
+    itemSounds:
+      useSound: {fileID: 0}
+      combineSound: {fileID: 0}
+      soundVolume: 1
+    itemSettings:
+      maxItemCount: 0
+      useSwitcherID: 5
+      healAmount: 0
+    combineSettings: []
+  - Title: Pocket Knife
+    ID: 37
+    Description: It's a pocket knife.
+    itemType: 3
+    itemSprite: {fileID: 0}
+    dropObject: {fileID: 0}
+    packDropObject: {fileID: 0}
+    itemToggles:
+      isStackable: 0
+      isUsable: 1
+      isCombinable: 0
+      isDroppable: 0
+      canInspect: 0
+      canBindShortcut: 1
+      CombineGetItem: 0
+      CombineNoRemove: 0
+      CombineGetSwItem: 0
+      UseItemSwitcher: 1
+    itemSounds:
+      useSound: {fileID: 0}
+      combineSound: {fileID: 0}
+      soundVolume: 1
+    itemSettings:
+      maxItemCount: 0
+      useSwitcherID: 6
+      healAmount: 0
+    combineSettings: []
+  - Title: Omamori
+    ID: 38
+    Description: It's a token.
+    itemType: 0
+    itemSprite: {fileID: 0}
+    dropObject: {fileID: 0}
+    packDropObject: {fileID: 0}
+    itemToggles:
+      isStackable: 1
+      isUsable: 1
+      isCombinable: 0
+      isDroppable: 0
+      canInspect: 0
+      canBindShortcut: 0
+      CombineGetItem: 0
+      CombineNoRemove: 0
+      CombineGetSwItem: 0
+      UseItemSwitcher: 1
+    itemSounds:
+      useSound: {fileID: 0}
+      combineSound: {fileID: 0}
+      soundVolume: 1
+    itemSettings:
+      maxItemCount: 0
+      useSwitcherID: 7
+      healAmount: 0
+    combineSettings: []
+  - Title: Phone
+    ID: 39
+    Description: It's a phone.
+    itemType: 0
+    itemSprite: {fileID: 0}
+    dropObject: {fileID: 0}
+    packDropObject: {fileID: 0}
+    itemToggles:
+      isStackable: 0
+      isUsable: 1
+      isCombinable: 0
+      isDroppable: 0
+      canInspect: 0
+      canBindShortcut: 1
+      CombineGetItem: 0
+      CombineNoRemove: 0
+      CombineGetSwItem: 0
+      UseItemSwitcher: 1
+    itemSounds:
+      useSound: {fileID: 0}
+      combineSound: {fileID: 0}
+      soundVolume: 1
+    itemSettings:
+      maxItemCount: 0
+      useSwitcherID: 8
+      healAmount: 0
+    combineSettings: []
+  - Title: Hammer
+    ID: 40
+    Description: It's a hammer.
+    itemType: 0
+    itemSprite: {fileID: 0}
+    dropObject: {fileID: 0}
+    packDropObject: {fileID: 0}
+    itemToggles:
+      isStackable: 0
+      isUsable: 0
+      isCombinable: 0
+      isDroppable: 0
+      canInspect: 0
+      canBindShortcut: 0
+      CombineGetItem: 0
+      CombineNoRemove: 0
+      CombineGetSwItem: 0
+      UseItemSwitcher: 0
+    itemSounds:
+      useSound: {fileID: 0}
+      combineSound: {fileID: 0}
+      soundVolume: 1
+    itemSettings:
+      maxItemCount: 0
+      useSwitcherID: -1
+      healAmount: 0
+    combineSettings: []
+  - Title: Projector
+    ID: 41
+    Description: It's a projector.
+    itemType: 0
+    itemSprite: {fileID: 0}
+    dropObject: {fileID: 0}
+    packDropObject: {fileID: 0}
+    itemToggles:
+      isStackable: 0
+      isUsable: 0
+      isCombinable: 0
+      isDroppable: 0
+      canInspect: 0
+      canBindShortcut: 0
+      CombineGetItem: 0
+      CombineNoRemove: 0
+      CombineGetSwItem: 0
+      UseItemSwitcher: 0
+    itemSounds:
+      useSound: {fileID: 0}
+      combineSound: {fileID: 0}
+      soundVolume: 1
+    itemSettings:
+      maxItemCount: 0
+      useSwitcherID: -1
+      healAmount: 0
+    combineSettings: []

@@ -1,0 +1,11 @@
+// Stub replacing a compiled-only compute shader exported by AssetRipper.
+// Same kernel names as the original; the kernels do nothing.
+#pragma kernel KWaveformGather
+#pragma kernel KWaveformClear
+
+[numthreads(1, 1, 1)]
+void KWaveformGather (uint3 id : SV_DispatchThreadID) { }
+
+[numthreads(1, 1, 1)]
+void KWaveformClear (uint3 id : SV_DispatchThreadID) { }
+

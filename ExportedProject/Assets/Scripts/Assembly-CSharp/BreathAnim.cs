@@ -1,0 +1,22 @@
+using UnityEngine;
+
+public class BreathAnim : MonoBehaviour
+{
+	public Animation anim;
+
+	public string breathAnim = "Breath";
+
+	public string idleAnim = "BreathIdle";
+
+	private void Update()
+	{
+		if (!Input.GetButton("Fire2"))
+		{
+			anim.Play(breathAnim);
+		}
+		else
+		{
+			anim.CrossFade(idleAnim);
+		}
+	}
+}

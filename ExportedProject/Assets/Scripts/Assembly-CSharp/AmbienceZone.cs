@@ -1,0 +1,93 @@
+using System.Collections.Generic;
+using System.Linq;
+using Newtonsoft.Json.Linq;
+using UnityEngine;
+
+public class AmbienceZone : MonoBehaviour, ISaveable
+{
+	public AudioSource AmbienceSource;
+
+	public AudioClip Ambience;
+
+	public float TargetVolume = 1f;
+
+	public float FadeSpeed;
+
+	private bool triggerEnter;
+
+	private bool fadedOut;
+
+	private bool fadedIn;
+
+	private void Update()
+	{
+		if (!triggerEnter)
+		{
+			return;
+		}
+		if (!fadedOut)
+		{
+			if (AmbienceSource.volume > 0.01f && !fadedOut)
+			{
+				AmbienceSource.volume -= Time.deltaTime * FadeSpeed;
+			}
+			else
+			{
+				AmbienceSource.volume = 0f;
+				AmbienceSource.clip = Ambience;
+				fadedOut = true;
+			}
+		}
+		if (fadedIn || !fadedOut)
+		{
+			return;
+		}
+		if (AmbienceSource.volume <= TargetVolume)
+		{
+			if (!AmbienceSource.isPlaying)
+			{
+				AmbienceSource.Play();
+			}
+			AmbienceSource.volume += Time.deltaTime * FadeSpeed;
+		}
+		else
+		{
+			AmbienceSource.volume = TargetVolume;
+			fadedIn = true;
+		}
+	}
+
+	private void OnTriggerEnter(Collider other)
+	{
+		if (other.CompareTag("Player") && !triggerEnter && AmbienceSource.clip != Ambience)
+		{
+			fadedIn = false;
+			fadedOut = false;
+			triggerEnter = true;
+			(from x in Object.FindObjectsOfType<AmbienceZone>()
+				where x != this
+				select x).ToList().ForEach((AmbienceZone x) =>
+			{
+				x.triggerEnter = false;
+			});
+		}
+	}
+
+	public Dictionary<string, object> OnSave()
+	{
+		return new Dictionary<string, object> { { "ZoneTriggered", triggerEnter } };
+	}
+
+	public void OnLoad(JToken token)
+	{
+		if (token["ZoneTriggered"].ToObject<bool>())
+		{
+			fadedIn = true;
+			fadedOut = true;
+			triggerEnter = true;
+			AmbienceSource.clip = Ambience;
+			AmbienceSource.volume = TargetVolume;
+			AmbienceSource.Play();
+		}
+	}
+}

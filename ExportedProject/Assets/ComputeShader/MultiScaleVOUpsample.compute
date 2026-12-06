@@ -1,0 +1,43 @@
+// Stub replacing a compiled-only compute shader exported by AssetRipper.
+// Same kernel names as the original; the kernels do nothing.
+#pragma kernel MultiScaleVOUpSample
+#pragma kernel MultiScaleVOUpSample_invert
+#pragma kernel MultiScaleVOUpSample_premin
+#pragma kernel MultiScaleVOUpSample_blendout
+#pragma kernel MultiScaleVOUpSample_premin_blendout
+#pragma kernel MultiScaleVOUpSample_MSAA
+#pragma kernel MultiScaleVOUpSample_MSAA_invert
+#pragma kernel MultiScaleVOUpSample_MSAA_premin
+#pragma kernel MultiScaleVOUpSample_MSAA_blendout
+#pragma kernel MultiScaleVOUpSample_MSAA_premin_blendout
+
+[numthreads(1, 1, 1)]
+void MultiScaleVOUpSample (uint3 id : SV_DispatchThreadID) { }
+
+[numthreads(1, 1, 1)]
+void MultiScaleVOUpSample_invert (uint3 id : SV_DispatchThreadID) { }
+
+[numthreads(1, 1, 1)]
+void MultiScaleVOUpSample_premin (uint3 id : SV_DispatchThreadID) { }
+
+[numthreads(1, 1, 1)]
+void MultiScaleVOUpSample_blendout (uint3 id : SV_DispatchThreadID) { }
+
+[numthreads(1, 1, 1)]
+void MultiScaleVOUpSample_premin_blendout (uint3 id : SV_DispatchThreadID) { }
+
+[numthreads(1, 1, 1)]
+void MultiScaleVOUpSample_MSAA (uint3 id : SV_DispatchThreadID) { }
+
+[numthreads(1, 1, 1)]
+void MultiScaleVOUpSample_MSAA_invert (uint3 id : SV_DispatchThreadID) { }
+
+[numthreads(1, 1, 1)]
+void MultiScaleVOUpSample_MSAA_premin (uint3 id : SV_DispatchThreadID) { }
+
+[numthreads(1, 1, 1)]
+void MultiScaleVOUpSample_MSAA_blendout (uint3 id : SV_DispatchThreadID) { }
+
+[numthreads(1, 1, 1)]
+void MultiScaleVOUpSample_MSAA_premin_blendout (uint3 id : SV_DispatchThreadID) { }
+

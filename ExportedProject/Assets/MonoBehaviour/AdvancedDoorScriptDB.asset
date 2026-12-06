@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bab078b34cb767160e0f0dff34902bc2, type: 3}
+  m_Name: AdvancedDoorScriptDB
+  m_EditorClassIdentifier:
+  doorTypes:
+  - doorMatType: 0
+    open: {fileID: 8300000, guid: 6c8e436a2fed8414f8f91ab82265057f, type: 3}
+    close: {fileID: 8300000, guid: 6089b1ec07d39054e970f36193f0c4ed, type: 3}
+  - doorMatType: 1
+    open: {fileID: 8300000, guid: 6c8e436a2fed8414f8f91ab82265057f, type: 3}
+    close: {fileID: 8300000, guid: 6089b1ec07d39054e970f36193f0c4ed, type: 3}
+  - doorMatType: 2
+    open: {fileID: 8300000, guid: f46ebf15c908c3841af87761aeff3f8d, type: 3}
+    close: {fileID: 8300000, guid: 05864b2797a16534092ce35369dee245, type: 3}
+  - doorMatType: 3
+    open: {fileID: 8300000, guid: f46ebf15c908c3841af87761aeff3f8d, type: 3}
+    close: {fileID: 8300000, guid: 05864b2797a16534092ce35369dee245, type: 3}
+  - doorMatType: 4
+    open: {fileID: 8300000, guid: e1c1f63b11aba4c4ba6dd84d2c30e688, type: 3}
+    close: {fileID: 8300000, guid: fbcbd0a6a6b538c4a9aad0b4fce2b1da, type: 3}
+  - doorMatType: 5
+    open: {fileID: 8300000, guid: 1ab284637509766418a75d8a77add69e, type: 3}
+    close: {fileID: 8300000, guid: 82229250a09b69544b778b274be0a935, type: 3}
+  - doorMatType: 6
+    open: {fileID: 8300000, guid: ab168217638ab8c40b76b01a5f77bae1, type: 3}
+    close: {fileID: 8300000, guid: fb52b29116726b043b398e0694b3594b, type: 3}
+  - doorMatType: 7
+    open: {fileID: 8300000, guid: f79a317047fad6a4eba9e70044ea399e, type: 3}
+    close: {fileID: 8300000, guid: 5b9660675e3320541956eac0e752719e, type: 3}
+  - doorMatType: 8
+    open: {fileID: 8300000, guid: a41776869e788f849af9d5bed5d4951b, type: 3}
+    close: {fileID: 8300000, guid: fbd48dc193cd018439e7d305445b4604, type: 3}
+  - doorMatType: 9
+    open: {fileID: 8300000, guid: d80fc286fef0c154ea8651d5c63476db, type: 3}
+    close: {fileID: 8300000, guid: 12e214fec5c168a45823460ffcef5fb5, type: 3}

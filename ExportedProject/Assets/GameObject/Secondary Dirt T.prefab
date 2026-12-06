@@ -1,0 +1,184 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1709254077376921
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4730242686860875}
+  - component: {fileID: 33724804207875695}
+  - component: {fileID: 23618682377417806}
+  - component: {fileID: 114703437598541787}
+  m_Layer: 0
+  m_Name: 'Secondary Dirt T '
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4730242686860875
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!33 &33724804207875695
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Mesh: {fileID: 4300000, guid: 2627ccfa8242de24ea31d2372edc8940, type: 2}
+--- !u!23 &23618682377417806
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 5452b7cf65fac4e468ffa5afef83a103, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 0
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!114 &114703437598541787
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 414927151, guid: 116731bf196a0765561f5b41b5704c9c, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  baseScript: {fileID: 0}
+  roadType1: 1484069872.8756092
+  roadTypeInt1: 15
+  roadType2: 1493738297.4245384
+  roadTypeInt2: 20
+  roadType3: 1457285573.9652064
+  roadTypeInt3: 0
+  indent1: 0
+  indent2: 0
+  roadWidth1: 6
+  roadWidth2: 4.4904
+  roadWidth3: 4
+  tCrossing: 1
+  leftOuter1:
+  - {x: -3, y: 0, z: -3}
+  - {x: -3, y: 0, z: -1}
+  - {x: -3, y: 0, z: 1}
+  - {x: -3, y: 0, z: 3}
+  rightOuter1:
+  - {x: 3, y: 0, z: -3}
+  - {x: 3, y: 0, z: -2.2452}
+  - {x: 3, y: 0, z: 2.2452}
+  - {x: 3, y: 0, z: 3}
+  leftOuterUV1:
+  - {x: 0, y: 0}
+  - {x: 0, y: 0.33333334}
+  - {x: 0, y: 0.6666667}
+  - {x: 0, y: 1}
+  rightOuterUV1:
+  - {x: 1, y: 0}
+  - {x: 1, y: 0.12580001}
+  - {x: 1, y: 0.8742}
+  - {x: 1, y: 1}
+  leftOuter2: []
+  rightOuter2: []
+  leftOuterUV2: []
+  rightOuterUV2: []
+  leftOuter3: []
+  rightOuter3: []
+  leftOuterUV3: []
+  rightOuterUV3: []
+  sourceMaterial: {fileID: 0}
+  sourceMaterial1: {fileID: 0}
+  targetMaterial: {fileID: 2100000, guid: 7eaaa4e8e70a8024186bfad7830c7460, type: 2}
+  bottom2: -2.2452
+  bottom2Inner: -2.2452
+  bottom3: -2
+  bottom3Inner: -3.5
+  top2: 2.2452
+  top2Inner: 2.2452
+  top3: 2
+  top3Inner: 3.5
+  left2: 3
+  left3: -3
+  right2: 3
+  right3: -1.25
+  vec2Count: 8
+  vec3Count: 8
+  uvStart1: 0.39697266
+  uvEnd1: 0.5913086
+  uvStart2: 0.79052734
+  uvEnd2: 0.9848633
+  rightTopL: {x: 0, y: 0}
+  rightTopR: {x: 0, y: 0}
+  rightBottomL: {x: 0, y: 0}
+  rightBottomR: {x: 0, y: 0}
+  leftTopL: {x: 0, y: 0}
+  leftTopR: {x: 0, y: 0}
+  leftBottomL: {x: 0, y: 0}
+  leftBottomR: {x: 0, y: 0}
+  rightLeftUV: 0.39697266
+  rightRightUV: 0.5913086
+  leftLeftUV: 0.79052734
+  leftRightUV: 0.9848633
+  bottomuvInner2: 0.12580001
+  topuvInner2: 0.8742
+  innerHeight2: 4.4904
+  outerHeight2: 4.4904
+  bottomuvInner3: -0.083333336
+  topuvInner3: 1.0833334
+  innerHeight3: 7
+  outerHeight3: 4
+  rightInnerStretch: 0
+  leftInnerStretch: 0
+  mat1: {fileID: 2100000, guid: 5452b7cf65fac4e468ffa5afef83a103, type: 2}
+  mat2: {fileID: 2100000, guid: 74bbd63d26bf06e458591b52188d5c88, type: 2}
+  mat3: {fileID: 0}
+  name: 'Secondary Dirt T '

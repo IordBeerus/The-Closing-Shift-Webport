@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0aa39d1cb96d505a0bc6f7d6530852bf, type: 3}
+  m_Name: RCC_DemoVehicles
+  m_EditorClassIdentifier:
+  vehicles:
+  - {fileID: 114693062532245359, guid: d3716fb6758df0745a896a1c13e24892, type: 2}
+  - {fileID: 114924050743934937, guid: 8314b84d8e03b0a44a06347ded86b48a, type: 2}
+  - {fileID: 114829625606037309, guid: 5e014ebbf7b499f41be84f8c8e06348f, type: 2}
+  - {fileID: 114397768327470545, guid: 7ed1dfea024688e4e88d0fe110d269ac, type: 2}
+  - {fileID: 114264357844037074, guid: 1c763fc8326280a44967149f325bac91, type: 2}
+  - {fileID: 114384403120170545, guid: 1f0fc38b8631c804e958bea9154dc18b, type: 2}
+  - {fileID: 114356319167443197, guid: d874f87d3e2be8140baca325ac64b16c, type: 2}
+  - {fileID: 114328299215684997, guid: 182b87cbf96b48847ac76c523d72a589, type: 2}
+  - {fileID: 114733206282342372, guid: 0c59e5611f4b9034ebd4691381e6cf11, type: 2}
+  - {fileID: 114107629493147155, guid: 6bb51438eefc7284795006860066dd2e, type: 2}
+  - {fileID: 114344419225485095, guid: 6e628b493b2cba44089007c4dcbb4461, type: 2}
+  - {fileID: 114841364053301648, guid: 9438f104fa9b2754bafeecf3f8321bf6, type: 2}
+  - {fileID: 114672306508523268, guid: aa7b3d7891aac8b489b89d33c714d300, type: 2}

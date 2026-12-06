@@ -1,0 +1,86 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Primary Road - Sand Transition
+  m_Shader: {fileID: 4800000, guid: 03490eb3a83925c4f90042c8a67a5d5f, type: 3}
+  m_ShaderKeywords: _ALPHATEST_ON _NORMALMAP
+  m_LightmapFlags: 5
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _Albedo:
+        m_Texture: {fileID: 2800000, guid: 47977a2a365bd7f4b87f0cdfcf5a39f9, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _BumpMap:
+        m_Texture: {fileID: 2800000, guid: 867fd83e9c1d9654dbd20f5e2ab6dc28, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _BumpMap2:
+        m_Texture: {fileID: 2800000, guid: eb59e2fffb3c039488a5e58b126d8610, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _MainTex:
+        m_Texture: {fileID: 2800000, guid: 908acb0bbc82875418c592483d5497f8, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _MetallicGlossMap:
+        m_Texture: {fileID: 2800000, guid: fa821771438097748a79f54903b6a43c, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _MetallicGlossMap2:
+        m_Texture: {fileID: 2800000, guid: e998727f0c4daae4a9fb36f03e690a6f, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _texcoord:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _texcoord4:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Floats:
+      _BumpScale: 1
+      _BumpScale1: 1
+      _BumpScale2: 0
+      _Cutoff: 1
+      _DetailNormalMapScale: 1
+      _DstBlend: 0
+      _Glossiness: 0.5
+      _Glossiness2: 0
+      _MainMetallicPower3: 0
+      _MainMetallicPower4: 0
+      _MainSmoothnessPower3: 1
+      _MainSmoothnessPower4: 1
+      _Metallic: 0
+      _Metallic2: 0
+      _Mode: 1
+      _OcclusionStrength: 1
+      _OcclusionStrength3: 1
+      _OcclusionStrength4: 1
+      _OffsetFactor: -1
+      _OffsetUnit: -1
+      _Parallax: 0.02
+      _SrcBlend: 1
+      _Threshold: 1
+      _UVSec: 0
+      _ZWrite: 1
+      __dirty: 1
+    m_Colors:
+      _Color: {r: 1, g: 1, b: 1, a: 1}
+      _Color0: {r: 1, g: 1, b: 1, a: 1}
+      _Color2: {r: 1, g: 1, b: 1, a: 1}
+      _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+  m_BuildTextureStacks: []

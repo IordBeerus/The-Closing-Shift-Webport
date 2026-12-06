@@ -1,0 +1,11 @@
+// Stub replacing a compiled-only compute shader exported by AssetRipper.
+// Same kernel names as the original; the kernels do nothing.
+#pragma kernel ComputeVisibleCells
+#pragma kernel EvaluateDispatchSize
+
+[numthreads(1, 1, 1)]
+void ComputeVisibleCells (uint3 id : SV_DispatchThreadID) { }
+
+[numthreads(1, 1, 1)]
+void EvaluateDispatchSize (uint3 id : SV_DispatchThreadID) { }
+

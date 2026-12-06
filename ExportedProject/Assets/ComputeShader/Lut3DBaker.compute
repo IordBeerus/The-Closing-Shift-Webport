@@ -1,0 +1,19 @@
+// Stub replacing a compiled-only compute shader exported by AssetRipper.
+// Same kernel names as the original; the kernels do nothing.
+#pragma kernel KGenLut3D_NoTonemap
+#pragma kernel KGenLut3D_AcesTonemap
+#pragma kernel KGenLut3D_NeutralTonemap
+#pragma kernel KGenLut3D_CustomTonemap
+
+[numthreads(1, 1, 1)]
+void KGenLut3D_NoTonemap (uint3 id : SV_DispatchThreadID) { }
+
+[numthreads(1, 1, 1)]
+void KGenLut3D_AcesTonemap (uint3 id : SV_DispatchThreadID) { }
+
+[numthreads(1, 1, 1)]
+void KGenLut3D_NeutralTonemap (uint3 id : SV_DispatchThreadID) { }
+
+[numthreads(1, 1, 1)]
+void KGenLut3D_CustomTonemap (uint3 id : SV_DispatchThreadID) { }
+

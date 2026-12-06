@@ -1,0 +1,11 @@
+// Stub replacing a compiled-only compute shader exported by AssetRipper.
+// Same kernel names as the original; the kernels do nothing.
+#pragma kernel KHistogramGather
+#pragma kernel KHistogramClear
+
+[numthreads(1, 1, 1)]
+void KHistogramGather (uint3 id : SV_DispatchThreadID) { }
+
+[numthreads(1, 1, 1)]
+void KHistogramClear (uint3 id : SV_DispatchThreadID) { }
+

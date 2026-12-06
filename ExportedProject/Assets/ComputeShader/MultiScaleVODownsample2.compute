@@ -1,0 +1,11 @@
+// Stub replacing a compiled-only compute shader exported by AssetRipper.
+// Same kernel names as the original; the kernels do nothing.
+#pragma kernel MultiScaleVODownsample2
+#pragma kernel MultiScaleVODownsample2_MSAA
+
+[numthreads(1, 1, 1)]
+void MultiScaleVODownsample2 (uint3 id : SV_DispatchThreadID) { }
+
+[numthreads(1, 1, 1)]
+void MultiScaleVODownsample2_MSAA (uint3 id : SV_DispatchThreadID) { }
+

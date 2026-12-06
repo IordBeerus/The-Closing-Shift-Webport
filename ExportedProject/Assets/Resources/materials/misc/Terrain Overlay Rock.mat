@@ -1,0 +1,117 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Terrain Overlay Rock
+  m_Shader: {fileID: 4800000, guid: 5152b83b4c2a23b4f9226f19265e4e58, type: 3}
+  m_ShaderKeywords: _EMISSION
+  m_LightmapFlags: 1
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _Control:
+        m_Texture: {fileID: 2800000, guid: d1e817e7fb6013b4196fbdea2ef9888e, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _DispTex:
+        m_Texture: {fileID: 2800000, guid: e1aef31c239d8c94097d2add1a81eca6, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _MainTex:
+        m_Texture: {fileID: 2800000, guid: 7ae76aab8776102479e69e5fa7d4b8c2, type: 3}
+        m_Scale: {x: 2, y: 1.7}
+        m_Offset: {x: 0, y: 0}
+      _Normal0:
+        m_Texture: {fileID: 2800000, guid: 09b24be2659da144d92e8aa2eacd0370, type: 3}
+        m_Scale: {x: 855, y: 855}
+        m_Offset: {x: 0, y: 0}
+      _Normal1:
+        m_Texture: {fileID: 2800000, guid: 9cb336f6aaa39464daff0b4a801a739d, type: 3}
+        m_Scale: {x: 641.25, y: 641.25}
+        m_Offset: {x: 0, y: 0}
+      _Normal2:
+        m_Texture: {fileID: 2800000, guid: 9ab1699a7ab9a56418ad6fe2061e9705, type: 3}
+        m_Scale: {x: 641.25, y: 641.25}
+        m_Offset: {x: 0, y: 0}
+      _Normal3:
+        m_Texture: {fileID: 2800000, guid: b2dd295df23f45d42a7f57068b6981e9, type: 3}
+        m_Scale: {x: 171, y: 171}
+        m_Offset: {x: 0, y: 0}
+      _NormalMap:
+        m_Texture: {fileID: 2800000, guid: 9ab1699a7ab9a56418ad6fe2061e9705, type: 3}
+        m_Scale: {x: 2, y: 1.7}
+        m_Offset: {x: 0, y: 0}
+      _Splat0:
+        m_Texture: {fileID: 2800000, guid: cc9d9bd3bd1d3c440be0526537282ea9, type: 3}
+        m_Scale: {x: 855, y: 855}
+        m_Offset: {x: 0, y: 0}
+      _Splat1:
+        m_Texture: {fileID: 2800000, guid: fb8c0e1cacbcb874c894a1ef1ba4e5f8, type: 3}
+        m_Scale: {x: 641.25, y: 641.25}
+        m_Offset: {x: 0, y: 0}
+      _Splat2:
+        m_Texture: {fileID: 2800000, guid: 7ae76aab8776102479e69e5fa7d4b8c2, type: 3}
+        m_Scale: {x: 641.25, y: 641.25}
+        m_Offset: {x: 0, y: 0}
+      _Splat3:
+        m_Texture: {fileID: 2800000, guid: 6f4ed895e6618ea4593dd87397e6665f, type: 3}
+        m_Scale: {x: 171, y: 171}
+        m_Offset: {x: 0, y: 0}
+      _greenNormalMap:
+        m_Texture: {fileID: 2800000, guid: 10b996df63d2da049b88172a1a5aa4b0, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _greenTex:
+        m_Texture: {fileID: 2800000, guid: bf4a6b6dfb3dcff42b9d03e4cc226bb0, type: 3}
+        m_Scale: {x: 2, y: 2}
+        m_Offset: {x: 0, y: 0}
+    m_Floats:
+      _BumpScale: 1
+      _Cutoff: 0.5
+      _DetailNormalMapScale: 1
+      _Displacement: 0.61
+      _DstBlend: 0
+      _EdgeLength: 28.7
+      _GlossMapScale: 1
+      _Glossiness: 0.5
+      _GlossyReflections: 1
+      _Metallic: 0
+      _Metallic0: 0
+      _Metallic1: 0
+      _Metallic2: 0
+      _Metallic3: 0
+      _MetallicRoad: 0
+      _Mode: 0
+      _OcclusionStrength: 1
+      _Parallax: 0.02
+      _Smoothness0: 0
+      _Smoothness1: 0
+      _Smoothness2: 0
+      _Smoothness3: 0
+      _SmoothnessRoad: 0
+      _SmoothnessTextureChannel: 0
+      _SpecularHighlights: 1
+      _SrcBlend: 1
+      _Tess: 4.4
+      _UVSec: 0
+      _ZWrite: 1
+      _splatTyle0: 855
+      _splatTyle1: 641.25
+      _splatTyle2: 641.25
+      _splatTyle3: 171
+      _terrainSize: 2565
+    m_Colors:
+      _Color: {r: 1, g: 1, b: 1, a: 1}
+      _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+      _SpecColor: {r: 0, g: 0, b: 0, a: 0.5}
+  m_BuildTextureStacks: []

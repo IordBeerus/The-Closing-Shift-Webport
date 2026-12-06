@@ -1,0 +1,30 @@
+fileFormatVersion: 2
+guid: 92d8cf1e32571d04ea8787a96e656fb6
+timeCreated: 1796320202
+licenseType: Free
+TrueTypeFontImporter:
+  serializedVersion: 4
+  externalObjects: {}
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Oswald
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 3fd2d73cd458b5b4d968eca7ebde37ad, type: 2}
+  - {fileID: 12800000, guid: cc10ca4063a8a2a469839b9600b45844, type: 3}
+  - {fileID: 12800000, guid: 3ce1e161f2287314c8eb9c372d341a58, type: 3}
+  - {fileID: 12800000, guid: d5a0d0dc5779b8c468abd5c9d41a2723, type: 3}
+  - {fileID: 12800000, guid: 66965e0daa078724c8cfff553aeb0aff, type: 3}
+  customCharacters:
+  fontRenderingMode: 0
+  output:
+    hasEmptyFontData: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData:
+  assetBundleName:
+  assetBundleVariant:

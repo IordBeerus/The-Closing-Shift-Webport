@@ -1,0 +1,135 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: M_Asphalt_Double_Lines_Advanced_Dirty
+  m_Shader: {fileID: 4800000, guid: 641196624ce35174b923a4ed76df7e3a, type: 3}
+  m_ShaderKeywords: _ALPHATEST_ON _DETAIL_MULX2 _IGNORESECONDROADALPHA_ON _METALLICGLOSSMAP _NORMALMAP _PARALLAXMAP
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 2449
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _BumpMap:
+        m_Texture: {fileID: 2800000, guid: 8d32ccc1ab4b5734aa80d11f464c2f96, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _DetailAlbedoMap:
+        m_Texture: {fileID: 2800000, guid: b7dfb043bd521a54d8012511e8c89a7e, type: 3}
+        m_Scale: {x: 1, y: 0.3}
+        m_Offset: {x: 0, y: 0}
+      _DetailMask:
+        m_Texture: {fileID: 2800000, guid: c7ac4ed03bf8dfc42a9ca7a8277879dc, type: 3}
+        m_Scale: {x: 1, y: 0.3}
+        m_Offset: {x: 0, y: 0}
+      _DetailNormalMap:
+        m_Texture: {fileID: 2800000, guid: f500c7521bc063c449ab13139c8ad185, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _MainTex:
+        m_Texture: {fileID: 2800000, guid: c5ee24c1e726ad24ba32b68d49ebda34, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _MetalicRAmbientOcclusionGHeightBEmissionA:
+        m_Texture: {fileID: 2800000, guid: 7cd8ce77d86948b428a0ef4a70a64084, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _SecondRoadMetallicRAmbientocclusionGHeightBSmoothnessA:
+        m_Texture: {fileID: 2800000, guid: 1fa28af98f43f724996dfbf7e78db349, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _SecondRoadNormal:
+        m_Texture: {fileID: 2800000, guid: e57849a39802c5548a9ec05b2a9b8ce4, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _TextureSample1:
+        m_Texture: {fileID: 2800000, guid: 7852384d5d4dba64e82e7100944ffaf2, type: 3}
+        m_Scale: {x: 1, y: 0.3}
+        m_Offset: {x: 0, y: 0}
+      _TextureSample3:
+        m_Texture: {fileID: 2800000, guid: b2a905c165feb3e4fb42383d0c836883, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _texcoord:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Floats:
+      _BumpScale: 1
+      _CrossRoadAlphaCutOut: 1
+      _CrossRoadAmbientOcclusionPower: 1
+      _CrossRoadMetallicPower: 1
+      _CrossRoadNormalScale: 1
+      _CrossRoadParallaxPower: 0
+      _CrossRoadSmoothnessPower: 1
+      _Cutoff: 0.5
+      _DetailAlbedoPower: 0.45
+      _DetailNormalMapScale: 0.43
+      _DstBlend: 0
+      _Float0: 0
+      _Float1: 0
+      _Float2: 0.24
+      _Float3: 0
+      _Float4: 0
+      _Float5: 0
+      _Float6: 0
+      _GlossMapScale: 1
+      _Glossiness: 0.5
+      _GlossyReflections: 1
+      _IgnoreSecondRoadAlpha: 1
+      _MainRoadAlphaCutOut: 1
+      _MainRoadAmbientOcclusionPower: 1
+      _MainRoadBrightness: 1
+      _MainRoadHeightmapDepth: 1
+      _MainRoadMetalicPower: 1
+      _MainRoadParallaxPower: 0.001
+      _MainRoadSmoothnessPower: 0.525
+      _MainRoadSmothnessPower: 1
+      _Metallic: 0
+      _Mode: 1
+      _OcclusionStrength: 1
+      _OffsetFactor: -2
+      _OffsetUnit: 0
+      _Parallax: 0.045
+      _SecondRoadAlphaCutOut: 2
+      _SecondRoadAmbientOcclusionPower: 1
+      _SecondRoadBrightness: 1
+      _SecondRoadHeighblendTreshold: 41
+      _SecondRoadHeightmapContrast: 0.16
+      _SecondRoadHeightmapDepth: 0.876
+      _SecondRoadMetalicPower: 1
+      _SecondRoadNoiseMaskPower: 2.44
+      _SecondRoadNoiseMaskTreshold: 4.68
+      _SecondRoadNormalBlend: 1
+      _SecondRoadNormalScale: 1
+      _SecondRoadParallaxPower: 0.0008
+      _SecondRoadSmoothnessPower: 1
+      _SecondRoadSmothnessPower: 1
+      _SmoothnessTextureChannel: 0
+      _SpecularHighlights: 1
+      _SrcBlend: 1
+      _TessMax: 35
+      _TessMin: 0
+      _TessPhongStrength: 0.47
+      _TessValue: 14.89
+      _Tiling: 0.1
+      _UVSec: 0
+      _ZWrite: 1
+      __dirty: 0
+    m_Colors:
+      _Color: {r: 1, g: 1, b: 1, a: 1}
+      _CrossRoadColor: {r: 1, g: 1, b: 1, a: 1}
+      _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+      _MainRoadColor: {r: 1, g: 1, b: 1, a: 1}
+      _Offset: {r: 0, g: 0, b: 0, a: 0}
+      _SecondRoadColor: {r: 1, g: 1, b: 1, a: 1}
+  m_BuildTextureStacks: []

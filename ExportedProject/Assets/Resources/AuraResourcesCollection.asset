@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1375355682, guid: 9b53c50941b207631c5c9215d0ace206, type: 3}
+  m_Name: AuraResourcesCollection
+  m_EditorClassIdentifier:
+  computeMaximumDepthComputeShader: {fileID: 7200000, guid: 7ca12147a3203ef4db4d3a4dd09c6d9a, type: 3}
+  computeVisibleCellsComputeShader: {fileID: 7200000, guid: 509ce8e439f592c4487e335209dd5656, type: 3}
+  computeDataComputeShader: {fileID: 7200000, guid: 11397009fe7e8994abdca478c322c36e, type: 3}
+  computeAccumulationComputeShader: {fileID: 7200000, guid: 9633322c5904b4847864c50a23576942, type: 3}
+  renderLightProbesTextureComputeShader: {fileID: 7200000, guid: d2a2613691299e849a6551c5b998201d, type: 3}
+  applyDenoisingFilterComputeShader: {fileID: 7200000, guid: 4f07600ab03cec74cbc063bb96668413, type: 3}
+  applyBlurFilterComputeShader: {fileID: 7200000, guid: c5b3a73753da01240ae413d18c6ff71c, type: 3}
+  processOcclusionMapShader: {fileID: 4800000, guid: 3a958e38e6fbafe4eb84b23aa3d2aab8, type: 3}
+  postProcessShader: {fileID: 4800000, guid: 0ae105dd759f13449a90e07de68b1c62, type: 3}
+  storeDirectionalShadowDataShader: {fileID: 4800000, guid: 61260c7495ba20947b5be0ca0420eae9, type: 3}
+  storeDirectionalSpotCookieMapShader: {fileID: 4800000, guid: c7ac8454ef5207e48a025fe6f5d0a47e, type: 3}
+  storePointShadowMapShader: {fileID: 4800000, guid: 2f66ff919ec61cc4cb1943846a96f753, type: 3}
+  storePointCookieMapShader: {fileID: 4800000, guid: 064c44e077f2ea3448ae8d678b0e07c4, type: 3}
+  spriteLitShader: {fileID: 4800000, guid: 192080373b6dc7f4e9776daa19956f01, type: 3}
+  spriteUnlitShader: {fileID: 4800000, guid: 49d6445134147444084d31cd8eae628f, type: 3}
+  blueNoiseTextureArray: {fileID: 18700000, guid: 12b79d3e1dd75ba4dba6cfd1d28d0bd6, type: 3}
+  dummyTexture: {fileID: 2800000, guid: 91f01ad3d9930714fb9f49c3ab5eb3a4, type: 3}
+  _dummyTextureUAV: {fileID: 0}
+  dummyTextureArray: {fileID: 18700000, guid: f014141206f315f4397755883d21b5be, type: 3}
+  dummyTexture3D: {fileID: 11700000, guid: 275e17369106fb5468346037909b4355, type: 3}
+  defaultSprite: {fileID: 21300000, guid: 86cc91962ef782c45b0311d62e3f274c, type: 2}
+  storePointShadowMapMesh: {fileID: 4300000, guid: 1be630367d5aa3a489700a3e3d95ec09, type: 2}

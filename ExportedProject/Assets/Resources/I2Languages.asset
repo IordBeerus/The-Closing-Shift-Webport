@@ -1,0 +1,3007 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 58b60dec6a0411e86b8795eabbfd2c0d, type: 3}
+  m_Name: I2Languages
+  m_EditorClassIdentifier:
+  mSource:
+    UserAgreesToHaveItOnTheScene: 0
+    UserAgreesToHaveItInsideThePluginsFolder: 0
+    GoogleLiveSyncIsUptoDate: 1
+    mTerms:
+    - Term: Cleaning_Broom
+      TermType: 0
+      Languages:
+      - Sweep the floor
+      - 床を掃く
+      - 바닥을 닦다
+      - 扫地
+      - Dọn sàn
+      - Fege den Boden
+      - Подмести пол
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Cleaning_CleaningRag
+      TermType: 0
+      Languages:
+      - Take out trash & buss tables
+      - ゴミを出してテーブルを拭く
+      - 쓰레기 버리고 & 테이블을 닦으세요
+      - 丢垃圾和擦桌子
+      - Đổ rác và dọn bàn
+      - Bring den Müll raus und mach die Tische sauber
+      - Выбросить мусор и вытереть столы
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Cleaning_CleaningRag2
+      TermType: 0
+      Languages:
+      - Buss tables
+      - テーブルを拭く
+      - 테이블을 닦으세요
+      - 擦桌子
+      - Dọn bàn
+      - Mach die Tische sauber
+      - Вытереть столы
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Cleaning_Toilet
+      TermType: 0
+      Languages:
+      - Clean toilet & take out trash
+      - トイレを掃除してゴミを出す
+      - 화장실 청소 & 쓰레기를 버리세요
+      - 清洁厕所和丢垃圾
+      - Dọn nhà vệ sinh và đổ rác
+      - Putze die Toilette und bring den Müll raus
+      - Убраться в туалете и выбросить мусор
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Condiment_AlmondSyrup
+      TermType: 0
+      Languages:
+      - Almond syrup
+      - アーモンドシロップ
+      - 아몬드 시럽
+      - 杏仁糖浆
+      - Siro hạnh nhân
+      - Mandelsirup
+      - Миндальный сироп
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Condiment_CaramelPump
+      TermType: 0
+      Languages:
+      - Caramel sauce
+      - キャラメルソース
+      - 캐러멜 소스
+      - 焦糖酱
+      - Sốt caramel
+      - Karamellsauce
+      - Карамельный соус
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Condiment_CaramelSyrup
+      TermType: 0
+      Languages:
+      - Caramel syrup
+      - キャラメルシロップ
+      - 캐러멜 시럽
+      - 焦糖糖浆
+      - Siro caramel
+      - Karamellsirup
+      - Карамельный сироп
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Condiment_ChocolatePump
+      TermType: 0
+      Languages:
+      - Chocolate sauce
+      - チョコレートソース
+      - 초콜릿 소스
+      - 巧克力酱
+      - Sốt socola
+      - Schokoladensauce
+      - Соус из чёрного шоколада
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Condiment_CocoaPowder
+      TermType: 0
+      Languages:
+      - cocoa powder
+      - ココアパウダー
+      - 코코아 가루
+      - 可可粉
+      - Bột cacao
+      - Kakaopulver
+      - Какао
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Condiment_HazulnutSyrup
+      TermType: 0
+      Languages:
+      - Hazelnut syrup
+      - ヘーゼルナッツシロップ
+      - 헤이즐넛 시럽
+      - 榛子糖浆
+      - Siro hạt phỉ
+      - Haselnusssirup
+      - Ореховый сироп
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Condiment_MatchaPowder
+      TermType: 0
+      Languages:
+      - matcha powder
+      - 抹茶パウダー
+      - 말차 가루
+      - 抹茶粉
+      - Bột matcha
+      - Matchapulver
+      - Маття
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Condiment_VanillaPowder
+      TermType: 0
+      Languages:
+      - vanilla powder
+      - バニラパウダー
+      - 바닐라 파우더
+      - 香草粉
+      - Bột vani
+      - Vanillepulver
+      - Ваниль
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Condiment_VanillaSyrup
+      TermType: 0
+      Languages:
+      - Vanilla syrup
+      - バニラシロップ
+      - 바닐라 시럽
+      - 香草糖浆
+      - Siro vani
+      - Vanillesirup
+      - Ванильный сироп
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Condiment_WhiteChocolateSyrup
+      TermType: 0
+      Languages:
+      - White chocolate sauce
+      - ホワイトチョコレートソース
+      - 화이트 초콜릿 소스
+      - 白巧克力酱
+      - Sốt socola trắng
+      - weiße Schokoladensauce
+      - Соус из белого шоколада
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: CountingSequence_End_Label
+      TermType: 0
+      Languages:
+      - Flip the sign to 'Closed'
+      - 看板を「Closed」にする
+      - 팻말을 "Closed"로 바꾸세요
+      - 把营业挂牌改成Closed
+      - Quay tấm bảng về chữ「Closed」
+      - Drehe das Schild auf „Closed“
+      - Перевернуть табличку на "Закрыто"
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: CountingSequence_Label
+      TermType: 0
+      Languages:
+      - Close the store
+      - 店を閉める
+      - 가게를 닫으세요
+      - 打烊
+      - Dọn dẹp và đóng cửa tiệm
+      - Schließe das Café
+      - Закрыть магазин
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: DialogueBubble_HighSchoolGirls
+      TermType: 0
+      Languages:
+      - "Mari \"Thanks~! I'll pay you back now!\"\nRemi: \"Ok. Thanks.\"\nMayumi: \"Hey\"\nMayumi \"Wasn't the guy on the bus with us today creepy lookin'?\"\nRemi: \"Yeah, good thing we got off at a different place.\"\nRemi: \"Who knows, he might have done something to harm us.\"\nMari \"Yup. But you know what?\nMari \"Didn't he seem like a dangerous person, too? You know, the guy outside.\"\nRemi: \"Ah! I could hear him breathing from miles away!\"\nRemi: \"The way he looked gave me the shivers.\"\nMayumi: \"Is he still here?\"\nMayumi: \"What! What if he abducts me? Scary!\nMari: \"Don't worry, no one wants to kidnap you.\"\nMayumi: \"What? What's that supposed to mean!?\nRemi: \"But seriously though, should we tell the police or something?\"\nMari \"Hmm. Well technically, he didn't do anything.\nMari: \"And besides, I don't want to get involved in anything creepy\"\nMayumi: \"You're right.\"\nMayumi \"Ah. Maybe he's just another weirdo.\""
+      - "まり「ありがと～！今お金返すね！」\nれみ「うん。ありがと」\nまゆみ「ねぇねぇ。」\nまゆみ「今日一緒にバス乗ってたおっさん、めっちゃキモくなかった？」\nれみ「あ～。あれね。なんかやばい人っぽかったよね。」\nれみ「降りるとこ違ってまじよかったよね。」\nまり「確かに～。あ、でもさ。」\nまり「あの人もやばい人っぽくなかった？ほら、チラズの外にいた人。」\nれみ「あー！鼻息やばかった人ね！」\nれみ「そいつもまじやばかった。ってかなんか怖くなかった？」\nまゆみ「今もいんのかな？」\nまゆみ「えー！私狙いだったらどうしよ～。こわ～い！」\nまり「あんたじゃないから安心しな。」\nまゆみ「え～。ひど～」\nれみ「でもさ。まじな話、警察とかに言った方がいい系？」\nまり「んー。でもそんな別に害とか与えてる感じじゃなかったっぽいし、」\nまり「変に言って恨まれても怖いし・・・」\nまゆみ「まぁただの変な人ってだけかもね。」\nまゆみ「時々いるじゃん？変な奴」"
+      - "마리: \"고마워 ~! 지금 갚을게!\"\"\r\n레미: \"응, 고마워\"\"\r\n마유미: \"야\"\r\n마유미: \"오늘 우리랑 같이 버스 탄 남자 소름끼치게 생겼지 않아?\"\r\n레미: \"맞아, 다른 곳에서 내리길 잘했어.\"\r\n레미: \"우릴 해칠 만한 짓을 했을지 누가 알겠어?\"\r\n마리: \"응 그런데 그거 알아?\"\r\n마리: \"\"그 사람도 위험한 사람처럼 보이지 않았어? 밖에 있는 남자\"\r\n레미: \"아! 그가 숨쉬는 소리가 수 마일 떨어진 곳에서도 들렸어.\"\r\n레미: \"그의 모습은 나를 오싹하게 했어..\"\r\n마유미: \"그는 아직 여기에 있니?\"\r\n마유미: \"날 납치하면 어쩌지? 무서워\"\r\n마리: \"걱정하지마. 아무도 납치 안해\"\r\n마유미: \"뭐? 그게 무슨 말이야?\"\r\n레미: \"진지하게 경찰에 신고해야 되지 않을까?\"\r\n마리: \"흠, 하지만 엄밀히 따지면, 그는 어떤 나쁜짓도 하지 않았어\"\r\n마리: \"내 말은, 난 이 일에 관여하고 싶지 않아.\"\r\n마유미: \"너말이 맞아.\"\r\n마유미: \"그는 그저 괴짜일 뿐이야.\""
+      - "真理 “谢谢~！现在把钱还给你！”\n丽美 “嗯，谢谢。”\n真由美 “欸欸。”\n真由美 “今天在巴士上遇到的那个大叔，超恶心的对吧？”\n丽美 “啊~那个人啊。感觉很糟糕的样子。”\n丽美 “没和他在同一个站下车真好呢。”\n真理 “确实~啊，不过话说回来。”\n真理 “那个人看起来不是也一幅很糟糕的样子吗？就是说，Chilla's门外的那个人啦。”\n丽美 “啊！就是那个鼻子里狂喘气的人吧！”\n丽美 “真的超糟糕啊。话说仔细一想是不是还有点恐怖啊？”\n真由美 “那个人现在还在那吗？”\n真由美 “欸——！要是他盯上我了怎么办~。好可~怕！”\n真理 “放心吧才不会盯上你呢。”\n真由美 “欸~真过分~”\n丽美 “不过。说真的，报警会不会比较好？”\n真理 “唔。不过他也没有想要真正伤害我们的样子。”\n真理 “而且要是因为说了奇怪的话而被他记恨的话就很恐怖了……”\n真由美 “嗐，大概就只是个奇怪的人而已吧。”\n真由美 “那些变态不是时常都会碰到的吗？”"
+      - "Mari「Cảm ơn cậu～! Lát tớ trả tiền cho nhé!」\nRemi「Ừm. Cảm ơn cậu」\nMayumi「Này...」\nMayumi「Chẳng phải thằng cha khi nãy lên cùng chuyến bus trông tởm lắm sao?」\nRemi「À à. Lão ấy chắc cũng chẳng phải loại người bình thường đâu」\nRemi「Cũng may mà lão ấy xuống khác trạm với tụi mình đấy」\nMari「Đúng đấy～ À mà này」\nMari「Thằng kia trông cũng chẳng ổn tí nào, thằng đứng ngoài tiệm kìa」\nRemi「À à! Ở trong này còn nghe được tiếng thở ấy nữa...」\nRemi「Thằng này không bình thường rồi. Mà mấy đứa không thấy sợ sao?」\nMayumi「Hắn vẫn đứng đó á?」\nMayumi「Lỡ hắn nhắm vào mình thì sao? Sợ quá đi mất!」\nMari「Yên tâm. Không ai thèm nhắm vào cậu đâu mà lo」\nMayumi「Ôi trời ơi, ngôn từ thật tệ bạc...」\nRemi「Mà này. Nói nghiêm túc chứ chúng ta có nên gọi cảnh sát không nhỉ?」\nMari「Hmm... Mà hắn cũng vẫn chưa gây hại gì cả mà」\nMari「Mà tớ cũng chẳng muốn dính dáng vào mấy chuyện này...」\nMayumi「Có khi cũng chỉ là mấy loại kì quặc nào đó thôi nhỉ」\nMayumi「Lâu lâu cũng xuất hiện ấy? Mấy thằng kì quặc」"
+      - "Mari: „Danke~! Ich zahls dir jetzt zurück!“\nRemi: „Ok. Danke.“\nMayumi: „Hey“\nMayumi: „Der Typ heute im Bus sah echt gruselig aus, oder?“\nRemi: „Ja, zum Glück sind wir woanders ausgestiegen.“\nRemi: „Wer weiß, vielleicht hätte er uns was angetan.“\nMari: „Yep. Aber wisst ihr was?“ \nMari: „Sah er nicht auch gefährlich aus? Ihr wisst schon, der Typ draußen.“\nRemi: „Ah! Ich konnte ihn meilenweit atmen hören!“\nRemi: „So wie er mich ansah lief es mir eiskalt den Rücken runter.“\nMayumi: „Ist er noch da?“\nMayumi: „Was wenn er mich entführt? Gruselig!“\nMari: „Keine Sorge, dich will keiner entführen.“\nMayumi: „Wie bitte? Was soll das denn heißen!?“\nRemi: „Aber mal Spaß beiseite, sollten wir nicht der Polizei Bescheid geben oder so?“\nMari: „Hmm. Nunja, eigentlich hat er ja nichts gemacht.“\nMari: „Außerdem will ich nicht in irgendwas Unheimliches verwickelt werden.“\nMayumi: „Du hast recht.“\nMayumi: „Vielleicht ist er einfach nur irgendein Spinner.“"
+      - "Мари: \"Спасибо~! Сейчас верну деньги!\"\nРеми: \"Хорошо. Спасибо.\"\nМаюми: \"Эй\"\nМаюми: \"Разве тот парень, что ехал с нами в автобусе не выглядел жутко?\"\nРеми: \"Ага, хорошо, что мы вышли на другой остановке.\"\nРеми: \"Кто знает, он мог бы и навредить нам.\"\nМари: \"Угу. Но знаешь что?\"\nМари: \"А тот парень не выглядел опасным? Что был снаружи.\"\nРеми: \"Ух! Я чувствовала его дыхание за несколько миль!\"\nРеми: \"Меня аж в дрожь бросило от одного его вида.\"\nМаюми: \"А он всё ещё здесь?\"\nМаюми: \"Что! Что если он меня похитит? Так страшно!\"\nМари: \"Не волнуйся, никто не собирается тебя похищать.\"\nМаюми: \"Что? Что это вообще значит!?\"\nРеми: \"Но, если серьёзно, разве мы не должны сообщить в полицию или что-то в этом роде?\"\nМари: \"Хмм. Ну, формально он ничего не сделал.\"\nМари: \"Кроме того, мне не хочется втягиваться во что-то жуткое\"\nМаюми: \"Да, ты права.\"\nМаюми: \"Ах. Может это просто очередной чудак.\""
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Dialogue_Charao
+      TermType: 0
+      Languages:
+      - "Shoya: \"You're cute. Can I have your number?\"\nUm... Would you like to order anything...?\nShoya: \"Hmm... Your heart! \"\n...\nShoya: \"I think I'll go with your recommendation!\"\nShoya: \"What's your name? Tell me your name!\"\nOur recommendation would be the limited time only Double Chocolate Chillapucino.\nShoya: \"I see. What's your phone number?\"\n...\nShoya: \"I'm that good-looking, aren't I? I'd lose words myself! I'm quite popular around here.\"\nShoya: \"Now is your chance.☆\""
+      - "しょうや「君、かわいいね。連絡先教えてよ。」\nあの・・・。ご注文は・・・？\nしょうや「んー。君のハート！なんてネ☆」\nしょうや「ははっ☆そうだな～。君のおすすめがいいかな！」\nしょうや「ってか君、何ちゃん？名前教えてよ！」\nおすすめは期間限定のダブルチョコレートチラペチーノになります。\nしょうや「そっかー。名前と連絡先は？」\n・・・・・・・・・・・・・・\nしょうや「ほら、俺ってイケメンぢゃん？だから結構モテちゃうんだけど～。」\nしょうや「今がチャンスだよ☆」"
+      - "쇼야: \"귀엽네요. 번호 좀 주세요\"\r\n뭐 주문하시겠어요?\r\n쇼야: \"음... 당신 마음이요! 농담이에요!\"\r\n쇼야: \"하하. 그런것 같네요! 추천해주세요!\"\r\n쇼야: \"이제 주문 했으니. 이름이 뭐에요? 이름을 말해주세요!\"\r\n저의 추천은 제한된 시간에만 주문 가능한 더블 초콜릿 칠라푸치노 입니다.\r\n쇼야: \"알겠어요. 번호가 뭐에요?\"\r\n····································\r\n쇼야: \"저 잘생겼죠? 나도 할 말이 없어요! 저는 이 근처에서 꽤 인기가 있어요.\"\"\r\n쇼야: \"지금이 기회야.☆\""
+      - "翔也“你好可爱啊。能留个电话吗？”\n那个……您要点什么……？\n翔也 “我要——你的心！开玩笑的☆” \n翔也 “哈哈☆这样啊~。那就要个你推荐的吧！”\n翔也 “话说你是谁啊？把名字告诉我吧！”\n我推荐期间限定的双倍巧克力卡布奇诺。\n翔也 “这样啊——。名字和电话呢？”\n…………\n翔也 “看吧，我还挺帅的吧？所以我其实还挺受欢迎的哦~。”\n翔也 “现在就是你的机会哟☆”"
+      - "Shoya「Em à, em đẹp lắm. Cho anh số điện thoại nào」\nXin lỗi... Quý khách gọi món gì ạ...?\nShoya「Hmm. Trái tim của em! Ahihi ☆」\nShoya「Haha ☆ Đúng rồi nhỉ? Chỉ cần là món em gợi ý là được!!!」\nShoya「Mà em ơi, em tên gì ấy? Cho anh biết tên nào!」\nChúng tôi xin phép gợi ý quý khách về sản phẩm giới hạn trong khoảng thời gian này là Double Chocolate Chillapucino.\nShoya「À ừ nhỉ... Thế em tên gì, nhà ở đâu?」\n・・・・・・・・・・・・・・\nShoya「Nào em ơi, sáng sớm thức dậy, anh bỗng thấy mình quá đẹp trai, anh đẹp trai đến thế này cơ mà? Vậy nên nhiều em khác theo đuổi lắm đấy～」\nShoya「Bây giờ chính là cơ hội của em đấy ☆」"
+      - "Shoya: „Du bist süß. Kann ich deine Nummer haben?“\nEhm, wollen Sie was bestellen...?\nShoya: „Hmm... Dein Herz!“\n...\nShoya: „Ich denke, ich richte mich nach deiner Empfehlung.“\nShoya: „Wie heißt du? Sag mir deinen Namen!“\nWir können den für nur limitierte Zeit verfügbaren Double Chocolate Chillappucino empfehlen.\nShoya: „Verstehe. Was ist deine Handynummer?“\n...\nShoya: „Ich sehe echt gut aus, nicht wahr? Da würde es mir auch die Sprache verschlagen! In dieser Gegend bin ich echt beliebt.“\nShoya: „Jetzt ist deine Chance.☆“"
+      - "Сёя: \"А ты очень милая. Можно взять номер?\"\nЭм... Желаете что-то заказать...?\nСёя: \"Хмм... Твоё сердечко! \"\n...\nСёя: \"Думаю, я закажу что-нибудь из твоих рекомендаций!\"\nСёя: \"Как тебя зовут? Назови свое имя!\"\nСегодня наше кафе рекомендует попробовать Шоколадный Чиллапучино.\nСёя: \"Понял. Так какой у тебя номерок?\"\n...\nСёя: \"Я такой красавчик, не правда ли? Да я бы и сам язык проглотил! Я здесь довольно популярен.\"\nСёя: \"Это твой шанс.☆\""
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Dialogue_Charao_1
+      TermType: 0
+      Languages:
+      - "Shoya: \"Just contact me! Ok?\"\nGive him a fake phone number \nOrder Double Chocolate Chillapucino"
+      - "しょうや「連絡先だけでも！ネ？」\n噓の連絡先を教える\nダブルチョコレートチラペチーノにしますね！"
+      - "쇼야: \"연락주세요. 알겠죠?\"\r\n가짜 전화번호를 주기\r\n나는 더블 초콜릿 칠라푸치노를 시킬거야!"
+      - "翔也 “不想告诉名字的话只留个电话也可以！好吧？”\n告诉了假的电话号码\n双倍巧克力卡布奇诺下单了！"
+      - "Shoya「Cho anh số điện thoại thôi cũng được mà! Nhé?」\nCho số điện thoại giả\nMón hàng của quý khách sẽ là Double Chocolate Chillapucino!"
+      - "Shoya: „Kontaktier mich einfach! Ok?“\nGib ihm eine falsche Handynummer\nBestelle Double Chocolate Chillappucino"
+      - "Сёя: \"Просто свяжись со мной! Ладно?\"\nДать ему фальшивый номер \nПринять заказ: Шоколадный Чиллапучино"
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Dialogue_Charao_1_1
+      TermType: 0
+      Languages:
+      - 'Shoya: "Thanks, I''ll definitely call you."'
+      - しょうや「ありがとッ☆絶対連絡するネ☆注文はなんでもいいよ！」
+      - '쇼야: "고마워요, 내가 꼭 전화할게요"'
+      - 翔也 “谢谢☆绝对会打电话的哦☆点单的话随便来个什么都行！”
+      - Shoya「Cảm ơn em ☆ Chắc chắn anh sẽ gọi em ☆ Còn gọi món thì cái gì cũng được!」
+      - 'Shoya: „Danke, ich werde dich auf jeden Fall anrufen.“'
+      - 'Сёя: "Спасибо, я обязательно позвоню."'
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Dialogue_Charao_1_2
+      TermType: 0
+      Languages:
+      - "Shoya: \"What's with the attitude!?\" \nShoya: \"You'll regret this! I'm going home\""
+      - "しょうや「人が下手に出てあげてるってのにその態度は何だよ！」\nしょうや「しらけたわ。もう帰る！」"
+      - "쇼야: \"왜 그런 태도야!\"\r\n쇼야: \"당신은 후회할거야!\""
+      - "翔也 “就算你不擅长和人打交道，这又是副什么态度！”\r\n翔也 “算了，我回去了！”"
+      - "Shoya「Người khác đã xuống nước như vậy rồi mà vẫn cứ cái thái độ như vậy là sao hả???」\nShoya「Xàm xàm xàm xàm xàm. Tao về!!!」"
+      - "Shoya: „Wie bist du denn drauf!?“\nShoya: „Das wirst du bereuen! Ich geh nach Hause.“"
+      - "Сёя: \"Да что с тобой не так!?\" \nСёя: \"Ты об этом ещё пожалеешь! Я ухожу домой\""
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Dialogue_Coworker
+      TermType: 0
+      Languages:
+      - "Sorry, I'm late.\nFunahashi Senpai: \"Be careful. Next time I'm going to tell the manager.\"\nI am very sorry.\nI'll be careful.\nFunahashi Senpai: \"Being careful is not enough.\"\nFunahashi Senpai: \"Tell me you won't be late.\"\nFunahashi Senpai: \"Do you understand?\"\nYes, sir. I will not be late again.\nFunahashi Senpai: \"You also mess up some orders, don't you?\"\nFunahashi Senpai: \"If you have any trouble with the order, There are some tutorial videos for you, so look through it.\"\nOkay. I'll take a look.\nFunahashi Senpai: \"Oh, and one more thing.\"\nFunahashi Senpai: \"Make sure to leave your phone in the locker\"\nFunahashi Senpai: \"You better not be texting anyone during work!\"\nYes, sir"
+      - "遅れてしまいました、すみません\n船橋先輩「おまえ気をつけろよ。次は店長にチクるからな」\n本当にすみません。ありがとうございます。\nこれからは気を付けます。\n船橋先輩「気を付けるだけじゃ足りないんだよ」\n船橋先輩「遅れないって言えよ」\n船橋先輩「分かったか？」\nはい。もう遅れません。\n船橋先輩「お前、オーダーの時あたふたするだろ？」\n船橋先輩「オーダーに困ったときのために、参考にビデオテープを撮っておいたから目を通しておけ。」\nわかりました。\n船橋先輩「そして間違えたドリンクはちゃんとごみ箱に捨てとけよ。」\n船橋先輩「あ、あと　もう一つ」\n船橋先輩「携帯電話・諸々は必ずロッカーに入れとけ」\nわかりました。"
+      - "미안해요, 늦었어요.\nFunahashi 선배: \"조심해요. 다음번에는 매니저에게 말할게요.\"\n너무 미안해요.\n조심할게요.\nFunahashi 선배: \"조심하는 것만으로는 부족해.\"\nFunahashi 선배: \"늦지 않을 거라고 말해줘.\"\nFunahashi 선배: \"이해했어요?\"\n알겠습니다. 다시는 늦지 않을게요.\nFunahasi 선배: \"주문 받으면 가끔 당황하죠, 그렇죠?\"\nFunahasi 선배: \"주문에 문제가 있으면 튜토리얼 비디오를 몇 개 찍었으니까 확인하세요.\"\n알겠어요. 고맙습니다\nFunahashi 선배: \"아, 그리고 한 가지 더.\"\nFunahashi 선배: \"실수로 잘못 만들면 휴지통에 음료를 버리세요.\""
+      - "抱歉我迟到了\n船桥前辈 “你可要注意点啊。下次我就告诉店长了。”\n真的很对不起。谢谢您的理解。\n今后我一定注意。\n船桥前辈 “光是“以后注意”可没用。”\n船桥前辈 “要说“以后不会迟到了”。”\n船桥前辈 “明白了吗？”\n是。以后不会迟到了。\n船桥前辈 “你啊，客人点单的时候老是慌慌张张的对吧？”\n船桥前辈 “要是点单的时候感到迷惑的话，就好好去看看参考录像带吧。”(白板上有配料表)\n明白了。\n船桥前辈 “还有，弄错了的饮料要好好扔进垃圾桶里。”\n船桥前辈 “啊，还有一件事情。”\n船桥前辈 “手机和其他一些杂物务必放进储物柜里。”\n明白了。"
+      - "Em xin lỗi vì hôm nay đã đến trễ ạ.\nCấp trên Funahashi「Nhớ mà đến đúng giờ đi chứ. Lần sau tao mách quản lý đấy」\nEm thật lòng xin lỗi về việc này ạ. Cảm ơn anh vì đã châm chước ạ.\nEm sẽ cố gắng chú ý hơn trong những lần sau ạ.\nCấp trên Funahashi「Chỉ mỗi chú ý thì sao mà đủ hả?」\nCấp trên Funahashi「Mày phải nói là sẽ không đến trễ nữa」\nCấp trên Funahashi「Hiểu không?」\nDạ em hiểu. Em sẽ không đến trễ nữa.\nCấp trên Funahashi「Có vẻ mày vẫn còn luống cuống với công việc đúng không nhỉ?」\nCấp trên Funahashi「Tao đã chuẩn bị sẵn mấy cuộn băng hướng dẫn pha chế rồi, cứ lấy mà xem」\nEm hiểu rồi ạ.\nCấp trên Funahashi「Còn món nào làm nhầm thì nhớ vứt vào thùng rác」\nCấp trên Funahashi「À, còn một điều nữa」\nCấp trên Funahashi「Điện thoại này nọ thì phải cất hết vào tủ khóa đấy」"
+      - "Entschuldigung, ich habe mich verspätet.\nFunahashi Senpai: „Sei vorsichtig. Beim nächsten Mal werde ich es dem Manager erzählen.“\nEs tut mir furchtbar leid.\nIch werde verantwortungsvoller sein.\nFunahashi Senpai: „Das reicht aber nicht.“\nFunahashi Senpai: „Sag mir, dass du dich nicht nochmal verspäten wirst.“\nFunahashi Senpai: „Hast du verstanden?“\nJa, Sir. Ich werde in Zukunft pünktlich sein.\nFunahashi Senpai: „Außerdem hast du ein paar Bestellungen vermasselt, nicht wahr?“\nFunahashi Senpai: „Falls du Probleme mit einer Bestellung hast, gibt es Tutorial Videos zum Ansehen für dich.“\nOkay. Ich schau sie mir an.\nFunahashi Senpai: „Oh, und noch etwas.“\nFunahashi Senpai: „Leg dein Handy in den Spind.“\nFunahashi Senpai: „Während der Arbeit wird nicht getextet!“\nJa, Sir."
+      - "Извините за опоздание.\nФунахаси Сэмпай: \"Будь осторожна. В следующий раз я доложу менеджеру.\"\nЯ дико извиняюсь.\nВпредь буду осторожна.\nФунахаси Сэмпай: \"Быть просто осторожной недостаточно.\"\nФунахаси Сэмпай: \"Скажи, что больше не опоздаешь.\"\nФунахаси Сэмпай: \"Ты меня поняла?\"\nДа, сэр. Я больше не опоздаю.\nФунахаси Сэмпай: \"И иногда ты путаешься с заказами, не так ли?\"\nФунахаси Сэмпай: \"Если у тебя возникают какие-то проблемы, здесь есть несколько видеоруководств, так что посмотри их.\"\nХорошо. Я взгляну.\nФунахаси Сэмпай: \"Ох, и ещё кое-что.\"\nФунахаси Сэмпай: \"Не забудь оставить свой телефон в шкафчике\"\nФунахаси Сэмпай: \"Нечего переписываться во время работы!\"\nДа, сэр"
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Dialogue_Coworker1
+      TermType: 0
+      Languages:
+      - "Funahashi Senpai: \"Hey, seriously?\"\nFunahashi Senpai: \"You're late again. Did you oversleep?\"\nI'm...So sorry...\nFunahashi Senpai: \"No, not, 'I'm so sorry~'. \nFunahashi Senpai: I want you to NOT. BE. LATE.\"\nFunahashi Senpai: \"This is the second time.\"\nI'm sorry...\nFunahashi Senpai: \"A little more enthusiasm would help don't you think?\"\nFunabashi Senpai: \"Why don't you ask your mama to wake you up?\"\n..."
+      - "船橋先輩「おいまじかよ」\n船橋先輩「また遅刻かよ。寝坊か？」\nいや………すみません…\n船橋先輩「だからすみませんじゃないって。」\n船橋先輩「2回目だぞ？」\n船橋先輩「もっとやる気出せよ。三男の俺でさえこんなにしっかりしてんだぞ？」\n船橋先輩「ママに起こしてもらえないのかよ？」\nすみません…"
+      - "Funahashi 선배: \"야, 실화야?\"\r\nFunahashi 선배: \"또 늦었구나. 늦잠 잤어요?\"\r\n아니 ..... 아니 ..... 미안해요 ...\r\nFunahashi 선배: \"미안해하지말고 더잘해.\"\r\nFunahashi 선배: \"늦은게 두번째야.\"\r\nFunahashi 선배: \"동기부여를하자. 알겠지?\"\r\nFunahashi 선배: \"한숨, 알람을 맞추면 안되요?\"\r\n죄송합니다..."
+      - "船桥前辈 “喂你给我来真的吗？”\n船桥前辈 “又迟到了。是睡过头了？”\n不……抱歉……\n船桥前辈 “所以说不要说“抱歉”了。”\n船桥前辈 “这是第二次了哦？”\n船桥前辈 “再拿出点干劲吧。连我这家里排行老三的都这么认真工作了哦？”\n船桥前辈 “要不然让你妈妈叫你起床吧？”\n抱歉……"
+      - "Cấp trên Funahashi「Này này con kia, mày đùa tao à?」\nCấp trên Funahashi「Lại trễ nữa đấy. Mày ngủ quên à?」\nDạ không ạ......... Em xin lỗi...\nCấp trên Funahashi「Xin lỗi cái gì cơ?」\nCấp trên Funahashi「Lần thứ 2 rồi đấy?」\nCấp trên Funahashi「Phải toát ra động lực làm việc đi chứ. Con út như tao đây còn làm được việc mà?」\nCấp trên Funahashi「Mày không nhờ mẹ mày gọi dậy được à?」\nEm xin lỗi..."
+      - "Funahashi Senpai: „Hey, ernsthaft?“\nFunahashi Senpai: „Du bist schon wieder zu spät. Hast du verschlafen?“\nEs... tut mir so leid...\nFunahashi Senpai: „Nein, nicht »Es tut mir so leid«“\nFunahashi Senpai: „Du sollst GEFÄLLIGST. PÜNKTLICH. SEIN.“\nFunahashi Senpai: „Das ist schon das zweite Mal.“\nEntschuldigung...\nFunahashi Senpai: „Etwas mehr Begeisterung würde gut tun, denkst du nicht?“\nFunahashi Senpai: „Warum fragst du nicht deine Mutter, ob sie dich wecken kann?“\n..."
+      - "Фунахаси Сэмпай: \"Эй, ты серьёзно?\"\nФунахаси Сэмпай: \"Снова опоздала. Ты что, проспала?\"\nЯ...дико извиняюсь...\nФунахаси Сэмпай: \"Нет, никаких извинений~'. \nФунахаси Сэмпай: Я хочу, чтобы ТЫ. НЕ. ОПАЗДЫВАЛА.\"\nФунахаси Сэмпай: \"Это уже второе предупреждение.\"\nМне очень жаль...\nФунахаси Сэмпай: \"Немного энтузиазма тебе бы не помешало, не думаешь?\"\nФунахаси Сэмпай: \"Почему бы тебе не просить свою мать будить тебя?\"\n..."
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Dialogue_Coworker2
+      TermType: 0
+      Languages:
+      - "Funahashi Senpai: \"Today is your first closing shift.\"\nI have a question. Do you get strange customers around at night?\nFunahashi Senpai: \"Well, sometimes we do. Just brush it off if they come. Focus on your work. There's plenty to do.\"\nActually...I'm afraid I might be being stalked.\nFunahashi Senpai: \"Haha! You want me to believe someone is interested in the likes of YOU?\"\nFunahashi Senpai: \"I guess I'll come flying to help you if anything ever happens! Haha!\""
+      - "船橋先輩「今日は初の閉店までのシフトだな」　\nはい。夜は変なお客さんとか来るんですか？\n船橋先輩「まあ、たまにいるよ。そんなことより仕事に集中しろ。やることはいっぱいあるんだから。」\n実は…私ストーカーに遭ってるかもしれなくて、怖いんです\n船橋先輩「ははは！誰もお前なんか興味ねぇよ」\n船橋先輩「なんかあったら俺が助けてやるよ。ははは！」"
+      - "Funahashi 선배: \"오늘은 가게가 문을 닫을 때까지의 첫 근무입니다.\"\r\n질문있어요. 이 시간대에 이상한 손님들 있나요?\r\nFunahashi 선배: \"글쎄, 가끔은 그렇지. 그런 손님이 오면 그냥 아무렇게나 말해. 일에 집중하고. 할 일은 많지.\"\"\r\n사실 ... 저는 스토킹을 당할까봐 무서워요.\r\nFunahasi 선배: \"하하! 아무도 너한테 관심이 없어.\"\r\nFunahasi 선배: \"이제 일하러 가자.\""
+      - "船桥前辈 “今天是你第一次轮晚班吧。”\r\n是，晚上会有奇怪的客人过来吗？\r\n船桥前辈 “嗐，有时候会有。比起那种事情，还是把精力放在工作上吧。还有很多工作要做的哦。”\r\n其实……我可能遇到跟踪狂了，挺害怕的。\r\n船桥前辈 “哈哈哈！谁会对你感兴趣啊。”\r\n船桥前辈 “要是遇到了跟踪狂的话，我就来帮你吧。哈哈哈！”"
+      - "Cấp trên Funahashi「Hôm nay là buổi đầu tiên làm đến lúc đóng cửa luôn nhỉ」　\nVâng ạ. Buổi tối thì có những khách kì quặc lui tới đây không ạ?\nCấp trên Funahashi「Mà, lâu lâu thì cũng có. Quan trọng hơn là nên chú tâm vào công việc đi. Còn nhiều thứ để làm lắm đấy」\nThực ra... có vẻ đang có ai đó lén theo em, em đang rất sợ.\nCấp trên Funahashi「Hahaha!!! Chẳng ai thèm mày đâu」\nCấp trên Funahashi「Mà có chuyện gì xảy ra thì tao sẽ cứu cho. Háháhá!!!」"
+      - "Funahashi Senpai: „Heute ist deine erste Schlussschicht.“\nIch habe eine Frage. Kommen nachts seltsame Kunden?\nFunahashi Senpai: „Ja, manchmal schon. Lass dich von ihnen nicht ablenken. Konzentriere dich auf deine Arbeit. Es gibt eine Menge zu tun.“\nAlso... Ich fürchte, jemand stalkt mich.\nFunahashi Senpai: „Haha! Du willst mir weismachen, dass jemand an einer wie DIR interessiert ist?“\nFunahashi Senpai: „Ich komme dir zu Hilfe geflogen wenn was passiert! Haha!“"
+      - "Фунахаси Сэмпай: \"Сегодня твоя первая ночная смена с закрытием магазина.\"\nУ меня есть вопрос. К вам не приходят странные клиенты по ночам?\nФунахаси Сэмпай: \"Ну, иногда такое бывает. Просто не обращай внимания. Сосредоточься на работе. Всегда есть чем заняться.\"\nНа самом деле...Боюсь, что меня преследуют.\nФунахаси Сэмпай: \"Ха-ха! Хочешь, чтобы я поверил, что кому-то интересны такие, как ТЫ?\"\nФунахаси Сэмпай: \"Да я тут же примчусь на помощь, если что-то случится! Ха-ха!\""
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Dialogue_Coworker3
+      TermType: 0
+      Languages:
+      - "Funahashi Senpai: God! \nFunahashi Senpai: You scared the shit out of me! \nFunahashi Senpai: Leave me alone when I'm in the restroom... \nFunahashi Senpai: God dammit... \nFunahashi Senpai: Get to work!"
+      - "船橋先輩「！！」\n船橋先輩「驚かせんじゃねーよ！」\n船橋先輩「ト、トイレくらい、ひ、ひとりでさ、させろよ…」\n船橋先輩「ったく…」\n船橋先輩「早く仕事しろ！」"
+      - "Funahashi 선배: 오 이런!\r\nFunahashi 선배: 깜짝 놀랐잖아!\r\nFunahashi 선배: 저 혼자 화장실 좀 다녀올게요.\r\nFunahashi 선배: 빌어먹을...\r\nFunahashi 선배: 일하자!"
+      - "船桥前辈 “！！”\r\n船桥前辈 “别吓我啊！”\r\n船桥前辈 “厕、厕所的话，一、一个人也、也能上的……”\r\n船桥前辈 “真是的……”\r\n船桥前辈 “赶紧去工作！”"
+      - "Cấp trên Funahashi「！！」\nCấp trên Funahashi「Mày làm tao phọt hết cả ra rồi này!!!」\nCấp trên Funahashi「Ít nhất thì... mày cũng phải để tao... đi vệ sinh một mình đi chứ...」\nCấp trên Funahashi「Thật là...」\nCấp trên Funahashi「Lo mà làm việc đi!!!」"
+      - "Funahashi Senpai: „Gott!“\nFunahashi Senpai: „Scheiße, hast du mich erschrocken!“\nFunahashi Senpai: „Lass mich in Ruhe wenn ich auf der Toilette bin...“\nFunahashi Senpai: „Gott verdammt...“\nFunahashi Senpai: „Mach dich an die Arbeit!“"
+      - "Фунахаси Сэмпай: Боже! \nФунахаси Сэмпай: Ты до смерти меня напугала! \nФунахаси Сэмпай: Не беспокой меня, пока я в уборной... \nФунахаси Сэмпай: Чёрт возьми... \nФунахаси Сэмпай: За работу!"
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Dialogue_EndingWatchingTV
+      TermType: 0
+      Languages:
+      - "...\nThe cable is acting weird again.\nI should call the owner.\n...\n\n...\nWhere's my phone?"
+      - "...\nテレビのケーブルがまた変になってる。\nオーナーに電話しよ。\n...\n\n...\nあれ⁉携帯どこいった？"
+      - "...\r\n케이블이 또 이상하네\r\n주인한테 전화해야겠다\r\n...\r\n\r\n...\r\n내 전화기 어딨지?\""
+      - "……\r\n电视机的插头又出问题了。\r\n给房东打电话吧。\r\n……\r\n\r\n……\r\n欸！？手机去哪了？"
+      - "...\nCáp TV bị làm sao ấy nhỉ?\nPhải gọi cho chủ hộ thôi.\n...\n\n...\nỦa!? Điện thoại mình đâu rồi nhỉ?"
+      - "...\nMit dem Kabel stimmt wieder was nicht.\nIch sollte den Besitzer anrufen.\n...\n\n...\nWo ist mein Handy?"
+      - "...\nКабель снова ведет себя странно.\nНужно позвонить владельцу.\n...\n\n...\nГде мой телефон?"
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Dialogue_Gaijin
+      TermType: 0
+      Languages:
+      - "Here's my order\r\n\r\nAh!\r\nHey girl!\r\nThank you very much.\r\nHm?\r\nHaha! \r\nYou look impressed.\r\nNo need to 'nihongo jozu' me.\r\nI've been living here for more than 15 years.\r\nHey girl.\r\nSomething's not right about this place. \r\nI didn't think that because I'm not around town. \r\nSomething about this store.\r\n...\r\nMaybe because of that guy over there\r\n#1\r\n...\r\n#2\r\n...\r\n#3\r\n...?\r\n#2\r\nHuh\r\nI guess it was just my imagination.\r\nAre you haunted by any chance? \r\nWell maybe I am\r\nHaha. \r\nEither way I'm running late so I'm gonna have to go. \r\nSo long!"
+      - "ジェイムズ「CoffeeとAmerican WaffleとApple PieとCaramel Sconeをお願いします。」\r\n申し訳ありません。もう一度ゆっくりお願いします。\r\nジェイムズ「すみません。早すぎましたね。」\r\nジェイムズ「CoffeeとAmerican WaffleとApple PieとCaramel Sconeです。」\r\nジェイムズ「注文は以上です。」\r\n\r\nジェイムズ「どうもありがとうございました。」\r\n日本語お上手ですね。\r\nジェイムズ「ありがとうございます。」\r\nジェイムズ「日本に住んで15年以上経つんです。」\r\nそうなんですね。長いですね。\r\nジェイムズ「私は毎回Coffeeを頼むのですが」\r\nジェイムズ「最近味が違うことがあるんです。」\r\nジェイムズ「大丈夫ですか？」\r\nえ・・・・・？\r\nジェイムズ「お姉さん」\r\nジェイムズ「ここは何か変ではないですか？」\r\nジェイムズ「このお店は、何か・・・」\r\n..。\r\nジェイムズ「あそこにいる彼は知り合いですか？」\r\n#1\r\n..。\r\n#2\r\n..。\r\n#3\r\n...？\r\n#2\r\nジェイムズ「・・・」\r\nジェイムズ「私の気のせいだったのかもしれません。」\r\nジェイムズ「もしかしたらお姉さん、呪われているかもしれませんよ。」\r\nジェイムズ「はたまた、私が呪われているのかも。」\r\nジェイムズ「なーんて。」\r\nジェイムズ「すみません。もういかないと。」\r\nジェイムズ「では、また！」"
+      - "여기 주문이요\r\n\r\n아!\r\n아가씨!\r\n감사합니다.\r\n흠?\r\n하하!\r\n감동해 보여요.\r\n니혼고 조즈'는 필요 없어\r\n나는 15년 이상 여기에 살고있어요.\r\n아가씨.\r\n이 곳에 뭔가가 이상해요.\r\n나는 내가 가이진이기 때문에 그렇게 생각하지 않았다.\r\n이 가게에 관한 것.\r\n...\r\n저기 있는 저 남자 때문인지도\r\n#1\r\n...\r\n#2\r\n...\r\n#3\r\n...?\r\n#2\r\n흠\r\n내 상상력 이었나봐요.\r\n혹시 귀신이 들립니까?\r\n음 어쩌면 나일수도\r\n하하.\r\n어쨌든 난 늦었으니까 가봐야겠어\r\n안녕!\""
+      - "詹姆士 “我要点Coffee、American Waffle、Apple Pie和Caramel Scone。”\n非常抱歉。请再说一遍。\n詹姆士 “抱歉抱歉。”\n詹姆士 “咖啡、华夫饼干、苹果派和焦糖烤饼。”\n詹姆士 “我要点这几样。”\n\n詹姆士 “非常感谢。”\n您的日语很流利呢。\n詹姆士 “谢谢夸奖。”\n詹姆士 “我在日本住了至少15年了。”\n这样啊，时间真长呢。\n詹姆士 “我总是很依赖Coffee呢。”\n詹姆士 “不过最近感觉味道有些变化。”\n詹姆士 “你们没出什么问题吧？”\n欸……？\n詹姆士 “店员小姐”\n詹姆士 “这里是不是有什么奇怪的东西？”\n詹姆士 “这间店里，有什么东西……”\n……\n詹姆士 “那个男人是你熟人吗？”\n#1\n……\n#2\n……\n#3\n……？\n#2\n詹姆士 “……”\n詹姆士 “应该是我的错觉吧。”\n詹姆士 “小姐你说不定是被诅咒了。”\n詹姆士 “又或者说，被诅咒的人其实是我。”\n詹姆士 “——开玩笑的。”\n詹姆士 “抱歉，我得走了。”\n詹姆士 “下次再见！”"
+      - "James「Chotamộtphầncàphêvàmộtphầnbánhquếmỹvàmộtphầnbánhtáovàmộtphầnbánhnướngcaramel」\nXin lỗi quý khách. Xin quý khách hãy đọc lại một lần nữa, và chậm hơn ạ.\nJames「Xin lỗi nhé. Có vẻ ta nói hơi nhanh」\nJames「Là cà phê và bánh quế Mỹ và bánh táo và bánh nướng caramel」\nJames「Hết!!!」\n\nJames「Cảm ơn cô rất nhiều」\nBác nói tiếng Nhật giỏi thật đấy.\nJames「Cảm ơn cô」\nJames「Ta đã ở Nhật hơn 15 năm rồi」\nLà vậy ạ? Bác ở đây lâu thật đấy.\nJames「Lần nào ta cũng gọi cà phê ở đây hết」\nJames「Dạo này vị cũng hơi bị khác tí」\nJames「Cô ổn không đấy?」\nSao vậy ạ......?\nJames「Này」\nJames「Ở đây chẳng phải có gì đó kì lạ lắm sao?」\nJames「Cửa tiệm này, có gì đó...」\n...\nJames「Cô có quen người đàn ông đứng ngoài đó không?」\n#1\n...\n#2\n...\n#3\n...?\n#2\nJames「・・・」\nJames「Có khi do ta tưởng tượng vậy thôi」\nJames「Hay có khi cô bị nguyền rủa rồi đấy」\nJames「Hoặc cũng có thể ta bị nguyền rủa rồi」\nJames「Ta đùa thôi」\nJames「Xin lỗi. Ta phải đi đây」\nJames「Hẹn gặp lại nhé!」"
+      - "Hier ist meine Bestellung.\r\n\r\nAh!\r\nHey junge Frau!\r\nVielen Dank.\r\nHm?\r\nHaha!\r\nSie sehen beeindruckt aus.\r\nKein Grund, mein japanisch zu loben.\r\nIch lebe hier bereits seit mehr als 15 Jahren.\r\nHey junge Frau.\r\nIrgendwas stimmt mit diesem Ort nicht.\r\nIrgendwas hat dieser Laden.\r\n...\r\nVielleicht liegt es an dem Kerl da drüben.\r\n#1\r\n...\r\n#2\r\n...\r\n#3\r\n...?\r\n#2\r\nHuh.\r\nHabe ich mir wohl nur eingebildet.\r\nWerden Sie möglicherweise von Geistern verfolgt?\r\nNun, vielleicht werde ich das.\r\nHaha.\r\nWie dem auch sei, ich bin spät dran also muss ich jetzt gehen.\r\nAuf Wiedersehen!"
+      - "Вот мой заказ\n\nAх!\nЭй, девочка!\nОгромное спасибо.\nМм?\nХа-ха! \nВыглядишь впечатленной.\nНе нужно так удивляться моему японскому.\nЯ живу здесь уже больше 15 лет.\nЭй, девочка.\nЧто-то с этим местом не так. \nНе думаю, что это из-за того, что мы не в городе. \nЕсть что-то странное в этом заведении.\n...\nМожет из-за того парня\n#1\n...\n#2\n...\n#3\n...?\n#2\nХм\nВидимо, это просто моё воображение.\nТебя случайно не преследуют? \nА может быть это я\nХа-ха. \nВ любом случае, я опаздываю, так что мне нужно идти. \nДо встречи!"
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Dialogue_GlassesGuy
+      TermType: 0
+      Languages:
+      - "Takashi said, \"Did you say Chilla's Coffee? I've never been to one of these fancy places before.\"\nTakashi: \"I feel uneasy. There's something strange about this place...\"\nTakashi: \"My daughter seems to be a fan of this place, and now I'm here...However...\"\nTakashi: \"Err...I'll leave the drinks to you.\"\nTakashi \"Oh, and I'd like to get 2 of them\"\nWould you want a latte and a coffee?\nTakashi: \"Oh. That'll be just fine. It's really uncomfortable here...\"\n・・・・・・・・\nTakashi: \"However...How can you charge such a price for something like this?\"\n\nTakashi \"What is this? This is just awful! What the hell is this?\"\nTakashi: \"I can't drink this stuff!? I'm never coming back!\""
+      - "たかし「チラーズコーヒーと言ったか？こういうシャレた店は初めてなんだ。」\nたかし「どうも落ち着かない。この店はなんか変だよな・・・。」\nたかし「娘が好きみたいでよく飲んでいるから来てみたんだが・・・。」\nたかし「飲み物は君に任せるよ。」\nたかし「あぁ、２つお願いするよ」\nお飲み物がお2つでよろしいですか？\nたかし「ああ。それでいいよ。それにしても本当に不快だ・・・。」\n・・・・・・・・\nたかし「こんなものにこんな値段するのか。」\n\nたかし「まっず！なんだこれは。」\nたかし「こんなもの飲めたもんじゃない！もう二度と来るか！」"
+      - "타카시는 \"칠라 커피라고 했어? 이런 멋진 곳은 처음이야.\r\nTakashi : \"불안해. 여긴 좀 이상한 데가 있어\"\r\nTakashi : \"내 딸이 이 가게를 좋아하고 자주 마셔서 왔어요...\"\"\r\nTakashi : \"음료는 당신에게 맡기겠습니다.\"\r\nTakashi: \"아, 두 잔 주세요.\"\r\n라떼와 커피를 원하시겠습니까?\r\nTakashi : \"\"오, 맞아요. 여기는 정말 불안해요..\"\"\r\n····················\r\nTakashi : \"\"이거에 어떻게 그런 값을 매길 수 있어요?\"\"\r\n\r\nTakashi \"정말 맛없다! 도대체 이게 뭐야?\"\r\nTakashi: \"난 이런 거 못 마셔! 난 절대 다시는 오지 않을 거야!\""
+      - "隆 “Chilla's咖啡？我第一次来这么时髦的店。”\r\n隆 “我感觉有点不对劲。这间店里或许有什么奇怪的东西……”\r\n隆 “因为我女儿很爱喝你们的东西，所以我也过来看看，不过……”\r\n隆 “喝什么饮料就由你决定吧。”\r\n隆 “啊，请来2份哦。”\r\n2份饮料是吗？\r\n隆 “啊，没问题。话说回来真是感觉非常奇怪……”\r\n……\r\n隆 “这种东西居然卖这个价？”\r\n\r\n隆 “真难喝！这啥玩意？”\r\n隆 “这种东西我才不会喝！下次不会再来了！”"
+      - "Takashi「Chilla's Coffee là đây sao? Đây là lần đầu tôi đến cửa hàng sang trọng thế này」\nTakashi「Không thể bình tĩnh được. Cửa tiệm này có gì đó lạ lắm...」\nTakashi「Con gái tôi bảo rằng cực kì thích đồ uống ở đây nên tôi cũng đến đây xem sao...」\nTakashi「Cho tôi món nào cũng được」\nTakashi「À mà cho tôi 2 món nhé」\nQuý khách đặt 2 món đúng không ạ?\nTakashi「À, đúng rồi đấy. Mà kể cả vậy, ở đây cứ khó chịu kiểu gì ấy...」\n・・・・・・・・\nTakashi「Cái thứ như thế này mà đắt như vậy sao?」\n\nTakashi「Ọe ọe! Cái gì thế này?」\nTakashi「Cái này mà có thể uống được sao? Ta sẽ không bao giờ đến đây nữa!!!」"
+      - "Takashi: „Haben Sie Chilla's Coffee gesagt? In so einem schicken Laden war ich noch nie.“\nTakashi: „Ich fühle mich unwohl. Etwas ist seltsam an diesem Ort...“\nTakashi: „Meine Tochter ist ein Fan von diesem Café, und jetzt bin ich hier... Jedoch...“\nTakashi: „Ehm... die Getränkewahl überlasse ich Ihnen.“\nTakashi: „Oh, ich möchte zwei Getränke.“\nMöchten Sie einen Latte und einen Kaffee?\nTakashi: „Oh. Das geht in Ordnung. Es ist hier echt ungemütlich.“\n・・・・・・・・\nTakashi: „Aber... Wie können Sie für sowas solche Preise verlangen?“\n\nTakashi: „Was ist das denn? Einfach schrecklich! Was zur Hölle ist das?“\nTakashi: „Die Plörre kann ich doch nicht trinken! Auf Nimmerwiedersehen!“\n"
+      - "Такаши: \"Чиллас Кофе? Я раньше не бывал в таких модных заведениях.\"\nТакаши: \"Чувствую себя как-то неловко. Есть в этом месте что-то странное...\"\nТакаши: \"Кажется, моя дочь – фанатка этого кафе, а теперь и я здесь...Но...\"\nТакаши: \"Ээм...Оставлю выбор напитков на вас.\"\nТакаши: \"Я бы заказал парочку\"\nЖелаете латте и фильтр-кофе?\nТакаши: \"Ох. Было бы прекрасно. Но здесь и правда очень неуютно...\"\n・・・・・・・・\nТакаши: \"Но...Как вы можете задирать такую цену за это?\"\n\nТакаши: \"Это ещё что? Просто ужас! Что это за дрянь?\"\nТакаши: \"Я не могу пить такое! Никогда больше к вам не вернусь!\""
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Dialogue_HighSchoolGirls
+      TermType: 0
+      Languages:
+      - "Mari: \"Sorry, I'm going to the bathroom. Can you order a Macchiato for me?\"\n#3\n#1\nRemi: \"Ok!\n#2\nMayumi: \"I'll have a cinnamon roll, churros, and a cup of coffee please. And add whipped cream to it.\"\n#1\nRemi: \"You're gonna eat that much⁉\"\nRemi: \"No wonder you got so fat...\"\nMayumi: \"Huh?\"\nPaying separately?\n#1\nRemi: \"Together is fine. And I'll have a Matcha Chillappucino.\"\n#2\nMayumi: \"What!? a Chillapucino⁉ You can't be serious! Do you know how cold it is right now?\"\n#1\nRemi: \"I'll be fine. Oh, and what did Mari want again?\n#2\nMayumi: \"Didn't she say she wanted a Machiato?\"\n#1\nRemi: \"You mean Chillapucino\"\n#2\nMayumi: \"She's gonna catch a cold!\"\n#1\nRemi: \"No, she won't.\"\n#2\nMayumi: \"You know... I would be fine... but Mari won't be.\"\n#1\nRemi: \"...\"\nRemi: \"You didn't hear what I said earlier right?\"\n#2\nMayumi: \"Hear what?\"\nRemi: \"A caramel macchiato. Hot, please.\"\nA hot caramel macchiato got it."
+      - "まり「ごめん。トイレ行ってくるわ。キャラメル頼んでおいて。」\n#3\n#1\nれみ「オッケー！」\n#2\nまゆみ「私はシナモンロールと～チュロスとコーヒー！ホイップ追加で。」\n#1\nれみ「そんなに食べるの⁉」\nお支払いは別々ですか？\n#1\nれみ「一緒でいいです。私は抹茶クリームチラペチーノ。」\n#2\nまゆみ「は⁉今寒いよ！死ぬよ？時期、考えなって！」\n#1\nれみ「余裕だって。あーあと、まりなんて言ってたっけ？！」\n#2\nまゆみ「キャラメルって言ってなかった？キャラメルマキアート！」\n#1\nれみ「いや、チラペチーノの方でしょ」\n#2\nまゆみ「だからそれ死ぬんだって！」\n#1\nれみ「死なないよ！」\n#2\nまゆみ「それはあんただけだって！」\n#1\nれみ「んーもう！じゃあお姉さん決めてください。」\nそれではキャラメルマキアート。ホットでよろしいですか？"
+      - "Mari: \"미안, 화장실 갔다 올게. 마키아토 하나 주문해줘?\"\r\n#3\r\n#1\r\nRemi: 응\r\n#2\r\nMayumi: \"시나몬롤, 츄로스, 커피 주세요! 그리고 생크림도 넣고.\"\r\n#1\r\nRemi: \"그렇게나 많이먹어?\"\r\n따로 계산합니까?\r\n#1\r\nRemi: \"같이 계산해주세요. 녹차크림 칠라푸치노 주세요.\"\r\n#2\r\nMayumi: \"\"뭐야! 칠라푸치노⁉ 실화야? 지금 얼마나 추운지 알아?\"\r\n#1\r\nRemi: \"괜찬아. 아, 그리고 마리는 또 뭘 원했지?\r\n#2\r\nMayumi : \"마리는 칠라푸치노를 원하지 않았나?\"\"\r\n#1\r\nRemi: \"아니, 넌 칠라푸치노잖아.\"\r\n#2\r\nMayumi: \"감기 걸리겠다!\"\r\n#1\r\nRemi: \"아닐걸.\"\r\n#2\r\nMayumi: \"주변에 지방 장벽이 크면 괜찮겠지만, 마리는 괜찮지 않을 거야\"\r\n#1\r\nRemi: \"캐러멜 마키아토. 뜨겁게 해 주세요.\"\r\n따끈따끈한 카라멜 마키아또가 알겠습니다."
+      - "真理 “抱歉。我去个卫生间。帮我点个焦糖。”\n#3\n#1\n丽美 “OK！”\n#2\n真由美 “我要一个肉桂卷，还有吉拿棒和咖啡！还要加奶油哦。”\n#1\n丽美 “你吃那么多！？”\n分开付款吗？\n#1\n丽美 “一起付就行了。我要一个抹茶卡布奇诺。”\n#2\n真由美 “蛤？现在这大冷天！吃了会冻死哦？考虑一下季节吧！”\n#1\n丽美 “没问题的。啊对了，她刚才说要点啥来着？！”\n#2\n真由美 “她说要焦糖。焦糖玛奇朵！”\n#1\n丽美 “不对吧？是说要卡布奇诺吧。”\n#2\n真由美 “都说了吃了那个会被冻死的啦！”\n#1\n丽美 “不会死的！”\n#2\n真由美 “不会死的只有你一个人而已！”\n#1\n丽美 “哼真是的！那让店员小姐决定吧。”\n那就是焦糖玛奇朵。热的对吧？"
+      - "Mari「Xin lỗi. Tớ đi vệ sinh. Gọi giúp tớ caramel nhé」\n#3\n#1\nRemi「Ột kêêê!!!」\n#2\nMayumi「Cho em cinnamon roll, churros và cà phê! Nhớ thêm kem tươi nhé」\n#1\nRemi「Cậu ăn mấy cái đó á!?」\nQuý khách tính tiền riêng ạ?\n#1\nRemi「Trả tiền chung nhé. Phần em sẽ là Matcha Chillappucino」\n#2\nMayumi「Hả!? Giờ trời lạnh mà? Hít xong chết luôn đấy? Phải biết giờ đang là mùa gì chứ?」\n#1\nRemi「Không sao không sao. À mà khi nãy Mari bảo gì nhỉ?!」\n#2\nMayumi「Caramel thì phải? Vậy cho em thêm phần Caramel Macchiato nhé!」\n#1\nRemi「Không, phải là Caramel Chillappuccino chứ」\n#2\nMayumi「Đã bảo uống lạnh là chết rồi mà!!!」\n#1\nRemi「Chết thế nào được!!!!」\n#2\nMayumi「Có mỗi cậu không chết thôi!」\n#1\nRemi「Trời ơi là trời! Thế chị quyết định giúp tụi em nhé」\nNhư vậy quý khách chọn Caramel Macchiato nóng, đúng không?"
+      - "Mari: „Sorry, ich geh auf Toilette. Kannst du einen Macciato für mich bestellen?“\n#3\n#1\nRemi: „Ok!“\n#2\nMayumi: „Ich nehme eine Zimtschnecke, Churros, und einen Becher Kaffee mit Schlagsahne bitte.“\n#1\nRemi: „Du willst so viel essen!?“\nRemi: „Kein Wunder, dass du so dick geworden bist.“\nMayumi: „Huh?“\nZahlt ihr getrennt?\n#1\nRemi: „Zusammen ist okay. Und ich nehme einen Matcha Chillappucino.“\n#2\nMayumi: „Was!? Einen Chillappucino!? Das kann nicht dein ernst sein! Hast du eine Ahnung wie kalt es ist?“\n#1\nRemi: „Ich werds überleben. Oh, was wollte Mari nochmal?“\n#2\nMayumi: „Wollte sie nicht einen Macchiato?“\n#1\nRemi: „Du meinst Chillappucino.“\n#2\nMayumi: „Sie wird sich noch erkälten!“\n#1\nRemi: „Nein, wird sie nicht.“\n#2\nMayumi: „Weißt du... Mir würde es nichts ausmachen... aber Mari schon.“\n#1\nRemi: „...“\nRemi: „Du hast hast nicht mitbekommen, was ich vorhin gesagt habe, oder?“\n#2\nMayumi: „Was mitbekommen?“\nRemi: „Einen Caramel Macchiato. Heiß, bitte.“\nAlles klar, ein heißer Caramel Macchiato."
+      - "Мари: \"Извините, мне нужно отлучиться в уборную. Можете заказать мне Макиато?\"\n#3\n#1\nРеми: \"Хорошо!\"\n#2\nМаюми: \"Мне рулетик, чуррос, и стакан кофе, пожалуйста. И добавьте взбитые сливки.\"\n#1\nРеми: \"Ты столько съешь⁉\"\nРеми: \"Не удивительно, что ты такая толстая...\"\nМаюми: \"Что?\"\nОплачиваете отдельно?\n#1\nРеми: \"Можно всё вместе. А я буду Маття Чиллапучино.\"\n#2\nМаюми: \"Что!? Чиллапучино⁉ Быть не может! Ты в курсе как сейчас холодно?\"\n#1\nРеми: \"Со мной всё будет в порядке. О, а что там Мари хотела?\"\n#2\nМаюми: \"Разве она не говорила о Макиато?\"\n#1\nРеми: \"Ты хотела сказать Чиллапучино\"\n#2\nМаюми: \"Она же простудится!\"\n#1\nРеми: \"Нет, не простудится.\"\n#2\nМаюми: \"Знаешь... Я-то буду в порядке... но вот Мари – нет.\"\n#1\nРеми: \"...\"\nРеми: \"Ты не слышала, что я сказала, да?\"\n#2\nМаюми: \"Сказала что?\"\nРеми: \"Карамельный Макиато. Горячий, пожалуйста.\"\nГорячий карамельный макиато, есть."
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Dialogue_Homeless&ColoredHair
+      TermType: 0
+      Languages:
+      - "Kaiya: \"La... latte, please.\"\nA latte. That will be 370 yen.\nKaiya: \"370 yen... Let's see, 4, 5, 6, 7 ... And a 100 yen...\"\nKaiya: \"...one, two... Huh?\"\nKaiya \"...two 100 yens...for 270 yen...can't afford it...\"\n・・・・・・・\nKaiya: \"Oh well...I guess better luck next time...\"\n#1\nAkira: \"I'll pay the rest\"\n#3\n...\n#2\nKaiya \"But...\"\n#3\nAkira: \"'Be a good samaritan' That's what my father always told me.\"\nAkira \"It's cold today, so drink something warm, yeah?\"\n#2\nKaiya: \"For someone like me...\"\n#3\nAkira: \"Don't mention it.\"\n#2\nKaiya: \"Oh thank the lord!\"\nKaiya: \"Oh, by the way, have you seen any ghosts lately?\"\nNo?\nKaiya: \"...I see. You'll be fine then.\"\n#4\n-\n#3\nAkira: \"What was that about?\"\nI don't know.\nAkira: \"Must be the stress of poverty\"\nAkira: \"Poor guy\"\nAkira: \"Haha get it?\"\nAkira: \"I'm sorry.\"\nAkira: \"I'll have a vanilla latte.\""
+      - "かいや「ラ、ラテを1つ。」\nラテですね！370円になります。\nかいや「370円・・・。えっと10円玉が4、5、6、7枚っと・・・。あと百円玉が・・・」\nかいや「・・・1、2・・・あれ？」\nかいや「・・・２枚しかないな・・・270円では・・・無理だよな・・・」\n・・・・・・・\nかいや「仕方ない・・・。今日はあきらめるよ・・・。」\n#1\nあきら「あと100円なんすよね？俺出しますよ！」\n#3\n...\n#2\nかいや「でも・・・」\n#3\nあきら「困ったときはお互い様っすから。うちの親父がいつも言ってるっす。」\nあきら「今日寒いし温かいもの飲んだ方がいいっすよ。」\n#2\nかいや「こんな俺なんかに・・・ありがとう。」\n#3\nあきら「気にしないでいいっすよ。」\n#2\nかいや「ならありがたく頂戴します。本当にありがとう。」\nかいや「あぁ、そういえば、お姉さんって霊感ある？」\nいえ。\nかいや「・・・そうかい。ならいいんだ。」\n#4\n-\n#3\nあきら「お姉さん、俺バニララテね。」\nあきら「ってか、お姉さん一人っすか？いいっすね。気楽で。」"
+      - "Kaiya: \"라...라떼, 주세요.\"\n라떼. 370엔 입니다.\nKaiya: \"370엔 ... 보자, 4, 5, 6, 7 ... 그리고 100 엔 ...\"\nKaiya: \"... 1, 2 ... 응?\"\nKaiya: \"... 100엔 두개 ... 270 엔 ... 돈이 부족하네 ...\"\n·············\nKaiya: \"\"오 뭐 ... 주문 취소할게요...\"\"\n#1\nAkira: \"100엔밖에 안 남았죠? 나머지는 제가 낼게요!\"\n#3\n...\n#2\nKaiya: \"하지만 ...\"\n#3\nAkira: \"좋은 사마리아인이 되십시오\" 그것은 우리 아버지가 항상 말한 것입니다.\"\nAkira: \"\"오늘 추우니까 따뜻한 거 마셔요, 알겠죠?\"\"\n#2\nKaiya: \"나 같은 사람에겐...감사합니다.\"\n#3\nAkira: \"걱정하지 마십시오.\"\n#2\nKaiya : \"고마워, 고맙습니다.\"\nKaiya : \"오, 그런데, 당신은 귀신을 보는 유형입니까?\"\n아닙니다.\n카이야가 말했다, \"\"... 그렇군요 괜찮을거에요.\n#4\n-\n#3\nAkira: \"나는 바닐라 라떼를 마실거야.\"\nAkira: \"여기 혼자 있어요? 외롭겠다.\""
+      - "贝屋 “要、要1杯拿铁。”\r\n拿铁是吧！370円！\r\n贝屋 “370円……嗯，10円硬币4个、5个、6个、7个，然后……百円硬币……”\r\n贝屋 “……1个、2个……咦？”\r\n贝屋 “……2个不够吧……270円……肯定不行的啊……”\r\n……\r\n贝屋 “没办法了……今天只能放弃了……”\r\n#1\r\n晃 “还差100円吗？我来出！”\r\n#3\r\n……\r\n#2\r\n贝屋 “可是……”\r\n#3\r\n晃 “遇到困难就要相互帮助。我父亲一直是这么说的。”\r\n晃 “今天这么冷，喝杯热饮才好。”\r\n#2\r\n贝屋 “连我这种人都愿意帮助……谢谢您。”\r\n#3\r\n晃 “别放在心上！”\r\n#2\r\n贝屋 “实在万分感谢。”\r\n贝屋 “啊，说起来，店员小姐有灵感的天赋吗？”\r\n没有。\r\n贝屋 “……这样啊。那就好。”\r\n#4\r\n-\r\n#3\r\n晃 “店员小姐，我要香草拿铁。”\r\n晃 “话说，小姐你是一个人吗？真好啊挺舒服的。”"
+      - "Kaiya「Cho tôi... một La... Latte」\nQuý khách chọn Latte đúng không ạ? Tổng cộng là 370 yên.\nKaiya「370 yên... Hmm 4, 5, 6, 7 đồng 10 yên. Đồng 100 yên thì...」\nKaiya「... 1, 2... Ủa?」\nKaiya「... Chỉ có 2 đồng thôi... Với 270 yên thì... không được rồi...」\n・・・・・・・\nKaiya「Chẳng còn cách nào... Hôm nay lại thôi vậy...」\n#1\nAkira「Anh cần 100 yên đúng không? Tôi cho anh nhé!」\n#3\n...\n#2\nKaiya「Nhưng mà...」\n#3\nAkira「Lúc khó khăn thì phải tương trợ lẫn nhau. Bố tôi luôn nói vậy mà」\nAkira「Hôm nay trời lạnh. Anh nên uống gì đó cho ấm vào」\n#2\nKaiya「Một người như tôi mà lại được giúp... Cảm ơn cậu」\n#3\nAkira「Anh không cần phải để tâm đâu」\n#2\nKaiya「Nếu vậy tôi xin nhận. Cảm ơn cậu rất nhiều」\nKaiya「À, nhắc mới nhớ, chị gái có linh cảm gì đó không?」\nKhông.\nKaiya「... Vậy à. Thế thì tốt」\n#4\n-\n#3\nAkira「Chị ơi, cho em Vanilla Latte nhé」\nAkira「Ơ mà, chị gái làm việc một mình sao? Uầy ngầu thế」"
+      - "Kaiya: „La... Latte, bitte.“\nEinen Latte. Das macht dann 370 Yen.\nKaiya: „370 Yen... Also, 4, 5, 6, 7 ... und einmal 100 Yen.“\nKaiya: „... eins, zwei... Huch?“\nKaiya: „... zweimal 100 Yen... macht dann 270 Yen... hab nicht genug...“\n・・・・・・・\nKaiya: „Na gut... Vielleicht beim nächsten Mal...“\n#1\nAkira: „Ich zahle den Rest.“\n#3\n...\n#2\nKaiya: „Aber...“\n#3\nAkira: „»Sei stets ein barmherziger Samariter« Das hat mir mein Vater immer gesagt.“\nAkira: „Es ist kalt heute, holen Sie sich also was Warmes, ja?“\n#2\nKaiya: „Für jemanden wie mich...“\n#3\nAkira: „Nicht der Rede wert.“\n#2\nKaiya: „Gott sei Dank!“\nKaiya: „Ach, übrigens, haben Sie in letzter Zeit irgendwelche Geister gesehen?“\nNein?\nKaiya: „... Verstehe. Dann wird Ihnen nichts passieren.“\n#4\n-\n#3\nAkira: „Was sollte das denn?“\nKeine Ahnung.\nAkira: „Muss der Stress der Armut sein.“\nAkira: „Armer Kerl.“\nAkira: „Haha, kapiert?“\nAkira: „Tschuldigung.“\nAkira: „Ich nehme einen Vanilla Latte.“"
+      - "Кайя: \"Ла... латте, пожалуйста.\"\nЛатте. С вас 370 йен.\nКайя: \"370 йен... Посмотрим, 4, 5, 6, 7 ... И 100 йен...\"\nКайя: \"...один, два... А?\"\nКайя: \"...ещё 100 йен...за 270 йен...не могу себе позволить...\"\n・・・・・・・\nКайя: \"Ну что ж...Наверное, повезёт в другой раз...\"\n#1\nАкира: \"Я оплачу остальное\"\n#3\n...\n#2\nКайя: \"Но...\"\n#3\nАкира: \"'Будь добр к людям. Так всегда говорил мой отец.\"\nАкира: \"Сегодня довольно холодно, так что выпейте что-то тёплое, хорошо?\"\n#2\nКайя: \"Для такого, как я...\"\n#3\nАкира: \"Не начинайте.\"\n#2\nКайя: \"Ох, храни вас Бог!\"\nКайя: \"Кстати, а вы случайно не встречали призраков в последнее время?\"\nНет?\nКайя: \"...Понятно. Тогда вы будете в порядке.\"\n#4\n-\n#3\nАкира: \"О чем это он?\"\nНе знаю.\nАкира: \"Должно быть, стресс от бедности\"\nАкира: \"Бедняга\"\nАкира: \"Ха-ха, поняла?\"\nАкира: \"Извиняюсь.\"\nАкира: \"Я буду Ванильный Латте.\""
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Dialogue_Idol
+      TermType: 0
+      Languages:
+      - "Idol: Sister. Aren't you a cute one? Are you, by any chance, a model or something?\nNo. Nothing in particular.\nIdol: What a waste! ... I'm sorry. But you should definitely make use of the style you got!\nIdol: I mean, do you want me to introduce you to my office? Give me your number.\nSorry. I'm not sure about that kind of thing...\nIdol: I see... I don't care if you regret it.\nIdol: I'll have.... a Salted Caramel Mocha, please."
+      - "アイドル「お姉さん。めっちゃ可愛いですよね。もしかしてアイドルとかされてます？」\nいいえ。特に何も。\nアイドル「えー！もったいない！・・・すみません。同業者かと思って。でもなんか活かした方が絶対いいですよ！」\nアイドル「ってか、私の事務所、紹介しましょうか？連絡先教えてくださいよ！」\nすみません。そういうのはちょっと・・・。\nアイドル「そうですか・・・。後悔しても知りませんからね。」\nアイドル「注文は～ソルテッドキャラメルモカください。」"
+      - "Idol: 언니, 귀엽지 않아요? 혹시 모델이나 뭐 그런 거 아니에요?\r\n아니요, 딱히 아닌데.\r\nIdol: 아깝다! 죄송해요. 하지만 당신은 확실히 당신이 가지고 있는 스타일을 활용해야 해요!\r\nIdol : 내 말은, 내 사무실을 소개해 줄까? 내게 당신 번호를 알려 주세요..\r\n미안해요. 그런 건 잘 모르겠어요.\r\nIdol : 알겠어요...후회 할지도 몰라요\r\nIdol : 솔티드 캐라멜 모카 주세요"
+      - "偶像：店员小姐，超可爱的呢。难道你其实是偶像？\r\n不，没什么特别的。\r\n偶像：欸——！真浪费！……抱歉，还以为你是同行呢。但是你绝对有这条件哦！\r\n偶像：话说，要把我的事务所介绍给你吗？留个电话吧！\r\n抱歉。那就有点……\r\n偶像：这样啊……那到时候你可别后悔。\r\n偶像：我要点~海盐焦糖摩卡。"
+      - "Idol「Ôi chị gái, chị xinh thật đấy. Chị có phải idol giới trẻ hay gì không?」\nKhông.\nIdol「Hé? Ôi phí thế!... Xin lỗi. Tôi cứ tưởng là người cùng ngành cơ. Nhưng mà chị thành idol chắc chắn sẽ tuyệt vời lắm đấy」\nIdol「À để tôi giới thiệu cho văn phòng tôi nhé? Chị cho tôi xin số điện thoại đi!」\nXin lỗi. Tôi không thể...\nIdol「Vậy à... Mà chị có hối hận thì tôi cũng không biết gì đâu nhé」\nIdol「Về phần gọi món thì, cho tôi Salted Caramel Mocha nhé」"
+      - "Idol: „Schwester. Du bist echt süß. Kann es sein, dass du ein Model oder so bist?“\nNein. Eigentlich nicht.\nIdol: „Was für eine Verschwendung! ... Entschuldige. Aber du solltest echt von deinem Style Gebrauch machen.“\nIdol: „Soll ich dich an meine Agentur vermitteln? Gib mir deine Nummer.“\nSorry. Ich glaube das ist nichts für mich...\nIdol: Verstehe... Mir egal wenn du es bereust.\nIdol: Ich nehme... einen Salted Caramel Mocha, bitte."
+      - "Айдол: Сестрёнка. Ну разве ты не милашка? Ты случайно не модель или что-то в этом роде?\nНет. Ничего такого.\nАйдол: Какая жалость! ... Извини. Но ты обязательно должна попробовать!\nАйдол: В смысле, хочешь я познакомлю тебя с моим агентством? Только дай мне свой номер.\nПрошу прощения. Я не уверена в этом...\nАйдол: Ладно... Мне-то всё равно, если ты будешь жалеть об этом.\nАйдол: Мне.... Мокко с солёной карамелью, пожалуйста."
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Dialogue_Intro
+      TermType: 0
+      Languages:
+      - "Oh no!\nI'll be late for work!\nI should be on my car by now."
+      - "あ！やばっ！\nもうバイトの時間過ぎてる！\n早く車に乗らないと！"
+      - "아 이런!\r\n아르바이트에 늦게 생겼어!\r\n빨리 차를 타러 가야겠어."
+      - "啊！不好！\r\n打工的时间就要过了！\r\n得快点坐上车才行！"
+      - "Ôi trời đất ơi là trời đất ơi!\r\nTrễ giờ làm thêm mất rồi!\r\nPhải nhanh chóng lên xe thôi."
+      - "Oh nein!\nIch komme zu spät zur Arbeit!\nIch sollte jetzt eigentlich schon auf dem Weg sein."
+      - "О нет!\nЯ опаздываю на работу!\nЯ уже должна быть в машине."
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Dialogue_Lady
+      TermType: 0
+      Languages:
+      - "Saran: \"Did you hear on the news? I hear stalker cases are on the rise.\"\nSaran: \"It's scary! A woman like me, you see, I have to be careful.\"\nSaran: \"All the guys are always staring at me so...\"\nSaran: \"You be careful too\"\nSaran: \"Well... you don't have to worry as much as I do, but you should watch out either way.\"\nSaran: \"...a...Dark Mocha Chip Chillapucino, please.\""
+      - "さらん「知ってます？ストーカー事件が増えてるんですって」\nさらん「怖いわよね～。私なんかほら、こんな感じだから気をつけないと。」\nさらん「男の人みんないつも見てくるから。」\nさらん「あなたも・・・」\nさらん「まぁ・・・私ほどじゃないけど気をつけたらいいわ。」\nさらん「・・・注文は・・・ダークモカチップチラペチーノ」"
+      - "Saran : \"뉴스에서 들었어요? 스토킹 사건이 증가하고 있대요.\"\r\nSaran : \"무서워! 나 같은 여자는, 너도 알다시피, 난 조심해야 해.\"\r\nSaran : \"모든 남자들이 항상 날 쳐다봐\"\r\nSaran : 너도 조심해...\"\r\nSaran : \"글쎄... 나만큼은 아니지만, 어느 쪽이든 조심해야 해.\"\r\nSaran : \"...다크 모카 칩 칠라푸치노 주세요.\""
+      - "沙兰 “听说了吗？现在跟踪狂事件变多了。”\r\n沙兰 “真可怕呀~像我这种人就得小心点才行。”\r\n沙兰 “因为男人总是盯着我看嘛。”\r\n沙兰 “你也……”\r\n沙兰 “算了……虽然你不如我但也还是小心点为好。”\r\n沙兰 “……我要点……巧克力卡布奇诺”"
+      - "Saran「Cô biết không? Dạo này có nhiều vụ bị người lạ bám theo lắm」\nSaran「Sợ quá nhỉ～ Nhìn này, một người như tôi lúc nào cũng phải chú ý cảnh giác」\nSaran「Bọn đàn ông lúc nào cũng nhìn theo tôi」\nSaran「Cả cô cũng vậy đấy...」\nSaran「Mà... Cũng không đến mức như tôi nhưng cô cũng nên cảnh giác đi nhé」\nSaran「Về đồ uống thì cho tôi Dark Mocha Chip Chillapucino」"
+      - "Saran: „Haben Sie die Nachrichten gesehen? Es soll verstärkt Stalker geben.“\nSaran: „Echt beängstigend! Eine Frau wie ich muss vorsichtig sein.“\nSaran: „Alle Kerle starren mich immer an, also...“\nSaran: „Passen auch Sie auf sich auf.“\nSaran: „Nun... Sie müssen sich nicht so viele Sorgen machen wie ich, aber Sie sollten trotzdem auf der Hut sein.“\nSaran: „... Einen... dunklen Mocha Chip Chillappucino, bitte.“"
+      - "Саран: \"Вы слышали новости? Говорят, в последнее время количество преследований всё растет.\"\nСаран: \"Это очень жутко! Девушке, вроде меня, стоит быть осторожнее.\"\nСаран: \"Парни постоянно так палятся на меня...\"\nСаран: \"Вам тоже следует быть осторожнее\"\nСаран: \"Ну... вам не стоит волноваться также, как и мне, но в любом случае будьте аккуратнее.\"\nСаран: \"...а...Шоколадный Чиллапучино, пожалуйста.\""
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Dialogue_Madame
+      TermType: 0
+      Languages:
+      - "Yoko: \"I'd like a green tea latte. And ... one of those waffles, too.\"\nOne green tea latte and a waffle\nYoko: \"Yes. The green tea latte and waffle here are delicious. I always go for these two.\"\nGlad you like them.\nYoko: \"No. Thank YOU for serving them. My son likes them too.\nYoko: \"Are you alone? I'll give you this if you like.\"\nYoko: \"This rosary bracelet is said to ward off evil. You should keep it.\"\nYoko: \"I bought it from an infomercial on tv! They said some amazing things about it!\"\nYoko: \"Can you believe it? For only 9900 yen!\"\nYoko: \"Oh, it's fine. I own a lot of them anyways\"\nYoko: \"In this day and age, it's so convenient to buy things through the cellphone\"\nYoko: \"They are only a few presses of buttons away~\""
+      - "ようこ「抹茶ラテを１つくださる？それと・・・このワッフルも１つ欲しいわ。」\n抹茶ラテとワッフルを1つずつですね？\nようこ「ええ。ここの抹茶ラテとワッフルはとてもおいしいわ。わたし、いつもこの２つなの。」\nいつもありがとうございます。\nようこ「こちらこそ、いつもありがとうね。息子も好きでね。」\nようこ「あなた、1人かしら？よかったらこれをあげるわ。」\nようこ「これ、魔よけの石付きブレスレットらしいの。持っておくといいわ。」\nようこ「テレビ通販で買ったの。とても効果があるみたいなの。」\nようこ「遠慮しなくていいのよ。いっぱいあるから。」\nようこ「今の時代、通販があるから便利よね。」\nようこ「・・・あら、わたしったらごめんなさいね。引き留めてしまって。お願いね。」"
+      - "요코: \"녹차라떼 한 잔 주세요. 그리고... 이 와플도 하나.\"\r\n녹차라떼 하나와 와플 하나\r\n요코: \"네. 여기 녹차라떼랑 와플이 맛있어요. 난 항상 이 두 개를 시켜요.\"\r\n마음에 드신다니 다행이네요.\r\n요코: \"감사합니다. 내 아들도 좋아해요.\r\n요코: \"너 혼자 있니? 이거 가지세요.\"\r\n요코: \"이 파워스톤 팔찌는 악을 물리친다고 한다. 가지고 있어야지\"\r\n요코: \"나는 인터넷에서 그것을 샀어요. 매우 효과적인 것 같아요.\"\r\n요코: \"아, 괜찮아요. 많이 가지고 있어요.\"\r\n요코: \"요즘 같은 시대에는 인터넷으로 물건을 사는 것이 매우 편리해요.\"\r\n요코: \"아, 죄송합니다. 음료 만들어주세요..\""
+      - "洋子 “ 绿茶拿铁 1杯。还有……这个华夫饼干也要一个。”\r\n绿茶拿铁和华夫饼干各1个是吗？\r\n洋子 “嗯。这里的绿茶拿铁和华夫饼干都很美味。我一直都点这两个。”\r\n谢谢您一直以来的光顾。\r\n洋子 “我才是要感谢你呢。我儿子也喜欢在你们这里吃。”\r\n洋子 “你是一个人吗？不介意的话请收下这个吧。”\r\n洋子 “这个是有护身魔石的手链。戴上它比较好。”\r\n洋子 “我在电视购物上买的，似乎非常有效。”\r\n洋子 “不用担心，我自己还有很多。”\r\n洋子 “现在这个时代，电话购物真是方便啊。”\r\n洋子 “……啊啦不好意思。请你收下吧。”"
+      - "Yoko「Cho cô một phần Matcha Latte nhé? Và... một phần bánh quế nữa」\nQuý khách mua 1 Matcha Latte và 1 bánh quế đúng không ạ?\nYoko「Ừ. Matcha Latte và bánh quế ở đây ngon lắm. Lần nào cô cũng mua hai thứ này hết」\nCảm ơn quý khách rất nhiều.\nYoko「À không, chính cô mới phải cảm ơn chứ. Con trai cô cũng chúng thích lắm」\nYoko「Cháu ở một mình đúng không? Cô cho cháu cái này nhé」\nYoko「Cái này là vòng tay làm bằng đá trừ tà đấy. Cháu nên mang nó trong người」\nYoko「Cô mua nó trên chương trình TV đấy. Có vẻ nó rất hiệu nghiệm」\nYoko「Không cần phải ngại đâu. Nhà cô còn nhiều lắm」\nYoko「Thời đại bây giờ mua sắm tiện lợi thật nhỉ」\nYoko「... Ôi, tại cô nói nãy giờ nên cháu không làm được đúng không? Cô xin lỗi nhé. Xin nhờ cháu」"
+      - "Yoko: „Ich hätte gerne einen Matcha Latte. Und... eine von diesen Waffeln nehme ich auch.“\nEinen Matcha Latte und eine Waffel.\nYoko. „Genau. Der Matcha Latte und die Waffeln hier sind köstlich. Die beiden nehme ich immer.“\nFreut mich, dass es Ihnen schmeckt.\nYoko: „Nein. Ich danke IHNEN dafür, dass Sie sie anbieten. Mein Sohn mag sie auch.“\nYoko: „Sind Sie alleine? Ich gebe Ihnen das hier, wenn Sie möchten.“\nYoko: „Dieses Rosenkranz-Armband soll das Böse abhalten. Sie sollten es behalten.“\nYoko: „Ich habe es von einer Werbesendung im Fernsehen gekauft! Sie haben es in höchsten Tönen gelobt!“\nYoko: „Können Sie das glauben? Für nur 9900 Yen!“\nYoko: „Oh, das ist schon in Ordnung. Ich habe davon sowieso eine ganze Menge.“\nYoko: „Heutzutage kann man kinderleicht alles mit dem Handy kaufen. Echt praktisch.“\nYoko: „Nur ein paar Knopfdrücke entfernt.~“"
+      - "Ёко: \"Я буду Маття Латте. И...одну из тех вафель.\"\nОдин Маття Латте и Американская Вафля\nЁко: \"Да. Они здесь восхитительные. Всегда их заказываю.\"\nРада, что вам нравится.\nЁко: \"Нет. Спасибо ВАМ, что их подаёте. Моему сыну они тоже очень нравятся.\"\nЁко: \"А вы здесь одна? Я кое-что вам дам, если вы не против.\"\nЁко: \"Говорят, этот браслет отгоняет зло. Сохраните его.\"\nЁко: \"Я купила его по рекламе на ТВ! Они рассказали столько удивительных вещей!\"\nЁко: \"Нет, ну вы можете поверить? Всего за 9900 йен!\"\nЁко: \"О, всё в порядке. У меня таких ещё много\"\nЁко: \"В наше время так удобно заказывать что-то через телефон\"\nЁко: \"Всего лишь нажать пару кнопок~\""
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Dialogue_MiddleAgeLady
+      TermType: 0
+      Languages:
+      - "Machiko: \"Hmm...\"\nMachiko: \".....That's strange.....\"\nMa'am?\nMachiko: \"Oh\"\nMachiko: \"I'm sorry.\"\nMachiko: \"Give me the usual.\"\n\nMachiko: \"Hey\"\nMachiko: \"Are you repairing the store's antenna at this hour?\"\nAntenna?\nNo, ma'am.\n....\nWhy?\nMachiko: \"I saw someone on the roof...\"\n....\nWhat?\nThere shouldn't be anyone on the roof.\n(It could be the investigator. Maybe I should check it out.)\nMachiko: \"It could have been my imagination.\"\nMachiko: \"Anyway, the drink, please.\""
+      - "まちこ「・・・・・」\nまちこ「・・・・・」\nお客さん？\nまちこ「あ、ああ」\nまちこ「ごめんごめん。」\nまちこ「いつものをちょうだい」\n\nまちこ「ねぇ？」\nまちこ「こんな時間に店のアンテナを修理しているの？」\nアンテナですか？\nいいえ。\n..。\nどうしてですか？\nまちこ「お店の屋上に誰かがいるのを見たから・・・」\n..。\nほんとですか？\n今、屋根の上には誰もいないはずです。\nマネージャーに電話してみますね。\nまちこ「その方がいいわ」\nまちこ「すっごくぞっとしたから！」"
+      - "Machiko: \"흠...\"\r\nMachiko: \"... 이상하네.....\"\r\n부인?\r\nMachiko: \"오\"\r\nMachiko : \"미안해요.\"\r\nMachiko : \"\"평소에 시키던거 주세요.\"\"\r\n\r\nMachiko : \"아가씨\"\r\nMachiko : \"이 시간에 가게 안테나를 수리하고 있나요?\"\r\n안테나?\r\n아니요\r\n.....\r\n왜요?\r\nMachiko : 지붕에 누군가를 봤어요...\r\n.....\r\n뭐라고요?\r\n옥상에 아무도 없어야 해요.\r\n수사관일 수도 있어요 확인해 봐야겠어요\r\nMachiko: \"내 상상일 수도 있어.\"\r\nMachiko: \"아무튼 음료 주세요...\""
+      - "真知子 “……”\r\n真知子 “……”\r\n这位客人？\r\n真知子 “啊，啊啊”\r\n真知子 “抱歉抱歉”\r\n真知子 “我和平时一样”\r\n\r\n真知子 “我说？”\r\n真知子 “这种时间还在修天线吗？”\r\n天线？\r\n不。\r\n……\r\n为什么这么说？\r\n真知子 “我看到店的房顶上有个人……”\r\n……\r\n真的吗？\r\n现在屋顶上应该没有人才对。\r\n给经理打个电话吧。\r\n真知子 “这样就好”\r\n真知子 “真是吓坏我了！”"
+      - "Machiko「・・・・・」\nMachiko「・・・・・」\nThưa quý khách?\nMachiko「À à...」\nMachiko「Xin lỗi」\nMachiko「Cho tôi như mọi khi nhé」\n\nMachiko「Này?」\nMachiko「Giờ này mà vẫn có thợ sửa ăng-ten cho tiệm à?」\nĂng-ten ạ?\nDạ không có.\n...\nTại sao vậy ạ?\nMachiko「Do tôi thấy có ai đó trên nóc nhà ấy...」\n...\nThật ạ?\nChắc chắn không có ai trên nóc nhà bây giờ đâu ạ.\nĐể cháu gọi quản lý.\nMachiko「Tốt nhất là nên như vậy」\nMachiko「Trông sợ lắm ấy!」"
+      - "Machiko: „Hmm...“\nMachiko: „.... Das ist seltsam....“\nMa'am?\nMachiko: „Oh.“\nMachiko: „Entschuldigen Sie.“\nMachiko: „Ich nehm das Übliche.“\n\nMachiko: „Hey.“\nMachiko: „Reparieren Sie momentan die Antenne des Ladens?“\nAntenne?\nNein, ma'am.\n...\nWarum?\nMachiko: „Da war jemand auf dem Dach...“\n...\nWas?\nEs sollte sich niemand auf dem Dach befinden.\n(Das könnte der Detektiv sein. Vielleicht sollte ich mir das mal ansehen.)\nMachiko: „War vielleicht nur meine Einbildung.“\nMachiko: „Wie dem auch sei, mein Getränk, bitte.“"
+      - "Матико: \"Хмм...\"\nМатико: \".....Странно.....\"\nМэм?\nМатико: \"Ой\"\nМатико: \"Прошу прощения.\"\nМатико: \"Мне как обычно.\"\n\nМатико: \"Эй\"\nМатико: \"Вы ремонтируете антенну в такой поздний час?\"\nАнтенну?\nНет, мэм.\n....\nА что такое?\nМатико: \"Да я видела кого-то на крыше...\"\n....\nЧто?\nНа крыше никого не должно быть.\n(Может быть, это детектив. Нужно проверить.)\nМатико: \"А может это просто моё воображение.\"\nМатико: \"В любом случае, спасибо за напитки.\""
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Dialogue_MiddleSchoolBoys
+      TermType: 0
+      Languages:
+      - "Kenta: \"A matcha cake, please!\"\n#2\nKoji: \"Stop pushing me!\"\n#3\nShoki: \"A Salted Caramel Mocha!\"\n#2\nKoji: \"Then I'll have a Matcha Chillapucino!\n#1\nKenta: \"You always can't finish your drink! So let's share, man!\"\n#2\nKoji: \"Sure! Let's do that.\"\n#3\nShoki: \"One pumpkin cake.\"\n#2\nKoji: \"I think I'll have something to eat too! You can order first!\"\n#4\nTaka: \"I'll have... um... hot cocoa.\"\n#1\nKenta: \"Hot cocoa? Are you serious?\n#4\nTaka: \"I don't have any money right now...\"\n#3\nShoki: \"You should have said that first! Come on, I'll buy you one. What do you wanna drink?\"\n#4\nTaka: \"Yes... but...\"\n#1\nKenta: \"Just say it. He's got money!\"\n#3\nShoki: \"No. It's not like that. But really, anything is fine!\n#4\nTaka: \"...really...I want a white mocha.\"\n#3\nShoki: \"Ok! Any food?\"\n#4\nTaka \"No...uhh...just the drink...\"\n#1\nKenta: \"Oh, come on! Let's order some food!\"\n#4\nTaka: \"...but...uh...okay...American waffles...\"\n#1\nKenta: \"Waffles!\"\n#4\nTaka: \"Uh, thanks!... both of you.\"\nTaka \"......\"\n#3\nShoki: \"Hey, where are you looking at?\"\n#4\nTaka: \"Did you hear that noise?\"\n#1\nKenta: \"Noise? What noise?\"\n#3\nShoki: \"I didn't hear it either.\"\n#4\nTaka: \"...Uhhh, it's probably nothing.\"\n#3\nShoki: \".....\"\n#1\nKenta: \"It must be your imagination. It happens from time to time~~ hahahaha!\"\n#2\nKoji: \"Sis, I've made up my mind. An Apple pie!\"\nWill that be all?\n#1\nKenta: \"Yes, that's all.\"\n#2\nKoji and Shoki \"....\""
+      - "けんた「お姉さん！俺、抹茶ケーキ！」\n#2\nこうじ「次、俺な！」\n#3\nしょうき「いや、俺だって！俺ソルテッドキャラメルモカ！」\n#2\nこうじ「じゃあ俺は抹茶クリームチラペチーノ～！」\n#1\nけんた「お前、いつも飲みきれないじゃん！だから俺とシェアしようぜ！」\n#2\nこうじ「確かに！それいいな。そうするか！」\n#3\nしょうき「俺、まだなんだけど！お姉さん、あと俺パンプキンケーキ！」\n#2\nこうじ「俺も何かたべよっかな～。お前、先頼んでいいぜ！」\n#4\nたか「僕は・・・えっと・・・キッズココアで。」\n#1\nけんた「キッズココア～？お前まじかよ！」\n#4\nたか「今、お金なくて・・・」\n#3\nしょうき「それ、先に言えよな！そんくらいおごってやるよ！ほんとは何が飲みたいんだよ？」\n#4\nたか「え・・・でも・・・」\n#1\nけんた「いいから言っとけよ。こいつお金持ってるからさ！」\n#3\nしょうき「いや。そんなんじゃないけどさ。でもほんとなんでもいいぜ！」\n#4\nたか「・・・ほんとは・・・ホワイトモカが飲みたい」\n#3\nしょうき「オッケー！食べ物は？」\n#4\nたか「え⁉いや・・・そこまではいいよ・・・」\n#1\nけんた「仕方ない。食べ物は俺様がおごってやる！」\n#4\nたか「・・・でも・・・えと・・・じゃあアメリカンワッフル・・・」\n#1\nけんた「ワッフルな！」\n#4\nたか「ふ、二人ともありが・・・・・」\nたか「・・・・・・・・・・・・・・・」\n#3\nしょうき「おい、どうしたんだよ？どこ見てんだ？」\n#4\nたか「なんか音聞こえなかった？」\n#1\nけんた「音～？どんな音だよ？」\n#3\nしょうき「俺も聞こえなかったんだけど。」\n#4\nたか「・・・あ、いや。いいや。何でもない。本当にありがとね。」\n#3\nしょうき「大丈夫か？いいんならいいけど・・・」\n#1\nけんた「まぁ気のせいだろ！そんな時もあるよな～♪ギャハハハ」\n#2\nこうじ「お姉さん、俺決めたわ。アップルパイで！」\nお会計はどうされますか？\n#1\nけんた「一緒でいいよな？」\n#2\nこうじ・しょうき「うん」"
+      - "\"켄타: \"\"Matcha 케이크, 제발!\"\n#2\nKoji : \"밀지마\"\n#3\nShoki: \"솔티드 캐러멜 모카\"\n#2\nKoji: \"그럼 난 말차 칠라푸치노.\n#1\n켄타 : \"너는 항상 음료를 남기니까 나눠 마시자\"\n#2\n코지 : \"그래 알겠어.\"\n#3\nShoki : \"호박 케이크 하나\".\n#2\n코지: \"나도 뭐 좀 먹어야겠어! 먼저 주문해\"\n#4\n타카: \"나는... 음... 핫코코아.\"\n#1\n켄타 : \"핫코코아? 진심이야?\"\n#4\n타카 : \"나는 지금 돈이 없어...\"\n#3\nShoki : \"진작 그렇게 말했어야지!, 내가 하나 사줄게. 뭐 마실래?\"\n#4\n타카: \"음 ...그런데 ...\"\n#1\n켄타: \"그냥 얘기해. 돈 있어\"\n#3\nShoki: \"아뇨, 그런 게 아니에요 근데 진짜 아무거나 괜찮아\"\n#4\n타카: \"...정말로... 나는 화이트 모카를 원해.\"\n#3\nShoki : \"좋아! 먹을거는?\"\n#4\n타카: \"아니 ...어... 그냥 음료만...\"\n#1\n켄타: \"오, 제발! 먹을거좀 주문하자\"\n#4\n타카: \"\"...하지만 ... 어 ... 알았어 ... 아메리칸 와플...\"\n#1\n켄타: \"와플!\"\n#4\n타카: \"어, 고마워! ... 너희 둘 다.\"\n타카 \"\"......\"\"\n#3\nShoki: \"이봐, 어디봐?\"\n#4\n타카: \"소리 들었어?\"\n#1\n켄타 : \"\"소리 무슨 소리?\"\"\n#3\nShoki : \"\"나는 못들었어.\"\"\n#4\n타카 : \"\"아마 아무것도 아닐거야.\"\n#3\nShoki : \"\".....\"\"\n#1\n켄타 : \"\"너의 상상력임에 틀림없어요. 가끔 있는 일이야~~ 하하하하\"\n#2\nKoji : \"언니, 나는 결정했어요.애플 파이!\"\"\n이게 다입니까?\n#1\n켄타 : \"\"예, 이게 다에요.\"\"\n#2\n코지와 쇼키 \"\"....\"\"\""
+      - "健太 “店员小姐！我要抹茶拿铁！”\r\n#2\r\n浩二 “下一个是我！”\r\n#3\r\n将木 “不对，是我！我要海盐焦糖摩卡！”\r\n#2\r\n浩二 “那我就要抹茶卡布奇诺~！”\r\n#1\r\n健太 “你老是喝不完！干脆和我分了吧！”\r\n#2\r\n浩二 “是哦！那行，就这么办！”\r\n#3\r\n将木 “我还要吃的！小姐，我要南瓜饼！”\r\n#2\r\n浩二 “我也想吃点东西~你先点吧！”\r\n#4\r\n高 “我要……嗯……热可可。”\r\n#1\r\n健太 “热可可？你认真的吗！”\r\n#4\r\n高 “但是我现在没钱了……”\r\n#3\r\n将木 “没钱你早该说的吧！我请你吧！你想喝啥？”\r\n#4\r\n高 “欸……但是……”\r\n#1\r\n健太 “好了快说吧。反正这家伙有钱！”\r\n#3\r\n将木 “虽然并没有多少钱，但是你真的想点什么都可以哦！”\r\n#4\r\n高 “……其实……我想喝白摩卡”\r\n#3\r\n将木 “OK！那吃的呢？”\r\n#4\r\n高 “欸！？不……不用做到那种程度啦……”\r\n#1\r\n健太 “没办法，那食物就由我来请吧！”\r\n#4\r\n高 “……但是……嗯……那就华夫饼干……”\r\n#1\r\n健太 “华夫啊！”\r\n#4\r\n高 “谢、谢谢你们两个……”\r\n高 “…………”\r\n#3\r\n将木 “喂，怎么了？你在看啥呢？”\r\n#4\r\n高 “有没听到什么声音？”\r\n#1\r\n健太 “声音~？怎样的声音？”\r\n#3\r\n将木 “我也听不到。”\r\n#4\r\n高 “……啊，不。不是。什么都没有。真的很谢谢你们。”\r\n#3\r\n将木 “你没事吧？没事就好……”\r\n#1\r\n健太 “嗐，肯定是错觉！也有这种时候呢~♪哇哈哈哈”\r\n#2\r\n浩二 “店员小姐，我决定了。要苹果派！”\r\n要怎么付款呢？\r\n#1\r\n健太 “一起付可以吧？”\r\n#2\r\n浩二·将木 “嗯”"
+      - "Kenta「Chị ơi! Cho em bánh matcha」\n#2\nKoji「Đến lượt tao nhé」\n#3\nShoki「Không không phải là tao chứ! Cho em Salted Caramel Mocha!」\n#2\nKoji「Vậy cho em Matcha Cream Chillappucino～!」\n#1\nKenta「Tụi mày có bao giờ uống hết đâu! Chia phần cho tao với!」\n#2\nKoji「Cũng đúng! Thế chốt vậy nhé!」\n#3\nShoki「Tao chưa gọi xong mà! Chị ơi, cho em thêm bánh bí ngô!」\n#2\nKoji「Tao nên ăn gì nhỉ～ Thôi tụi bay kêu gì thì kêu trước đi!」\n#4\nTaka「Chị... cho em... một phần cacao cho trẻ em」\n#1\nKenta「Cacao cho trẻ em á? Thật luôn hả mày」\n#4\nTaka「Tại tao... hết tiền rồi...」\n#3\nShoki「Thế mày nói thẳng ngay từ đầu có phải tốt hơn không? Tụi tao bao mày cho! Thật lòng mày muốn uống gì?」\n#4\nTaka「Ơ... Nhưng mà...」\n#1\nKenta「Nhưng gì mà nhưng. Thằng đó mang đủ tiền mà!」\n#3\nShoki「Không hẳn là vậy đâu. Cơ mà mày kêu món gì cũng được hết!」\n#4\nTaka「... Thực ra... Tao muốn uống White Mocha」\n#3\nShoki「Ột kê!!! Còn đồ ăn?」\n#4\nTaka「Hả!? Thôi... Không cần phải tới mức như vậy đâu...」\n#1\nKenta「Mệt mày quá. Tao bao đồ ăn cho mày nhá!!」\n#4\nTaka「... Nhưng mà... Hmm... Vậy tao xin phần bánh quế Mỹ」\n#1\nKenta「Bánh qqqqquế!!!!」\n#4\nTaka「... Cảm ơn tụi bây...」\nTaka「・・・・・・・・・・・・・・・」\n#3\nShoki「Ê cu, mày sao đó? Mày nhìn gì vậy?」\n#4\nTaka「Ủa tụi mày không nghe thấy âm thanh gì à?」\n#1\nKenta「Âm thanh～? Ủa âm thanh gì cơ?」\n#3\nShoki「Tao cũng chả nghe thấy gì cả」\n#4\nTaka「...À, không không. Không có gì đâu. Cảm ơn tụi mày nhiều」\n#3\nShoki「Mày ổn không đó? Nếu mày ổn thì cũng tốt thôi...」\n#1\nKenta「Có khi mày tưởng tượng ra đấy! Lâu lâu cũng có lúc như vậy mà～♪ Ahahahaha」\n#2\nKoji「Chị ơi, em quyết định xong rồi. Cho em bánh táo!」\nQuý khách tính tiền thế nào ạ?\n#1\nKenta「Tính tiền chung được chứ nhỉ?」\n#2\nKoji・Shoki「Ừ」"
+      - "Kenta: „Einen Matchakuchen, bitte!“\n#2\nKoji: „Hör auf zu schubsen!“\n#3\nShoki: „Ein Salted Caramel Mocha!“\n#2\nKoji: „Dann nehme ich einen Matcha Chillappucino!“\n#1\nKenta: „Du schaffst deine Getränke nie! Lass uns eines teilen, alter!“\n#2\nKoji: „Sicher! Lass uns das machen.“\n#3\nShoki: „Einen Kürbiskuchen.“\n#2\nKoji: „Ich denke, ich nehme auch was zu Essen! Du kannst zuerst bestellen!“\n#4\nTaka: „Ich nehme... ähm... heißen Kakao.“\n#1\nKenta: „Heißer Kakao? Dein Ernst?“\n#4\nTaka: „Ich bin momentan knapp bei Kasse...“\n#3\nShoki: „Das hättest du direkt sagen sollen! Komm, ich geb dir einen aus. Was möchtest du trinken?“\n#4\nTaka: „Ja... aber...“\n#1\nKenta: „Nur raus damit. Er hat mehr als genug Geld!“\n#3\nShoki: „Nein. Das nicht. Aber du kannst trotzdem bestellen was du willst!“\n#4\nTaka: „... Wenn das so ist... Möchte ich einen White Mocha.“\n#3\nShoki: „Ok! Auch was zu essen?“\n#4\nTaka: „Nein... ähm... nur was zu trinken...“\n#1\nKenta: „Ach, komm schon! Hol dir auch was zu essen!“\n#4\nTaka: „... Aber... ähm... Okay ... Amerikanische Waffeln...“\n#1\nKenta: „Waffeln!“\n#4\nTaka: „Ehm, danke!... Ihr beide.“\nTaka: „.....“"
+      - "Кента: \"Маття тортик, пожалуйста!\"\n#2\nКодзи: \"Хватит меня толкать!\"\n#3\nШоки: \"Мокко с солёной карамелью!\"\n#2\nКодзи: \"Тогда я возьму Маття Чиллапучино!\"\n#1\nКента: \"Ты никогда не допиваешь его до конца! Так что делись, чувак!\"\n#2\nКодзи: \"Конечно! Без проблем.\"\n#3\nШоки: \"Один тыквенный торт.\"\n#2\nКодзи: \"Я бы, наверное, тоже что-нибудь съел! Можешь заказывать!\"\n#4\nТака: \"Я возьму... ммм... горячий шоколад.\"\n#1\nКента: \"Горячий шоколад? Серьёзно?\"\n#4\nТака: \"У меня пока особо нет денег...\"\n#3\nШоки: \"Надо было говорить об этом раньше! Давай, я куплю тебе что-нибудь. Что ты хочешь?\"\n#4\nТака: \"Да... но...\"\n#1\nКента: \"Да просто скажи уже. У него куча денег!\"\n#3\nШоки: \"Нет. Не совсем. Но правда, всё в порядке!\"\n#4\nТака: \"...на самом деле...Я хочу Мокко с белым шоколадом.\"\n#3\nШоки: \"Отлично! Есть будешь?\"\n#4\nТака: \"Нет...ммм...просто кофе попью...\"\n#1\nКента: \"Ох, ну же! Закажи какой-нибудь еды!\"\n#4\nТака: \"...но...э...ладно...Американские вафли...\"\n#1\nКента: \"Вафли!\"\n#4\nТака: \"Э-э, спасибо!... вам обоим.\"\nТака: \"......\"\n#3\nШоки: \"Эй, ты куда там уставился?\"\n#4\nТака: \"Вы не слышали этот шум?\"\n#1\nКента: \"Шум? Какой шум?\"\n#3\nШоки: \"Я тоже не слышал.\"\n#4\nТака: \"...Э-э-э, наверное, показалось.\"\n#3\nШоки: \".....\"\n#1\nКента: \"Наверняка, это просто твоё воображение. Время от времени такое случается~~ ха-ха-ха-ха!\"\n#2\nКодзи: \"Сестренка, я принял решение. Яблочный пирог!\"\nЭто всё?\n#1\nКента: \"Да, это всё.\"\n#2\nКодзи и Шоки: \"....\""
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Dialogue_MiddleSchoolBoys_1
+      TermType: 0
+      Languages:
+      - "...\n1 Matcha Chillapucino, 1 salted caramel mocha, 1 white mocha.\n1 matcha Chillapucino, 1 salted caramel mocha, and one white mocha. 1 matcha cake, 1 pumpkin cake, 1 American waffle, 1 apple pie\nMatcha cake, pumpkin cake, American waffle, and apple pie"
+      - "...\n抹茶クリームチラペチーノが１点、ソルテッドキャラメルモカが1点、ホワイトモカが1点\n抹茶クリームチラペチーノが１点、ソルテッドキャラメルモカが1点、ホワイトモカが1点。抹茶ケーキ、パンプキンケーキ、アメリカンワッフル、アップルパイが１つずつ\n抹茶ケーキ、パンプキンケーキ、アメリカンワッフル、アップルパイが１つずつ"
+      - "...\nMatcha 칠라푸치노 1개, 솔티드 캐라멜 모카 1개, 화이트 모카 1개\nMatcha 칠라푸치노 1개, 솔티드 캐라멜 모카 1개, 화이트 모카 1개, Matcha 케이크 1개, 호박 케이크 1개, 아메리칸 와플 1개, 애플파이 1개\nMatcha 케이크, 호박 케이크, 아메리칸 와플, 그리고 애플파이"
+      - "……\n抹茶卡布奇诺1杯、海盐焦糖摩卡1杯、白摩卡1杯\n抹茶卡布奇诺1杯、海盐焦糖摩卡1杯、白摩卡1杯。抹茶蛋糕、南瓜饼、华夫饼干、苹果派各1个\n抹茶蛋糕、南瓜饼、华夫饼干、苹果派各1个"
+      - "...\n1 Matcha Cream Chillappucino, 1 Salted Caramel Mocha, 1 White Mocha\n1 Matcha Cream Chillappucino, 1 Salted Caramel Mocha, 1 White Mocha, 1 bánh chiffon matcha, 1 bánh bí ngô, 1 bánh quế Mỹ, 1 bánh táo\n1 bánh chiffon matcha, 1 bánh bí ngô, 1 bánh quế Mỹ, 1 bánh táo"
+      - "...\n1 Matcha Chillappucino, 1 Salted Caramel Mocha, 1 White Mocha.\n1 Matcha Chillappucino, 1 Salted Caramel Mocha, und ein White Mocha. 1 Matchakuchen, 1 Kürbiskuchen, 1 Amerikanische Waffel, 1 Apfelkuchen\nMatchakuchen, Kürbiskuchen, Amerikanische Waffel, und Apfelkuchen"
+      - "...\n1 Маття Чиллапучино, 1 Мокко Солёная Карамель, 1 Мокко Белый Шоколад.\n1 Маття Чиллапучино, 1 Мокко Солёная Карамель, и один Мокко Белый Шоколад. 1 Торт Маття, 1 Тыквенный торт, 1 Американская вафля, 1 Яблочный пирог\nТорт Маття, Тыквенный торт, Американская вафля, и Яблочный пирог"
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Dialogue_MiddleSchoolBoys_Correct
+      TermType: 0
+      Languages:
+      - "Wow! \nCan't believe you remembered all that! \nWe'll be waitin'"
+      - "「お～！」\n「全部覚えてるなんて流石っすね」\n「そんじゃお願いしまーす」"
+      - "\"와!\r\n그걸 다 기억하다니 믿을 수가 없어\r\n기다리고 있겠습니다."
+      - "哦~！\r\n全部都记得呢，真厉害\r\n那么就麻烦你了\r"
+      - "Ồồồ～!\r\nChị nhớ hết luôn á, đỉnh thế nhỉ\r\nVậy tụi em xin nhờ chị nhé!!!"
+      - "Wow!\nUnglaublich, dass Sie sich das alles merken konnten!\nWir werden warten."
+      - "Вау! \nНе могу поверить, что вы всё это запомнили! \nБудем ждать"
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Dialogue_MiddleSchoolBoys_Wrong
+      TermType: 0
+      Languages:
+      - "Oh...?\nI think you got the orders wrong\nWell, good luck next time!"
+      - "「あれ…？」\n「ちょっと注文間違えてね？」\n「まあ次からは頑張ってくださいね！」"
+      - "\"오...?\r\n좀 잘못된 것 같아요.\r\n자, 다음 번에는 행운을 빌어요!"
+      - "咦……？\r\n订单好像搞错了呢？\r\n下次再努力吧！"
+      - "Ủa...?\r\nHình như hơi sai thì phải?\r\nMà không sao! Lần sau chị ráng nhớ cho hết nhé!"
+      - "Oh...?\nIch glaube Sie haben sich bei der Bestellung vertan.\nNun, viel Glück beim nächstem Mal!\n"
+      - "Эм...?\nДумаю, у вас какая-то ошибка в заказах\nЧто ж, удачи в следующий раз!"
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Dialogue_Mother
+      TermType: 0
+      Languages:
+      - "Watch where you're going!\nJesus... Young ones these days..."
+      - "「ちゃんと前見て歩きなさいよ！」\n「まったく..最近の若い人ときたら...」"
+      - "\"좀 보고 다니세요!\r\n이런... 요즘 젊은이들..."
+      - "走路看看前面啊！\r\n真是的……现在的年轻人啊……"
+      - "Trời ạ! Đi đứng mắt mũi để đâu vậy hả?!\r\nThật là... Đúng là lũ trẻ bây giờ..."
+      - "Passes Sie doch auf wo Sie hingehen!\nJesus... Die Jugend von heute..."
+      - "Смотри, куда идёшь!\nГосподи... Эта молодёжь..."
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Dialogue_OfficeLadies
+      TermType: 0
+      Languages:
+      - "Sumika: \"Salted Caramel Mocha here is so delicious! I think you'll love it, senpai!\n#2\nNana: \"Okay, I guess I'll try that then! One Salted Caramel Mocha.\"\n#1\nSumika \"I'll have a dark mocha chip Chillapucino.\"\n#2\nNana: \"Sumi, you're not getting Salted Caramel Mocha?\"\n#1\nSumika \"Yeah, I wanna try something different today.\"\nSumika: \"I already had one today!\"\n#2\nNana: \"I see! But a Chillapucino on a day like this. You are so young.\"\n#1\nSumika: \"Because it's delicious!\"\nHow would you like to pay your bill?\nSumika: \"Oh, is today the day of the photoshoot or something? Is the store going to be featured in a newspaper?\"\nUh... No, I don't think so. Why?\nSumika: \"What? But I saw someone outside taking pictures\"\nHuh? Was he taking pictures of this store?\nSumika: \"Hmmm. Yeah, the store and you most likely.\"\nSumika: \"Dammit! Should've done my makeup!\"\n#2\nNana: \"What are you talking about? I'm sorry. We'll pay together. The drinks are on me.\"\n#1\nSumika: \"What! Are you sure~? Thank you so much. Senpai!\"\n#2\nNana: \"I'm in a good mood lately. My son used to be a shut-in and is in a better mood now that he's going to school.\"\n#1\nSumika: \"Your son's in middle school, right?\"\n#2\nNana: \"Yeah, I just hope he wasn't bullied at school.\"\n#1\nSumika \"I didn't have any good memory when I was his age.\""
+      - "すみか「ここのソルテッドキャラメルモカすっごく美味しいんですよ～。センパイ、絶対気に入ると思います！」\n#2\nなな「そっか～。ならそれにしてみようかな！ソルテッドキャラメルモカ1つ。」\n#1\nすみか「はい！ぜひ！私は、ダークモカチップチラペチーノ。」\n#2\nなな「すみちゃんはソルテッドキャラメルモカにしないの？」\n#1\nすみか「はい。いつも飲んでるので！」\nすみか「今日も1回飲んだんですよ～。」\n#2\nなな「そうなんだ！ってかすごいね。こんな日にチラペチーノとか。若いね。」\n#1\nすみか「だって美味しいじゃないですか～」\nお会計はどうされますか？\nすみか「あ、今日って撮影かなんかの日なんですか？ここのチラズ特集されるとか⁉」\nえ・・・。いえ。特にそういうのはしてませんけど・・・\nすみか「え～！でもカメラで撮ってる人いたんですけど。」\nえ。この店を撮ってたんですか？\nすみか「ん～。どちらかというと店っていうより店員さん？みたいな。」\nすみか「もっと綺麗な感じにして来ればよかったー！」\n#2\nなな「何言ってんの。すみませんね～。会計は一緒で！今日はおごったげる！」\n#1\nすみか「え～！いいんですか～？ありがとうございます。センパイ！」\n#2\nなな「最近、引きこもってた息子が、学校に行くようになって機嫌がいいのよ。」\n#1\nすみか「息子さん中学生でしたっけ？いいですね！」\n#2\nなな「いつもギャハハって笑ってるわ。」\n#1\nすみか「フフフ。センパイと笑い方一緒～」"
+      - "\"Sumika : \"\"솔티드 캐라멜 모카는 너무 맛있습니다! 당신도 좋아할거에요, 선배!\n#2\n나나 : \"\"좋아, 그럼 주문해볼게! 솔티드 캐라멜 모카 1개.\"\"\n#1\nSumika \"\"나는 다크 모카 칩 칠라푸치노를 시킬게요.\"\"\n#2\nNana : \"\"Sumi, 솔티드 캐라멜 모카 안시키고요?\"\"\n#1\nSumika \"\"예, 오늘은 뭔가 다른 것을 시도하고 싶습니다.\"\"\nSumika : \"\"나는 이미 하나를 먹었어요!\"\"\n#2\n나나 : \"\"그렇군!하지만 이런 날씨에 칠라푸치노. 당신은 너무 젊습니다.\"\"\n#1\nSumika : \"\"맛있기 때문에!\"\"\n계산은 어떻게 하시겠습니까?\nSumika : \"\"아, 오늘이 화보 촬영 같은 날인가요? 그 가게는 신문에 실릴 예정입니까?\"\"\n어 ... 아니, 그렇게 생각하지 않아. 왜요?\nSumika : \"\"네? 그런데 밖에서 카메라로 사진 찍는 걸 봤어요.\"\"\n뭐? 이 가게의 사진을 찍었습니까?\nSumika : \"\"음. 맞아요, 가게와 당신도 찍었을꺼에요\"\"\nSumika : \"\"젠장! 화장을 했어야 했어!\"\"\n#2\n나나 : \"\"무슨 말씀 하시는 거예요? 죄송해요. 같이 계산할게요. 음료는 내가 살게\"\n#1\nSumika : \"\"뭐라구요! 확실해요~? 고마워요. 선배!\"\"\n#2\nNana : \"\"요즘 기분이 좋아요. 내 아들은 예전에 집에 틀어박혀 있었고 학교에 다니니까 기분이 좋아졌어요\"\n#1\nSumika : \"\"당신의 아들은 중학생이죠?\"\"\n#2\n나나 : \"네, 학교에서 괴롭힘을 당하지 않았으면 좋겠어요\"\"\n#1\nSumika \"\"내가 그의 나이 였을 때 좋은 기억이 없었습니다.\""
+      - "澄香 “这里的海盐焦糖摩卡真的很好喝呢~前辈绝对会喜欢的！”\n#2\n奈奈 “这样啊~。那就来试试吧！海盐焦糖摩卡 1杯。”\n#1\n澄香 “请一定要试试！我呢，我要巧克力卡布奇诺。”\n#2\n奈奈 “小澄不点海盐焦糖摩卡吗？”\n#1\n澄香 “嗯，因为我一直都在喝那个！”\n澄香 “所以今天想试一次不一样的~。”\n#2\n奈奈 “是这样啊！话说你还真厉害呢，在这种天气都能喝卡布奇诺。不愧是是年轻人啊。”\n#1\n澄香 “因为很好喝啊~”\n要怎么付款呢？\n澄香 “啊，今天是有人要拍照吗？照片是要拍进这个Chilla's特集里吗！？”\n呃……不是，没有打算做那种事……\n澄香 “欸~！但是我明明有见到拍照的人啊。”\n欸，给这家店拍照？\n澄香 “嗯~。与其说是在拍店铺不如说是在拍店员？起码看起来是这样的。”\n澄香 “希望我能更上镜一点啊——！”\n#2\n奈奈 “你们在说什么呢。不好意思~一起付款！今天我请客！”\n#1\n澄香 “欸~！这样好吗~？非常感谢，前辈！”\n#2\n奈奈 “最近我那个老是家里蹲的儿子终于去上学了，我很开心呢。”\n#1\n澄香 “你儿子是中学生吧？真好啊！”\n#2\n奈奈 “现在整天都在哇哈哈地笑。”\n#1\n澄香 “呵呵呵。我也和前辈一起笑吧~”"
+      - "Sumika「Salted Caramel Mocha ở đây ngon lắm đấy～ Kiểu gì chị cũng thích nó cho xem!」\n#2\nNana「Vậy à～ Nếu vậy thì chị uống thử xem sao! Cho tôi một phần Salted Caramel Mocha」\n#1\nSumika「Vâng! Mong chị thích nó! À, cho tôi một phần Dark Mocha Chip Chillappucino」\n#2\nNana「Sumi-chan không gọi Salted Caramel Mocha sao?」\n#1\nSumika「Vâng. Tại lúc nào em cũng uống nó mà!」\nSumika「Hôm nay em cũng uống một lần rồi～」\n#2\nNana「À vậy à! Ơ mà em chất đấy. Thời tiết như này mà uống Chillappucino. Đúng là còn trẻ nhỉ!」\n#1\nSumika「Tại vì nó ngon quá mà chị～」\nQuý khách tính tiền thế nào ạ?\nSumika「À, hôm nay cửa tiệm tổ chức chụp ảnh ạ? Ví dụ như đăng tải trên tuyển tập gì đó!?」\nHả... Không. Cửa tiệm chúng tôi hiện giờ không tổ chức gì cả.\nSumika「Hả～ Nhưng mà có người đang chụp ảnh cửa tiệm đấy」\nHả? Có người đang chụp cửa tiệm này à?\nSumika「Ừ～ Đúng hơn là chụp nhân viên chứ không phải chụp cửa tiệm」\nSumika「Ôi lẽ ra mình phải trang điểm lộng lẫy lên rồi mới đến chứ...」\n#2\nNana「Em nói gì vậy. Cho tôi xin lỗi～ Tính tiền chung nhé! Hôm nay chị sẽ đãi em!」\n#1\nSumika「Hả! Được không đó chị ơi? Em cảm ơn chị nhé!」\n#2\nNana「Dạo này thằng con chị nó chịu lên trường lại rồi, vậy nên chị cũng phấn chấn lắm」\n#1\nSumika「Tốt quá. Mà con chị học cấp 2 đúng không nhỉ?」\n#2\nNana「Lúc nào nó cũng cười oang oác hết」\n#1\nSumika「Hí hí. Cười giống hệt chị～」"
+      - "Sumika: „Salted Caramel Mocha ist hier einfach köstlich! Du wirst ihn lieben, Senpai!“\n#2\nNana: „Okay, dann probiere ich es! Einen Salted Caramel Mocha.“\n#1\nSumika: „Ich nehme einen dunklen Mocha Chip Chillappucino.“\n#2\nNana: „Sumi, du möchtest du kein Salted Caramel Mocha?“\n#1\nSumika: „Ja, heute möchte ich mal was anderes probieren.“\nSumika: „Ich hatte heute schon einen!“\n#2\nNana: „So ist das also! Aber einen Chillappucino an einem Tag wie diesem. Du bist noch so jung.“\n#1\nSumika: „Weil er so lecker ist!“\nWie möchten Sie die Rechnung bezahlen?\nSumika: „Oh, gibt es hier heute ein Fotoshooting oder sowas? Schreibt eine Zeitung über das Café?“\nEhm... Nein, glaube nicht. Warum?\nSumika: „Was? Aber ich habe draußen jemanden gesehen, der Fotos macht.“\nHuh? Hat er Fotos vom Café gemacht?\nSumika: „Hmmm. Ja, vom Café und von Ihnen.“\nSumika: „Mist! Hätte meine Make-Up machen sollen!“\n#2\nNana: „Wovon redest du? Entschuldigen Sie. Wir zahlen zusammen. Die Getränke gehen auf mich.“\n#1\nSumika: „Was? Bist du dir sicher~? Vielen lieben Dank, Senpai!“\n#2\nNana: „Ich bin in letzter Zeit gut drauf. Mein Sohn war früher ein verschlossener Mensch, jetzt wo er zu Schule geht hat sich seine Laune gebessert.“\n#1\nSumika: „Dein Sohn geht in die Mittelschule, oder?“\n#2\nNana: „Ja, ich hoffe nur, dass er nicht schikaniert wird.“\n#1\nSumika: „Ich habe keine guten Erinnerungen an die Zeit, als ich in seinem Alter war.“"
+      - "Сумика: \"Мокко с солёной карамелью здесь такое вкусное! Думаю, вам понравится, сэмпай!\"\n#2\nНана: \"Хорошо, тогда я попробую! Одно Мокко с солёной карамелью.\"\n#1\nСумика: \"Я буду Шоколадный Чиллапучино.\"\n#2\nНана: \"Суми, а ты не будешь Мокко?\"\n#1\nСумика: \"Не-а, сегодня я бы выпила что-то другое.\"\nСумика: \"Я уже заказывала до этого!\"\n#2\nНана: \"Понятно! Но Чиллапучино в такой день. Ты слишком молода.\"\n#1\nСумика: \"Но это так вкусно!\"\nКак будете оплачивать?\nСумика: \"О, а у вас сегодня фотосессия или что-то в этом роде? Это для газеты?\"\nЭм... Вроде бы нет. А что?\nСумика: \"Нет? Но я видела, как кто-то снаружи фотографировал\"\nМм? Он фотографировал магазин?\nСумика: \"Хммм. Ага, и магазин и вас, скорее всего.\"\nСумика: \"Вот чёрт! Нужно было накраситься!\"\n#2\nНана: \"О чём ты говоришь? Прошу прощения. Запишите на один счет. Напитки возьму на себя.\"\n#1\nСумика: \"Что! Серьёзно~? Огромное спасибо, сэмпай!\"\n#2\nНана: \"В последнее время у меня хорошее настроение. Мой сын был очень замкнут, а сейчас, как только он начал ходить в школу, стал намного радостнее.\"\n#1\nСумика: \"Ваш сын учится в средней школе, да?\"\n#2\nНана: \"Да, надеюсь, что там над ним никто не издевается.\"\n#1\nСумика: \"У меня не было ни одного хорошего воспоминания в его возрасте.\""
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Dialogue_Photographs?
+      TermType: 0
+      Languages:
+      - "Are these...\nPhotographs of me?"
+      - "え・・・\nこれ全部私の写真・・・"
+      - "네...\r\n이것 전부 내 사진..."
+      - "欸……\r\n这些全部是我的照片……"
+      - "Ôi không...\nTất cả đều là ảnh chụp mình..."
+      - "Sind das...\nFotos von mir?"
+      - "Это же...\nФотографии со мной?"
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Dialogue_PrivateInvestigator
+      TermType: 0
+      Languages:
+      - "Hasaku: Here's my order\n\nHasaku: Hey\nHasaku: I'm a private investigator\nHasaku: You spot anything suspicious around the area? \nHasaku: There have been numerous reports of people getting harrassed\nHasaku: I was wondering if you've seen anything in the store\n...\nHasaku: Call me if something ever happens\nHasaku: Try closing the store early if don't want to get in trouble"
+      - "はっさく「ラテを。」\n\nはっさく「なあ」\nはっさく「俺は探偵だ」\nはっさく「怪しいやつを見かけなかったか？」\nはっさく「最近、事件が増えて依頼が殺到している」\nはっさく「お店で何かおかしなことはなかったか？」\nいえ、特に・・・\nはっさく「何かあったら電話してくれ」\nはっさく「トラブルに巻き込まれたくない場合は、早めに閉店することをおすすめするよ。」"
+      - "\"Hasaku : 여기 내 주문이 있습니다\r\n\r\nHasaku : 안녕,\r\nHasaku : 저는 사설탐정입니다.\r\nHasaku : 이 근처에서 수상한 점을 발견했나요?\r\nHasaku : 사람들이 괴롭힘을 당했다는 수많은 보고가 있었어요.\r\nHasaku : 혹시 가게에서 뭐 본 거 있나 해서요\r\n...\r\nHasaku : 무슨 일이 생기면 전화하세요\r\nHasaku : 문제가 생기고 싶지 않으면 가게 문을 일찍 닫도록 하세요"
+      - "八朔 “拿铁。”\r\n\r\n八朔 “呐”\r\n八朔 “我是侦探”\r\n八朔 “你有见到什么奇怪的家伙吗？”\r\n八朔 “最近案件不断增加，委托也越来越多了”\r\n八朔 “店里有发生什么怪事吗？”\r\n没什么特别的……\r\n八朔 “要是发生了什么的话就打我电话”\r\n八朔 “如果不想被卷入麻烦的话，就早点打烊吧。”"
+      - "Hassaku「Cho Latte」\n\nHassaku「Này」\nHassaku「Ta là thám tử lừng danh」\nHassaku「Cô có thấy kẻ lạ mặt đáng ngờ nào ở đây không?」\nHassaku「Dạo này có nhiều vụ án lắm, nên ta rất bận với mấy vụ này」\nHassaku「Cửa tiệm này có gì khả nghi không?」\nKhông hẳn ạ...\nHassaku「Nếu có gì xảy ra thì cứ gọi điện cho ta」\nHassaku「Nếu không muốn vướng vào mấy vụ đó, ta khuyên cô nên đóng cửa sớm đi」"
+      - "Hasaku: „Hier ist meine Bestellung.“\r\n\r\nHasaku: „Hey.“\r\nHasaku: „Ich bin ein Privatdetektiv.“\r\nHasaku: „Ist Ihnen hier irgendwas Verdächtiges aufgefallen?“\r\nHasaku: „In letzter Zeit haben sich Belästigungsfälle gehäuft.“\r\nHasaku: „Ich habe mich gefragt, ob Sie vielleicht was gesehen haben.“\r\n...\r\nHasaku: „Rufen Sie mich an, wenn was passieren sollte.“\r\nHasaku: „Versuchen Sie früher zu schließen, wenn Sie keinen Ärger wollen.“"
+      - "Хасаку: Вот мой заказ\n\nХасаку: Эй\nХасаку: Я частный детектив\nХасаку: Вы не замечали ничего подозрительного поблизости? \nХасаку: В последнее время поступило довольно много сообщений о преследованиях\nХасаку: Возможно, вы видели что-то в магазине\n...\nХасаку: Позвоните, если что-нибудь случится\nХасаку: Советую закрыть магазин пораньше, если не хотите попасть в неприятности"
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Dialogue_PrivateInvestigator2
+      TermType: 0
+      Languages:
+      - "So my suspicions were true. \nI'm glad you contacted me.\nCalling the police won't help. \nAll they'll do is brush things off to lessen their work load.\nWhich is why you have people like me.\nI'll take a look around and see if I can find anything."
+      - "はっさく「やっぱり何かあると思ったんだ。」\nはっさく「よくぞ連絡してくれた。」\nはっさく「警察を呼んでも無駄だ。」\nはっさく「あいつらは面倒ごとを嫌う。適当にあしらわれるのがオチだ。」\nはっさく「だから私のような人間が必要になる。」\nはっさく「ちょっと店の周りを見てくるよ。」"
+      - "그래서 내 의심은 사실이었다.\r\n연락주셔서 감사합니다.\r\n경찰을 부르는 것은 도움이되지 않습니다.\r\n그들은 업무량을 줄이기 위해 일을 대충 해치우는 것뿐이에요\r\n그래서 나 같은 사람들이 있는 거야\r\n주변을 둘러보고 뭔가 찾을 수 있는지 알아보겠습니다."
+      - "八朔 “果然如我所料发生了什么事情。”\r\n八朔 “幸好你联络了我。”\r\n八朔 “就算报警也是没用的。”\r\n八朔 “那些家伙讨厌麻烦的事情。随便处理一下就结案了。”\r\n八朔 “所以像我这样的人是必要的。”\r\n八朔 “我去查看一下店铺的周围。”"
+      - "Hassaku「Quả nhiên là có gì đó rồi mà」\nHassaku「Tốt lắm. Vì đã gọi ta」\nHassaku「Gọi cảnh sát cũng vô ích thôi」\nHassaku「Đám cảnh sát lười nhác ấy chỉ làm đại cho hết việc thôi」\nHassaku「Vậy nên mới cần những người như ta」\nHassaku「Để ta kiểm tra quanh đây xem sao」"
+      - "Meine Vermutungen haben also gestimmt.\nIch bin froh, dass Sie mich kontaktiert haben.\nEs wird nichts bringen, die Polizei zu rufen.\nDie kümmern sich um nichts, um sich Arbeit zu sparen.\nDarum gibt es Leute wie mich.\nIch werde mich mal umsehen ob ich was finden kann."
+      - "Так значит мои подозрения были верны. \nРад, что вы связались именно со мной.\nПолиция бы здесь не смогла помочь. \nВсё, что они будут делать – так это отмахиваться, лишь бы не брать на себя лишней работы.\nВот почему у вас есть такие, как я.\nЯ осмотрюсь здесь, может смогу что-нибудь отыскать."
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Dialogue_SomeonesBeenHere
+      TermType: 0
+      Languages:
+      - "I have to close the store\nFast"
+      - "...\n早く店を閉めないと"
+      - "나는 가게를 닫아야한다\r\n빨리"
+      - "……\r\n得早点打烊才行"
+      - "...\r\nPhải nhanh chóng đóng cửa cửa tiệm thôi"
+      - "Ich muss das Café schließen.\nSchnell!"
+      - "Я должна закрыть магазин\nСейчас же"
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Dialogue_Stalker
+      TermType: 0
+      Languages:
+      - "Excuse me\n...\nExcuse me!\n#1\n...\nHey uhh \nAre you looking for something?\nWell I found this.\n\"Gimme me it\"\n#2\n...."
+      - "すみません\n..。\nすみません！\n#1\n..。\nあの～\n何かお探しですか？\nこれを拾ったんですけど・・・\n男「あ・・・ぼ、ぼく・・・」\n#2\n...。"
+      - "실례합니다\r\n...\r\n실례합니다!\r\n#1\n...\r\n이봐, 음\r\n뭔가 찾고 있나요?\r\n나는 이것을 발견했어요.\r\n\"\"이리줘\"\"\r\n#2\n.....\""
+      - "不好意思\r\n……\r\n不好意思！\r\n#1\r\n……\r\n那个~\r\n你在找什么吗？\r\n我捡到了这个……\r\n男人 “啊……我、我……”\r\n#2\r\n……"
+      - "Xin lỗi\n...\nXin lỗi!\n#1\n...\nÀ thì～\nAnh đang tìm gì đó ạ?\nTôi vừa nhặt được cái này...\nNgười đàn ông「À... của tôi...」\n#2\n..."
+      - "Entschuldigung.\n...\nEntschuldigung!\n#1\n...\nHey ähm\nSuchen Sie etwas?\nIch habe das hier gefunden.\n„Her damit.“\n#2\n...."
+      - "Прошу прощения\n...\nИзвините!\n#1\n...\nЭй, э-э \nВы случайно ничего не теряли?\nЯ нашла его неподалёку.\n\"Отдай это мне\"\n#2\n...."
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Dialogue_TakeTheBus
+      TermType: 0
+      Languages:
+      - "...?\nThe car won't start. \nI have to take the bus."
+      - "...？\n車が使えない。\nバスに乗るしかないな。"
+      - "\"...?\r\n차가 시동이 안걸리네.\r\n나는 버스를 타야해\""
+      - "……？\r\n车子没法发动。\r\n只能坐巴士了。"
+      - "Jztr?\r\nXe hỏng mất rồi.\r\nPhải bắt chuyến bus thôi."
+      - "...?\nDas Auto springt nicht an.\nIch muss den Bus nehmen."
+      - "...?\nМашина не заводится. \nПридётся поехать на автобусе."
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Dialogue_ToplessGuy
+      TermType: 0
+      Languages:
+      - "Mametaro: \"Hey Hey! It's so hot today! I'll have a Caramel Chillapucino!\n... Excuse me, sir. Could you please put on some clothes and not make a scene?"
+      - "まめたろう「チャ―ッス！今日暑いね～。キャラメルチラペチーノ１つね！」\n・・・お客様。他のお客様のご迷惑になりますので服を着ていただけませんか？"
+      - "\"Mametaro : \"\"안녕, 안녕! 오늘 너무 덥다! 캬라멜 칠라푸치노 주세요!\r\n... 실례합니다. 다른 손님에게 폐를 끼치지 않도록 옷을 입어주세요"
+      - "豆太郎 “哎呀！今天好热啊~。焦糖卡布奇诺1杯！”\r\n……这位客人。为了不要引起其他客人的困惑，能请您穿上衣服吗？"
+      - "Mametaro「Aydaaaa! Hôm nay nóng thế nhỉ～ Cho ta một phần Caramel Chillappuccino!」\n... Thưa quý khách, quý khách hiện đang làm phiền đến những vị khách khác, vậy nên quý khách có thể mặc áo vào được không ạ?"
+      - "Mametaro: „Hey Hey! Es ist echt heiß heute! Ich nehme einen Caramel Chillappucino!“\n... Entschuldigen Sie mich, Sir. Könnten Sie sich bitte was anziehen und keine Szene machen."
+      - "Маметаро: \"Хэй, Хэй! Сегодня так жарко! Я бы не отказался от Карамельного Чиллапучино!\"\n... Прошу прощения, сэр. Не могли бы вы, пожалуйста, одеться и не устраивать здесь шоу?"
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Dialogue_ToplessGuy_1
+      TermType: 0
+      Languages:
+      - "Mametaro: \"Eh~! Come on, I won't be here for long.\" \nWouldn't it be a disaster if a customer catches a cold? \nNo, it would not. So, legally, that's out of the question."
+      - "まめたろう「え～！いいじゃん。ちょっとくらい。」\nお客様が風邪ひかれたら大変じゃないですか。\nいいえ。法律的にアウトです。"
+      - "\"Mametaro : \"어, 여기 오래 있지 않을 거야\"\"\r\n고객이 감기에 걸리면 큰일나지 않을까요?\r\n아니, 그렇지 않아. 그러니 법적으로 그건 불가능해요"
+      - "豆太郎 “欸~！不是挺好的吗。反正我就待一会儿。”\r\n要是客人感冒了就不好了。\r\n不，法律上就已经不能这么做了。"
+      - "Mametaro「Hả～ Cũng được mà, cởi có tí chứ mấy」\nNếu quý khách bị cảm lạnh thì chẳng phải phiền lắm sao?\nKhông. Về mặt pháp luật là không thể chấp nhận."
+      - "Mametaro: „Eh~! Kommen Sie schon, ich bleibe nicht lange.“\nWäre es nicht ein Desaster, wenn sich ein Kunde erkältet würde?\nNein. Das ist nicht legal."
+      - "Маметаро: \"Эй~! Да ладно, я здесь ненадолго.\" \nНе будет ли катастрофой, если клиент простудится? \nНет, не будет. Так что с юридической точки зрения это исключено."
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Dialogue_ToplessGuy_1_1
+      TermType: 0
+      Languages:
+      - "Mametaro: \"What! What? Are you worried about me~? Thanks. But it's hot today. \nIt's cold outside! It's 1 degree celsius right now. \nStill, it would be nice if you would consider other customers..."
+      - "まめたろう「え！何？心配してくれるの～？ありがとね。でも今日暑いからさ～」\nえ⁉寒いですよ！今の気温1℃ですよ？\nそれでも他のお客様のことを考えていただけると嬉しいのですが・・・"
+      - "\"Mametaro : \"\"뭐! 뭐라구? 나에 대해 걱정하고 있니요? 고마워요. 하지만 오늘 너무 더워요.\n밖에 추워요! 1도입니다.\n다른 고객들도 배려해주세요"
+      - "豆太郎 “欸！什么？你在担心我吗~？谢谢。不过今天真的很热啊~”\n欸！？可是今天很冷啊！现在气温只有1℃哦？\n而且如果您能为其他客人考虑一下的话就再好不过了……"
+      - "Mametaro「Hả! Gì? Cô lo cho tôi à～? Cảm ơn nhé. Nhưng mà thật sự trời nóng mà～」\r\nHả!? Trời lạnh đấy! Nhiệt độ hiện tại là 8℃ đấy?\r\nNhưng nếu anh thực sự nghĩ đến những vị khách khác nữa thì tốt biết mấy..."
+      - "Mametaro: „Was! Was? Machen Sie sich Sorgen um mich~? Danke. Aber es ist heiß heute.“\nEs ist kalt draußen! Wir haben gerade 1 Grad Celcius.\nTrotzdem wäre es freundlich, wenn Sie Rücksicht auf die anderen Kunden nehmen würden."
+      - "Маметаро: \"Что! Что? Ты беспокоишься обо мне~? Спасибо. Но сегодня так жарко.\"\nНа улице холодно! Сейчас 8 градусов по Цельсию. \nТем не менее, было бы здорово, если бы вы не мешали другим клиентам..."
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Dialogue_ToplessGuy_1_1_1
+      TermType: 0
+      Languages:
+      - "Mametaro: \"What! It's in a single digit⁉\"\n...I'm surprised you couldn't notice...\nIt will get colder and colder."
+      - "まめたろう「え！一桁なの⁉」\nそうなんですよ～。実はとーっても寒くって！絶対着た方がいいですよ！\n夜が深まるともーっと寒くなっちゃいますよ！着るなら今だと思います！今！"
+      - "\"Mametaro : \"\"뭐야! 한 자릿수잖아\"\r\n... 눈치채지 못했다니 놀랍군요...\r\n더 추워지고 추워집니다.\""
+      - "豆太郎 “欸！气温只有一位数！？”\r\n是的呢~其实今天很冷！一定要穿好衣服！\r\n入夜后还会更冷！所以现在就穿上衣服吧！现在！"
+      - "Mametaro「Hả! Một chữ số thôi á!?」\r\nĐúng đấy～ Nên là trời rấtttt lạnh! Anh nên mặc gì đó vào thì tốt hơn đấy!\r\nĐêm khuya thì còn lạnh hơnnnn nữa đấy! Nếu mặc gì đó thì bây giờ là tốt nhất đấy! Ngay bây giờ!"
+      - "Mametaro: „Was! Es ist im einstelligen Bereich?“\n... Überrascht mich, dass Ihnen das nicht aufgefallen ist...\nEs wird noch kälter."
+      - "Маметаро: \"Что! Это однозначное число⁉\"\n...Удивлена, что вы не заметили...\nСтановится всё холоднее и холоднее."
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Dialogue_ToplessGuy_1_1_1_1
+      TermType: 0
+      Languages:
+      - "Mametaro: \"I see. I didn't realize how different people's senses are. I might just go home?\" \nTake care."
+      - "まめたろう「そうなんだ。人によって感覚ってこんなに違うんだね。家帰ろうかな？」\nそれがいいですよ！お気をつけて！\n家って寒さを凌げるだけじゃなくて、落ち着けますしね！ナイスアイデアです！"
+      - "\"Mametaro : \"\"그렇구나. 사람마다 감각이 얼마나 다른지 몰랐어. 그냥 집에 가도 될까요?\"\"\r\n잘 지내세요.\""
+      - "豆太郎 “是这样啊。人与人的感觉真的差别很大呢！该回家了吗？”\r\n没错！路上小心！\r\n不仅可以在家里避寒，而且还可以在家里冷静下来！真是个好主意！"
+      - "Mametaro「Vậy à. Mỗi người lại có cảm giác khác nhau nhỉ. Thôi tôi về nhé?」\r\nChắc chắn là như vậy rồi! Anh nhớ cẩn thận nhé!\r\nỞ nhà vừa ấm lại vừa thoải mái! Nice idea đấy anh ơiiiii!"
+      - "Mametaro: „Verstehe. Ich wusste gar nicht, das sich das Empfinden der Menschen so unterscheiden kann. Ich sollte wohl nach Hause gehen?“\nPassen Sie auf sich auf."
+      - "Маметаро: \"Понятно. Не знал, что у людей настолько разные ощущения. Может, я просто домой пойду?\" \nБерегите себя."
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Dialogue_ToplessGuy_1_1_1_2
+      TermType: 0
+      Languages:
+      - "Mametaro said, \"Now? I only have clothes at home...\"\nThen you'll just have to go home!\nCome back tomorrow when you're dressed!"
+      - "まめたろう「今かー。服、家にしかないんだよね・・・。」\nなら帰るしかないですね！\n服、着てからまた明日にでも来てくださいね！"
+      - "\"Mametaro는 \"지금요? 옷은 집에 있어요....\"\"\r\n집에 가야겠군요\r\n옷 입고 내일 다시오세요"
+      - "豆太郎 “现在衣服都放在家里啊……”\r\n那就得回去了呢！\r\n穿上衣服明天再来吧！"
+      - "Mametaro「Ngay bây giờ à... Quần áo của tôi thì ở nhà...」\nVậy thì anh phải về thôi nhỉ!\nVề mặc đồ vào rồi mai hãy quay lại nhé!"
+      - "Mametaro: „Jetzt? Meine Kleidung ist zu Hause...“\nDann sollten Sie nach Hause gehen.\nKommen Sie morgen wieder, wenn Sie angezogen sind!"
+      - "Маметаро: \"Сейчас? Вся моя одежда дома...\"\nТогда просто идите домой!\nВозвращайтесь завтра, когда будете одеты!"
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Dialogue_ToplessGuy_1_1_2
+      TermType: 0
+      Languages:
+      - "Mametaro: \"Nobody's here!\"\nHey. Put on some clothes\nI'm the one feeling uncomfortable"
+      - "まめたろう「誰も僕のことなんて見てないよ～」\nそんなことないですよ～。ほら、上着ちゃいましょ！\n他のお客様っていうか・・・私が不快なので。"
+      - "\"마마 메타로 : \"\"여기 아무도 없어!\"\"\r\n손님, 옷 좀 입으세요.\r\n제가 불편해요."
+      - "豆太郎 “谁都看不到我哦~”\r\n才没有这种事~好了，穿上上衣吧！\r\n其他客人……不，连我也感到不快了。"
+      - "Mametaro「Có ai nhìn tôi đâu mà lo～」\nKhông có chuyện đó đâu～ Nhanh nào, mặc đồ vào thôi!\nCũng không hẳn là khách khác... Mà là tôi thấy khó chịu đấy."
+      - "Mametaro: „Hier ist niemand!“\nHey. Ziehen Sie sich was an.\nIch bin diejenige, die sich unwohl fühlt.\n"
+      - "Маметаро: \"Но здесь никого нет!\"\nЭй. Наденьте одежду\nЯ одна из тех, кто чувствует себя некомфортно"
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Dialogue_ToplessGuy_1_1_2_1
+      TermType: 0
+      Languages:
+      - "Mametaro: \"Ummm...but my clothes are at home...\" \nThen you should go back home asap"
+      - "まめたろう「う～ん。家、なんだよね。服・・・」\nなら家へレッツゴー！ですね！\n家にすぐ帰れる口実ができてラッキーですね！"
+      - "\"Mametaro : \"음... 하지만 내 옷은 집에 있어...\"\"\r\n그럼 빨리 집에 돌아가세요."
+      - "豆太郎 “嗯~。衣服还在家里……”\r\n那就回家吧！赶紧的！\r\n有了回家的理由真是幸运呢！"
+      - "Mametaro「Hmm. Quần áo... ở nhà nhỉ」\nVậy thì hành quân về nhà nào!\nThật may mắn khi đã tìm được lý do để anh về nhà ngay bây giờ đấy!"
+      - "Mametaro: „Ähmmm... Aber meine Kleidung ist zu Hause...“\nDann sollten Sie so schnell wie möglich zurück nach Hause gehen."
+      - "Маметаро: \"Мммм…но моя одежда дома...\" \nЗначит вам следует как можно скорее вернуться домой"
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Dialogue_ToplessGuy_1_2
+      TermType: 0
+      Languages:
+      - "Mametaro: \"Girl, you know a lot about laws and stuff! But I'm a guy, right? So if it's just the top, shouldn't it be fine?\" \nAre you serious right now? Should I call the police? \nPenal Code Article 174. "
+      - "まめたろう「お姉さん法律とか詳しいんだね！でも僕、男だよ？上だけなら大丈夫じゃない？」\n本当に大丈夫だと思ってます？警察呼んでみましょうか？\n刑法　第174条　"
+      - "\"Mametaro : \"넌 법과 일을 많이 아는구나! 근데 나는 남자니까 웃통 벗고 있어도 괜찬지?\"\"\r\n경찰에 전화할까요?\r\n형법 제 174항.\""
+      - "豆太郎 “小姐你对法律很熟悉呢！但是我是男的哦？赤裸上身没问题的！”\r\n你真的觉得没问题吗？要我报警吗？\r\n刑法 第174条"
+      - "Mametaro「Á à. Chị gái rành luật cơ đấy! Cơ mà tôi là đàn ông mà? Cởi trần thì cũng có sao?」\nAnh có chắn là không sao không? Tôi gọi cảnh sát nhé!\nĐiều 174 Bộ luật Hình sự　"
+      - "Mametaro: „Junge Frau, Sie wissen sicher eine Menge über Gesetze und so. Aber ich bin ein Mann, richtig? So lange es also nur der Oberkörper ist, sollte es doch in Ordnung sein?“\nMeinen Sie das ernst? Soll ich die Polizei rufen?\nStrafgesetzbuch Artikel 174."
+      - "Маметаро: \"Девочка, да ты много знаешь о законах и прочем! Но я ведь парень, да? Так что, если это выглядит круто, всё должно быть отлично?\" \nВы сейчас серьёзно? Мне вызвать полицию? \nСтатья 174 уголовного кодекса. "
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Dialogue_ToplessGuy_1_2_1
+      TermType: 0
+      Languages:
+      - "Mametaro: \"The police, huh? Then I think I'll go home! But I'll be back!\" \nThank god...\n..."
+      - "まめたろう「警察か～。なら帰ろうかな！また来るね！」\nありがとうございました～\n二度とくんな（小声）"
+      - "\"Mametaro : \"\"경찰, 응? 그럼 난 집에 갈 거야! 하지만 돌아올게!!\"\"\r\n감사합니다\r\n...\""
+      - "豆太郎 “警察啊~那我就先回去啦！下次再来哦！”\r\n谢谢惠顾~\r\n下次别来了（小声）"
+      - "Mametaro「Cảnh sát à～ Thế tôi về nhé! Bye!」\nRất cảm ơn quý khách～\nVà làm ơn đừng bao giờ vác xác đến đây nữa（Lẩm bẩm）"
+      - "Mametaro: „Die Polizei, huh? Dann gehe ich jetzt nach Hause! Aber ich werde wiederkommen.“\nGott sei Dank...\n..."
+      - "Маметаро: \"Полиция, да? Тогда, думаю, я пойду домой! Но я вернусь!\" \nСлава Богу...\n..."
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Dialogue_ToplessGuy_1_2_2
+      TermType: 0
+      Languages:
+      - "A person who commits an indecent act in public shall be punished by imprisonment with work for not more than six months or a fine of not more than three hundred thousand yen, or by detention or a fine.\nIn this case, even if it does not constitute public indecency, it is an extremely \"insane\" act that is out of the ordinary to be naked at such a time of the year, isn't it?\nIn that case, drug use is also suspected, right?\nMametaro: \"I'm going home...\""
+      - "刑法　第174条　公然とわいせつな行為をした者は、六か月以下の懲役若しくは三十万円以下の罰金又は拘留若しくは科料に処する。\n今回の場合、公然わいせつとはならないにしてもこんな時期に上半身裸なんて常軌を逸脱した極めて〝非常識な行為〟ですよね？\nその場合薬物の使用も疑われますよね。\nまめたろう「帰ります・・・。」"
+      - "공공장소에서 추행을 한 자는 6개월 이하의 징역 또는 삼십만엔 이하의 벌금에 처하거나 구류 또는 벌금에 처한다.\r\n이 경우 공공의 외설행위라고는 할 수 없지만, 이 시기에 벌거벗는 것은 지극히 비일상적인 행위입니다.\r\n그렇다면 약물 복용도 의심되겠죠?\r\nMametaro : \"\"나는 집에 갈거야 ...\"\"\""
+      - "刑法 第174条 公开实施猥亵行为者，处6个月以下有期徒刑，30万円以下罚金，或处拘役及罚金。\r\n在这种时候赤裸上身，就算不属于公开猥亵行为，也属于“非常识行为”，对吧？\r\n这种情况自然也会有吸毒的嫌疑呢。\r\n豆太郎 “我这就回去……”"
+      - "Điều 174 Bộ luật Hình sự　Người nào thực hiện hành vi khiêu dâm công khai sẽ bị phạt tù không quá 6 tháng, hoặc phạt tiền không quá 300.000 yên, với tội nhẹ sẽ bị phạt tạm giam không quá 30 ngày hoặc phạt tiền từ 1.000 yên đến 10.000 yên.\nTrong trường hợp lần này, dù không phải là khiêu dâm công khai nhưng việc cởi trần vào thời điểm như thế này là một hành động \"phi thường thức\" vô cùng lệch lạc, nhỉ?\nVà như vậy, không loại trừ khả năng anh đã sử dụng chất cấm.\nMametaro「Thôi tôi về đây...」"
+      - "Wer in der Öffentlichkeit eine unsittliche Handlung begeht, wird mit einer Freiheitsstrafe von höchstens sechs Monaten oder mit einer Geldstrafe von höchstens dreihunderttausend Yen bestraft.\nSelbst wenn man es nicht als eine öffentliche Unsittlichkeit ansieht, ist es ziemlich verrückt, um diese Jahreszeit halbnackt zu sein, nicht wahr?\nDemnach könnte man davon ausgehen, dass hier Drogen im Spiel sind, richtig?\nMametaro: „Ich gehe nach Hause...“"
+      - "Лицо, публично совершившее непристойное действие, наказывается лишением свободы с принудительным физическим трудом на срок до шести месяцев, или денежным штрафом на сумму до трехсот тысяч йен, или уголовным арестом, или малым штрафом.\nВ случае, если это и не является публичным непристойным действием, то это крайне \"безумное\" поведение, из ряда вон выходящее, – ходить голым в такое время года, не так ли?\nВ таком случае также и подозревается употребление наркотических веществ, верно?\nМаметарo: \"Я иду домой...\""
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Dialogue_WheresMyStuff
+      TermType: 0
+      Languages:
+      - Where's my stuff!?
+      - "私の物はどこ⁉\nマネージャーに連絡できない・・・"
+      - 내 물건 어디있지?
+      - "我的东西在哪里！？\r\n没办法联系经理了……"
+      - "Đồ của mình đâu mất rồi!?\r\nMình không thể liên lạc cho quản lý được..."
+      - Wo sind meine Sachen!?
+      - Где мои вещи!?
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: DrinkRecipe_Cold
+      TermType: 0
+      Languages:
+      - "Chocolate Chip Chillappucino\nBlended Ice + Coffee + Milk + Chocolate Sauce + Cocoa Powder\n\nCaramel Chillappuccino\nBlended Ice + Coffee + Milk + Caramel Syrup\n\nVanilla Chillappucino\nBlended Ice + Milk + Vanilla Syrup + Vanilla Powder\n\nMatcha Chillappucino\nBlended Ice + Milk + Matcha Powder + Whipped Cream"
+      - "ダークモカチップチラペチーノ\nブレンドアイス+コーヒー+ミルク+チョコレートソース+ココアパウダー\n\nキャラメルチラペチーノ\nブレンドアイス+コーヒー+ミルク+キャラメルシロップ\n\nバニラチラペチーノ\nブレンドアイス+ミルク+バニラシロップ+バニラパウダー\n\n抹茶クリームチラペチーノ\nブレンドアイス+ミルク+抹茶パウダー+ホイップクリーム"
+      - "초콜릿칩 칠라푸치노\n간얼음 + 커피 + 우유 + 초콜릿 소스 + 코코아 가루\n\n카라멜 칠라푸치노.\n간얼음  + 커피 + 우유 + 캐러멜 시럽\n\n바닐라 칠라푸치노\n간얼음  + 우유 + 바닐라 시럽 + 바닐라 파우더\n\n말차 칠라푸치노\n간얼음  + 우유 + 말차 가루 + 휘핑 크림\""
+      - "巧克力片卡布奇诺\r\n冰沙+咖啡+牛奶+巧克力酱+可可粉\r\n\r\n焦糖卡布奇诺\r\n冰沙+咖啡+牛奶+焦糖糖浆\r\n\r\n香草卡布奇诺\r\n沙冰+牛奶+香草糖浆+香草粉\r\n\r\n抹茶卡布奇诺\r\n冰沙+牛奶+抹茶粉+鲜奶油"
+      - "Dark Mocha Chip Chillappucino\nĐá xay+Cà phê+Sữa+Sốt socola+Bột cacao\n\nCaramel Chillappuccino\nĐá xay+Cà phê+Sữa+Siro caramel\n\nVanilla Chillappucino\nĐá xay+Sữa+Siro vani+Bột vani\n\nMatcha Cream Chillappucino\nĐá xay+Sữa+Bột matcha+Kem tươi"
+      - "Chocolate Chip Chillappucino\nzerkleinertes Eis + Kaffee + Milch + Schokoladensauce + Kakaopulver\n\nCaramel Chillappucino\nzerkleinertes Eis + Kaffee + Milch + Karamellsirup\n\nVanilla Chillappucino\nzerkleinertes Eis + Milch + Vanillesirup + Vanillepulver\n\nMatcha Chillappucino\nzerkleinertes Eis + Milch + Matchapulver + Schlagsahne"
+      - "Шоколадный Чиллапучино\nДроблёный лёд + Кофе + Молоко + Шоколадный соус + Какао\n\nКарамельный Чиллапучино\nДроблёный лёд + Кофе + Молоко + Карамельный сироп\n\nВанильный Чиллапучино\nДроблёный лёд + Молоко + Ванильный сироп + Ваниль\n\nМаття Чиллапучино\nДроблёный лёд + Молоко + Маття + Взбитые сливки"
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: DrinkRecipe_Cold_Label
+      TermType: 0
+      Languages:
+      - Cold
+      - コールド
+      - 차가운 음료
+      - 冷饮
+      - Món lạnh
+      - Kalt
+      - Холодные напитки
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: DrinkRecipe_Hot
+      TermType: 0
+      Languages:
+      - "Drip Coffee\nCoffee\n\nLatte\nCoffee + Steamed Milk\n\nGreen Tea Latte\nVanilla Syrup + Steamed Milk + Matcha Powder\n\nWhite Mocha\nCoffee + Steamed Milk + White Chocolate Sauce\n\nSalted Caramel Mocha\nCoffee + Steamed Milk + Caramel Syrup + Hazeulnut Syrup + Chocolate Sauce\n\nCaramel Macchiato\nCoffee + Steamed Milk + Caramel Syrup + Caramel Sauce\n\nVanilla Latte\nCoffee + Steamed Milk + Vanilla Syrup"
+      - "ドリップコーヒー\nコーヒー\n\nラテ\nコーヒー+スチームミルク\n\n抹茶ラテ\nバニラシロップ＋スチームミルク＋抹茶パウダー\n\nホワイトモカ\nコーヒー+スチームミルク+ホワイトチョコレートソース\n\nソルテッドキャラメルモカ\nコーヒー+スチームミルク+キャラメルシロップ+ヘーゼルナッツシロップ+チョコレートソース\n\nキャラメルマキアート\nコーヒー+スチームミルク+キャラメルシロップ+キャラメルソース\n\nバニララテ\nコーヒー+スチームミルク+バニラシロップ"
+      - "드립 커피\r\n커피\r\n\r\n라떼\r\n커피 + 스팀우유\r\n\r\n녹차 라떼\r\n바닐라 시럽 + 스팀우유 + 말차 가루\r\n\r\n화이트 모카\r\n커피 + 스팀우유 + 화이트 초콜릿 소스\r\n\r\n솔티드 캬라멜 모카\r\n커피 + 스팀우유 + 캐러멜 시럽 + 헤이즐넛 시럽 + 초콜릿 소스\r\n\r\n카라멜 마끼야또\r\n커피 + 스팀우유 + 캐러멜 시럽 + 캐러멜 소스\r\n\r\n바닐라 라떼\r\n커피 + 스팀우유 + 바닐라 시럽"
+      - "滴漏咖啡\n咖啡\n\n拿铁\n咖啡+煮牛奶\n\n绿茶拿铁\n香草糖浆+煮牛奶+抹茶粉\n\n白摩卡\n咖啡+煮牛奶+白巧克力酱\n\n海盐焦糖摩卡\n咖啡+煮牛奶+焦糖糖浆+榛子糖浆+巧克力酱\n\n焦糖玛奇朵\n咖啡+煮牛奶+焦糖糖浆+焦糖酱\n\n香草拿铁\n咖啡+煮牛奶+香草糖浆"
+      - "Cà phê\nCà phê\n\nLatte\nCà phê+Bọt sữa\n\nMatcha Latte\nSiro vani＋Bọt sữa＋Bột matcha\n\nWhite Mocha\nCà phê+Bọt sữa+Sốt socola trắng\n\nSalted Caramel Mocha\nCà phê+Bọt sữa+Siro caramel+Siro hạt phỉ+Sốt socola\n\nCaramel Macchiato\nCà phê+Bọt sữa+Siro caramel+Sốt caramel\n\nVanilla Latte\nCà phê+Bọt sữa+Siro vani"
+      - "Filterkaffee\nKaffee\n\nLatte\nKaffee + aufgeschäumte Milch\n\nMatcha Latte\nVanillesirup + aufgeschäumte Milch + Matchapulver\n\nWhite Mocha\nKaffee + aufgeschäumte Milch + weiße Schokoladensauce\n\nSalted Caramel Mocha\nKaffee + aufgeschäumte Milch + Karamellsirup + Haselnusssirup + Schokoladensauce\n\nCaramel Macciato \nKaffee + aufgeschäumte Milch + Karamellsirup + Karamellsauce\n\nVanilla Latte\nKaffee + aufgeschäumte Milch + Vanillesirup"
+      - "Фильтр-кофе\nКофе\n\nЛатте\nКофе + Вспененное молоко\n\nМаття Латте\nВанильный сироп + Вспененное молоко + Маття\n\nМокко Белый Шоколад \nКофе + Вспененное молоко + Соус из белого шоколада\n\nМокко Солёная Карамель\nКофе + Вспененное молоко + Карамельный сироп + Ореховый сироп + Соус из чёрного шоколада\n\nКарамельный Макиато\nКофе + Вспененное молоко + Карамельный сироп + Карамельный соус\n\nВанильный Латте\nКофе + Вспененное молоко + Ванильный сироп"
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: DrinkRecipe_Hot_Label
+      TermType: 0
+      Languages:
+      - Hot
+      - ホット
+      - 뜨거운 음료
+      - 热饮
+      - Món nóng
+      - Heiß
+      - Горячие напитки
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: DrinkRecipe_Label
+      TermType: 0
+      Languages:
+      - Recipes
+      - レシピ
+      - 레시피
+      - 配料
+      - Công thức
+      - Rezepte
+      - Рецепты
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Ending_Text
+      TermType: 0
+      Languages:
+      - "I killed a man.\nAs I picked up the brick, that man looked right at me.\nIf I didn't drop it, I thought he would somehow get inside and kill me.\nThat man looked terrifying.\nI don't even know him.\nWhy did he...\nI had no choice.\nI didn't mean to kill him.\nI was scared...\n......\nI ran to the police.\nI told the police everything that had happened.\nThen the police took me back to the scene.\nAnd that man was no longer there.\nThere was no one there.\nThe police took me back home and told me to leave the rest to us\nand went back to investigate the scene.\n......\nIt's all over.\nI'm tired after all that happened...\nNow I want to rest peacefully at home."
+      - "人を殺めてしまった。\nレンガを落とすか迷っている時に\nあの男に気づかれてしまったから…\nあの男が怖かった。\n知らない人なのに\nなんで…\nああするしかなかった。\n殺すつもりはなかった。\nただ怖くて…\n……\n私はすぐに警察へ駆け込んだ。\n警察にまくしたてるように全てを話し\n一緒にチラズコーヒー店へ行った。\nすると、あの男はそこにはもう\nいなかった。\n警察は私を家まで送ってくれ\n「後のことは任せてくれ」と言った。\nそして仕事に戻っていった。\n……\nこれでもう、すべて終わったのだ。\nやっと、いつもの日常に戻れる。\n疲れた...。\n今は家でゆっくり休みたい。"
+      - "\"나는 남자를 죽였어.\r\n내가 벽돌을 집어들었을 때, 그 남자는 나를 똑바로 쳐다보았다\r\n떨어뜨리지 않으면 어떻게든 안에 들어가서 날 죽일 거라고 생각했어요\r\n그 남자는 무서워 보였다.\r\n나는 그를 알지 못한다.\r\n왜 그가 ...\r\n나는 선택의 여지가 없었다.\r\n나는 그를 죽일 생각은 없었어.\r\n난 겁이 났어요...\r\n......\r\n나는 경찰에게 달려갔다.\r\n나는 경찰에게 일어난 모든 것을 말했다.\r\n그리고 나서 경찰은 나를 현장으로 다시 데려갔다.\r\n그리고 그 남자는 더 이상 그곳에 없었다.\r\n아무도 없었습니다.\r\n경찰은 나를 집으로 데려가서 나머지는 우리에게 맡기라고 말하고 현장을 조사하러 돌아갔다.\r\n......\r\n모든것은 끝났다.\r\n그 모든 일이 있은 후 나는 피곤하다.\r\n나는 이제 집에서 편히 쉬고 싶어"
+      - "我杀了人。\n因为在犹豫要不要丢出砖头的时候\n被那个男人发现了……\n那个男人很恐怖。\n明明我根本不认识他\n可是却……\n啊啊我还是这么做了啊。\n明明不想杀他的。\n只是害怕而已……\n……\n我马上赶去了警察那里。\n一股脑地全部告诉了警察。\n我们一起回到了Chilla's咖啡店\n但在那时，那个男人已经\n无处可见了。\n警察把我送回了家\n说“后面的就交给我们吧”。\n然后他们就回去工作了。\n……\n这样所有事情就终于结束了。\n终于可以回到日常生活中了。\n好累啊……\n现在只想好好在家里休息一番。"
+      - "Mình đã giết người mất rồi.\nVì lúc mình đang phân vân có nên ném viên gạch ấy xuống không\nThì người đàn ông ấy đã nhìn lên phía mình...\nNgười đó thật đáng sợ.\nThậm chí mình chẳng biết đó là ai\nTại sao...\nNhưng chẳng còn cách nào khác.\nMình cũng không định giết người.\nChỉ là mình đã quá sợ hãi...\n......\nMình đã chạy ngay đến cảnh sát.\nVà mình đã kể một mạch toàn bộ những gì đã xảy ra\nRồi cùng cảnh sát quay trở lại cửa tiệm.\nVà rồi, người đàn ông ấy\nChẳng còn ở đó nữa.\nCảnh sát đã tiễn mình về tận nhà\nVà nói rằng「Cứ để chúng tôi lo phần còn lại」.\nRồi họ lại tiếp tục công việc.\n......\nVà từ đây, mọi thứ đã kết thúc.\nCuối cùng mình cũng đã có thể quay trở về với cuộc sống bình thường.\nMình quá mệt mỏi rồi...\nGiờ mình chỉ muốn nghỉ ngơi thật thoải mái tại nhà thôi."
+      - "Ich habe einen Mann getötet.\nAls ich den Ziegelstein aufnahm, sah der Mann mich direkt an.\nIch dachte, er würde irgendwie reinkommen und mich töten, wenn ich den Ziegelstein nicht fallen lasse.\nEr sah furchterregend aus.\nIch kannte ihn nicht einmal.\nWarum hat er...\nIch hatte keine Wahl.\nIch wollte ihn nicht töten.\nIch hatte Angst...\n......\nIch bin zur Polizei gerannt.\nIch habe der Polizei alles erzählt was ich wusste.\nDann haben sie mich dahin mitgenommen, wo es geschehen ist.\nUnd der Mann war verschwunden.\nEs war niemand mehr da.\nDie Polizei begleitete mich nach Hause und sagte mir, ich solle den Rest ihnen überlassen. Danach sind sie den Tatort untersuchen gegangen.\n.....\nEs ist vorbei.\nNachdem, was alles passiert ist, bin ich erschöpft.\nJetzt will ich mich in Ruhe zu Hause erholen.\n\n\n"
+      - "Я убила человека.\nКак только я подняла кирпич, он посмотрел прямо на меня.\nЕсли бы я его не бросила, он бы проник внутрь и убил меня.\nТот человек выглядел ужасающе.\nЯ даже не знаю его.\nПочем он...\nУ меня не было выбора.\nЯ не хотела его убивать.\nЯ была так напугана...\n......\nЯ побежала в полицию.\nРассказала им обо всём, что произошло.\nЗатем они привезли меня обратно на место происшествия.\nИ его там уже не было.\nТам не было никого.\nПолицейские отвезли меня домой и пообещали разобраться во всём,\nа после вернулись обратно, чтобы исследовать место происшествия.\n......\nВсё кончено.\nЯ так устала от этого...\nТеперь я хочу спокойно отдохнуть у себя дома."
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_American Waffle
+      TermType: 0
+      Languages:
+      - American Waffle
+      - アメリカンワッフル
+      - 아메리칸 와플
+      - 华夫饼干
+      - Bánh quế Mỹ
+      - Amerikanische Waffel
+      - Американские Вафли
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_AmericanApplePie
+      TermType: 0
+      Languages:
+      - AmericanApplePie
+      - アップルパイ
+      - 아메리칸 애플파이
+      - 苹果派
+      - Bánh táo
+      - Amerikanischer Apfelkuchen
+      - Американский Яблочный Пирог
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_AmericanSconeCaramelToffee
+      TermType: 0
+      Languages:
+      - American Scone Caramel Toffee
+      - キャラメルスコーン
+      - 아메리칸 스콘 카라멜 토피
+      - 焦糖烤饼
+      - Bánh nướng caramel
+      - American Scone Karamell Toffee
+      - Тоффи с Карамелью
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_Bacon And Snipach Quiche
+      TermType: 0
+      Languages:
+      - Bacon And Spinach Quiche
+      - ベーコンとほうれん草のキッシュ
+      - 베이컨과 시금치 키슈
+      - 培根菠菜馅饼
+      - Bánh quiche thịt xông khói và cải bó xôi
+      - Speck und Spinat Quiche
+      - Пирог с Беконом и Шпинатом
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_Baked Cheese Tart
+      TermType: 0
+      Languages:
+      - Baked Cheese Tart
+      - ベイクドチーズタルト
+      - 구운 치즈 타르트
+      - 芝士挞
+      - Bánh tart phô mai
+      - Gebackenes Käsetörtchen
+      - Сырный Пирог
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_Blender
+      TermType: 0
+      Languages:
+      - Blender
+      - ブレンダー
+      - 믹서기
+      - 搅拌机
+      - Máy xay
+      - Mixer
+      - Блендер
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_BlenderCups
+      TermType: 0
+      Languages:
+      - Blender cups
+      - ブレンダーカップ
+      - 믹서기 컵
+      - 搅拌杯
+      - Cốc xay
+      - Mixer-Becher
+      - Чаши для блендера
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_Breaker
+      TermType: 0
+      Languages:
+      - "Breaker\nTurn breaker on"
+      - "ブレーカー\nブレーカーをオンにする"
+      - "차단기\n차단기를 키다"
+      - "电闸\n打开开关"
+      - "Cầu dao\r\nBật cầu dao"
+      - "Sicherungskasten\nStell den Strom wieder an"
+      - "Электрический щиток\nВключить свет"
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_CleaningLocker
+      TermType: 0
+      Languages:
+      - Cleaning equipment locker
+      - 掃除道具入れ
+      - 청소 장비 락커
+      - 清洁用品储物柜
+      - Tủ đựng dụng cụ vệ sinh
+      - 'Spind mit Reinigungsutensilien '
+      - Шкаф для уборочного инвентаря
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_CleaningRag
+      TermType: 0
+      Languages:
+      - "Cleaning rag\nPut back rag"
+      - "雑巾\n雑巾を元に戻す"
+      - "청소용 걸레\n청소용 걸레 다시넣기"
+      - "抹布\r\n把抹布放回原处"
+      - "Giẻ\r\nCất giẻ về chỗ cũ"
+      - "Putzlappen\nLappen zurücklegen"
+      - "Тряпка\nВернуть тряпку на место"
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_Cold drink tutorial tape
+      TermType: 0
+      Languages:
+      - Cold drink tutorial tape
+      - コールドドリンクのチュートリアルテープ
+      - 차가운 음료 튜토리얼 테이프
+      - 冷饮制作教程磁带
+      - Cuộn băng hướng dẫn cách làm thức uống lạnh
+      - Tutorial-Videokassette für kalte Getränke
+      - Руководство по приготовлению холодных напитков
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_ColdCupLids
+      TermType: 0
+      Languages:
+      - Cold Cup lids
+      - コールドカップの蓋
+      - 차가운 음료 뚜껑
+      - 冷饮杯盖
+      - Nắp cốc lạnh
+      - Deckel für Kaltgetränkbecher
+      - Крышки для холодных напитков
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_ColdCups
+      TermType: 0
+      Languages:
+      - Cold cups
+      - コールドカップ
+      - 차가운 컵
+      - 冷饮杯
+      - Cốc lạnh
+      - Kaltgetränkbecher
+      - Стаканы для холодных напитков
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_CountMoney
+      TermType: 0
+      Languages:
+      - Count Money
+      - お金を数える
+      - 돈을 세다
+      - 清算金额
+      - Đếm tiền
+      - Geld zählen
+      - Посчитать деньги
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_CountProducts
+      TermType: 0
+      Languages:
+      - Count products
+      - 品物を数える
+      - 제품을 세다
+      - 清算物品
+      - Đếm sản phẩm
+      - Produkte zählen
+      - Просканировать продукты
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_CounterDoor
+      TermType: 0
+      Languages:
+      - I need to serve the customers
+      - 客を待たせてる
+      - 나는 고객들에게 서비스를 할 필요가 있다.
+      - 我还需要为客人提供服务
+      - Phải phục vụ khách đã...
+      - Ich muss die Kunden bedienen
+      - Нужно обслуживать клиентов
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_Dirt
+      TermType: 0
+      Languages:
+      - Dirt
+      - 掃除する
+      - 흙
+      - 长按左键清洁
+      - Dọn dẹp
+      - Schmutz
+      - Грязь
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_DontGoThrough
+      TermType: 0
+      Languages:
+      - No need to go through here right now
+      - 今ここを通る必要はない
+      - 지금 당장 여기를 통과할 필요는 없다.
+      - 现在不需要走这边
+      - Mình không cần đi qua chỗ này
+      - Hier muss ich gerade nicht durch
+      - Нет нужды идти туда сейчас
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_DontNeedToGo
+      TermType: 0
+      Languages:
+      - I don't need to go any further
+      - これ以上進む必要はない
+      - 나는 더 이상 갈 필요가 없다.
+      - 没有必要再前进了
+      - Mình không cần phải đi xa hơn nữa
+      - Weiter muss ich nicht gehen
+      - Мне не нужно идти туда
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_DriveThruWindow
+      TermType: 0
+      Languages:
+      - Drive thru window
+      - ドライブスルーの窓
+      - 드라이브 스루 창문
+      - 外带窗口
+      - Cửa sổ bán hàng
+      - Drive-In Fenster
+      - Окно для водителей
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_DropBrick
+      TermType: 0
+      Languages:
+      - Drop brick
+      - レンガを落とす
+      - 벽돌 떨어뜨리기
+      - 扔砖头
+      - Thả gạch
+      - Ziegelstein fallen lassen
+      - Бросить кирпич
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_Food tutorial tape
+      TermType: 0
+      Languages:
+      - Food tutorial tape
+      - 食べ物のチュートリアルテープ
+      - 음식 튜토리얼 테이프
+      - 食物制作教学磁带
+      - Cuộn băng hướng dẫn cách làm thức ăn
+      - Tutorial-Videokassette für Essen
+      - Руководство по приготовлению еды
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_GetBroom
+      TermType: 0
+      Languages:
+      - "Broom\nPut back broom"
+      - "ほうき\nほうきを元に戻す"
+      - "빗자루\n빗자루를 다시 넣기"
+      - "扫帚\r\n把扫帚放回原处"
+      - "Chổi\r\nCất chổi về chỗ cũ"
+      - "Besen\nBesen zurücklegen"
+      - "Метла\nВернуть метлу на место"
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_GetIce
+      TermType: 0
+      Languages:
+      - Get Ice
+      - 氷をすくう
+      - 얼음 얻기
+      - 获取冰块
+      - Múc đá
+      - Eis nehmen
+      - Взять лёд
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_GetMoney
+      TermType: 0
+      Languages:
+      - Get money
+      - お金を取り出す
+      - 돈 꺼내기
+      - 获取钱币
+      - Lấy tiền
+      - Geld nehmen
+      - Достать деньги
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_GoBackInside
+      TermType: 0
+      Languages:
+      - Go back inside
+      - 入る
+      - 다시 들어가기
+      - 进入
+      - Vào
+      - Wieder rein gehen
+      - Вернуться внутрь
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_GoInside
+      TermType: 0
+      Languages:
+      - Go outside
+      - 出る
+      - 밖에 나가기
+      - 出去
+      - Ra
+      - Nach draußen gehen
+      - Выйти наружу
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_Guy's looking for something...
+      TermType: 0
+      Languages:
+      - Guy's looking for something...
+      - 男が何かを探している...
+      - 남자가 뭔가를 찾고있어...
+      - 一个男子在寻找着什么…
+      - Người này đang tìm thứ gì đó...
+      - Der sucht nach etwas...
+      - Парень что-то ищет...
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_Hot drink tutorial tape
+      TermType: 0
+      Languages:
+      - Hot drink tutorial tape
+      - ホットドリンクのチュートリアルテープ
+      - 뜨거운 음료 튜토리얼 테이프
+      - 热饮制作教程磁带
+      - Cuộn băng hướng dẫn cách làm thức uống nóng
+      - Tutorial-Videokassette für heiße Getränke
+      - Руководство по приготовлению горячих напитков
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_HotCupLids
+      TermType: 0
+      Languages:
+      - Hot Cup lids
+      - ホットカップの蓋
+      - 뜨거운 컵 뚜껑
+      - 热饮杯盖
+      - Nắp cốc nóng
+      - Deckel für Heißgetränkbecher
+      - Крышки для горячих напитков
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_Hotcups
+      TermType: 0
+      Languages:
+      - Hot cups
+      - ホットカップ
+      - 뜨거운 컵
+      - 热饮杯
+      - Cốc nóng
+      - Heißgetränkbecher
+      - Стаканы для горячих напитков
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_ICantLeave
+      TermType: 0
+      Languages:
+      - I can't just leave
+      - まだバイトが終わってない
+      - 나는 그냥 떠날 수 없다
+      - 我还不能离开
+      - Việc hôm nay vẫn chưa xong...
+      - Ich kann nicht einfach gehen
+      - Я не могу просто уйти
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_INeedToServe
+      TermType: 0
+      Languages:
+      - I need to serve the customers
+      - 客を待たせてる
+      - 나는 고객들에게 서비스를 할 필요가 있다.
+      - 客人还在等待我的服务
+      - Phải phục vụ khách đã...
+      - Ich muss die Kunden bedienen
+      - Нужно обслуживать клиентов
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_IceBox
+      TermType: 0
+      Languages:
+      - Ice Refrigerator
+      - 冷凍庫
+      - 제빙기
+      - 冰柜
+      - Tủ lạnh
+      - Eisbox
+      - Холодильник со льдом
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_LookCloselyCCTV
+      TermType: 0
+      Languages:
+      - Look closely
+      - 監視カメラを見る
+      - 자세히 보기
+      - 看监控器
+      - Xem camera
+      - Ansehen
+      - Посмотреть ближе
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_MIlkPitcher
+      TermType: 0
+      Languages:
+      - Milk Pitchers
+      - ミルクピッチャー
+      - 우유 주전자
+      - 牛奶罐
+      - Cốc sữa
+      - Milchkannen
+      - Питчеры для молока
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_Matcha Chiffon Cake
+      TermType: 0
+      Languages:
+      - Matcha Chiffon Cake
+      - 抹茶シフォンケーキ
+      - 말차 시폰 케이크
+      - 抹茶戚风蛋糕
+      - Bánh chiffon matcha
+      - Matcha Chiffon Kuchen
+      - Бисквитный Торт Маття
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_Milk
+      TermType: 0
+      Languages:
+      - Milk
+      - 牛乳
+      - 우유
+      - 牛奶
+      - Sữa
+      - Milch
+      - Молоко
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_MyCar
+      TermType: 0
+      Languages:
+      - My car
+      - 私の車
+      - 내 차
+      - 我的车
+      - Xe của tôi
+      - Mein Auto
+      - Моя машина
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_MyCarKey
+      TermType: 0
+      Languages:
+      - My car key
+      - 私の車の鍵
+      - 내 차키
+      - 我的车钥匙
+      - Chìa khóa xe của tôi
+      - 'Meine Autoschlüssel '
+      - Ключи от моей машины
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_MyLocker
+      TermType: 0
+      Languages:
+      - My locker
+      - 私のロッカー
+      - 내 사물함
+      - 我的储物柜
+      - Tủ khóa của tôi
+      - Mein Spind
+      - Мой шкафчик
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_MyPhone
+      TermType: 0
+      Languages:
+      - My phone
+      - 私の携帯
+      - 내 휴대폰
+      - 我的手机
+      - Điện thoại của tôi
+      - Mein Handy
+      - Мой телефон
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_OpenCloseBoard
+      TermType: 0
+      Languages:
+      - Open/Close Sign
+      - 看板
+      - 오픈/마감 팻말
+      - 营业挂牌
+      - Tấm bảng
+      - Offen/Geschlossen Schild
+      - Табличка "Открыто/Закрыто"
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_PastryBags
+      TermType: 0
+      Languages:
+      - Pastry bags
+      - 紙袋
+      - Pastry 봉투
+      - 食品袋
+      - Túi giấy
+      - Gebäcktüten
+      - Пакеты для выпечки
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_PastryShelf
+      TermType: 0
+      Languages:
+      - Pastry shelf
+      - ペストリー棚
+      - Pastry 선반
+      - 糕点柜
+      - Kệ bánh
+      - Gebäckregal
+      - Выпечка
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_Photographs?
+      TermType: 0
+      Languages:
+      - No...
+      - "え・・・\n"
+      - 이거 혹시...내 사진?
+      - 欸…这是我的照片?
+      - Ôi không...
+      - Nein...
+      - Нет...
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_Place cup
+      TermType: 0
+      Languages:
+      - Place cup
+      - カップを置く
+      - 컵 놓기
+      - 放置杯子
+      - Đặt cốc
+      - Becher platzieren
+      - Поставить стакан
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_PlaceLadder
+      TermType: 0
+      Languages:
+      - Place ladder
+      - はしごを置く
+      - 사다리 설치하기
+      - 放置梯子
+      - Đặt thang
+      - Leiter platzieren
+      - Поставить лестницу
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_PlaceOrderItem
+      TermType: 0
+      Languages:
+      - Place Order Item
+      - 注文アイテム
+      - 주문 상품 놓기
+      - 放置食品
+      - Đặt món được gọi
+      - Bestellung platzieren
+      - Разместить заказ
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_PocketFull
+      TermType: 0
+      Languages:
+      - Hands full
+      - 手がいっぱい
+      - 더 이상 들수 없다
+      - 手上拿不了更多东西了
+      - Mình mang đầy rồi
+      - Hände sind voll
+      - Руки заняты
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_Pumpkin Cake
+      TermType: 0
+      Languages:
+      - Pumpkin Cake
+      - パンプキンケーキ
+      - 호박 케이크
+      - 南瓜饼
+      - Bánh bí ngô
+      - Kürbiskuchen
+      - Тыквенный Торт
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_Put away my stuff
+      TermType: 0
+      Languages:
+      - Put away my stuff
+      - 物を入れる
+      - 내 물건 놓기
+      - 把我的物品放入储物柜
+      - Để đồ vào
+      - Meine Sachen weglegen
+      - Положить свои вещи
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_PutBackMilk
+      TermType: 0
+      Languages:
+      - Put back milk
+      - 牛乳を戻す
+      - 우유 다시 넣기
+      - 把牛奶放回去
+      - Cất sữa về chỗ cũ
+      - Milch zurückstellen
+      - Вернуть молоко на место
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_PutTrash
+      TermType: 0
+      Languages:
+      - Put trash
+      - ゴミを出す
+      - 쓰레기 버리기
+      - 倒垃圾
+      - Vứt rác
+      - Müll abladen
+      - Выбросить мусор
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_Refridgerator
+      TermType: 0
+      Languages:
+      - Refrigerator
+      - 冷蔵庫
+      - 냉장고
+      - 冷藏库
+      - Tủ lạnh
+      - Kühlschrank
+      - Холодильник
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_Soy milk cartons
+      TermType: 0
+      Languages:
+      - Soy Milk
+      - 豆乳
+      - 두유
+      - 豆奶
+      - Sữa đậu nành
+      - Sojamilch
+      - Соевое молоко
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_StartBlend
+      TermType: 0
+      Languages:
+      - Start blend
+      - ブレンドを開始
+      - Blend 시작
+      - 开始搅拌
+      - Bắt đầu xay
+      - Mixer starten
+      - Включить блендер
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_Strawberry And Cream Roll
+      TermType: 0
+      Languages:
+      - Strawberry And Cream Roll
+      - ロールケーキ
+      - 딸기와 크림 롤
+      - 草莓瑞士卷
+      - Bánh cuộn kem dâu
+      - 'Erdbeersahnerolle '
+      - Клубничный Рулет со Сливочным Кремом
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_Strawberry Churro
+      TermType: 0
+      Languages:
+      - Strawberry Churro
+      - ストロベリーチュロス
+      - 딸기 추로
+      - 草莓吉拿棒
+      - Bánh churros dâu
+      - Erdbeerchurro
+      - Клубничный Чуррос
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_StuffGone
+      TermType: 0
+      Languages:
+      - My stuff are gone!
+      - 私の物はどこ⁉
+      - 내 물건이 사라졌어!
+      - 我的东西不见了!?
+      - Đồ của mình đâu mất rồi!?
+      - Meine Sachen sind weg!
+      - Мои вещи пропали!
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_Sweet Red Beans And Butter Bread
+      TermType: 0
+      Languages:
+      - Sweet Red Beans And Butter Bread
+      - あんこバターサンド
+      - 달콤한 팥과 버터 빵
+      - 豆沙黄油三明治
+      - Bánh mì bơ đậu đỏ ngọt
+      - Süße rote Bohnen und Butterbrot
+      - Сладкая Булочка с Фасолью
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_TakeOutPastry
+      TermType: 0
+      Languages:
+      - Take out pastry
+      - 食べ物を取り出す
+      - 빵 꺼내기
+      - 取出糕点
+      - Lấy thức ăn ra
+      - Gebäck entnehmen
+      - Достать выпечку
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_TakeTheBus
+      TermType: 0
+      Languages:
+      - "...?\r\nThe car won't start. \r\nI have to take the bus."
+      - "...？\n車が使えない。\nバスに乗るしかない。"
+      - 나는 버스를 타야해
+      - "…?\n汽车发动不了\n我得去坐公交车"
+      - "Jztr?\nXe hỏng mất rồi.\nPhải bắt chuyến bus thôi."
+      - "...?\nDas Auto springt nicht an.\nIch muss den Bus nehmen."
+      - "...?\nМашина не заводится. \nПридётся поехать на автобусе."
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_TakeTheCar!
+      TermType: 0
+      Languages:
+      - I should take the car!
+      - 車に乗らなきゃ！
+      - 나는 차를 가져가야해
+      - 我必须上车!
+      - Phải leo lên xe ngay thôi!
+      - Ich sollte mit dem Auto fahren!
+      - Нужно уехать на машине!
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_Toilet Dirt
+      TermType: 0
+      Languages:
+      - Dirty toilet
+      - トイレ掃除をする
+      - 더러운 화장실
+      - 有污渍的马桶
+      - Dọn bồn cầu
+      - Schmutzige Toilette
+      - Грязный туалет
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_Toilet cleaning products
+      TermType: 0
+      Languages:
+      - "Toilet cleaning products\nPut back toilet cleaning products"
+      - "トイレ掃除用品\nトイレ掃除用品を元に戻す"
+      - "화장실 청소 용품\r\n다시 화장실 청소 용품 넣기"
+      - "厕所清洁用具\r\n把清洁用具放回原处\r"
+      - "Dụng cụ dọn nhà vệ sinh\r\nCất dụng cụ dọn nhà vệ sinh về chỗ cũ"
+      - "Toilettenreinigungsutensilien\nToilettenreinigungsutensilien zurücklegen "
+      - "Средства для уборки туалета\nВернуть средства для уборки туалета на место"
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_Toilet paper ran out
+      TermType: 0
+      Languages:
+      - Toilet paper ran out
+      - トイレットペーパーがなくなっている
+      - 화장지가 떨어졌습니다
+      - 厕纸用完了
+      - Không có giấy vệ sinh
+      - Das Toilettenpapier ist alle
+      - Туалетная бумага закончилась
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_TrashBin
+      TermType: 0
+      Languages:
+      - Trash bin
+      - ごみ箱
+      - 쓰레기통
+      - 垃圾箱
+      - Thùng rác
+      - Mülltonne
+      - Мусорный бак
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_TrashItem
+      TermType: 0
+      Languages:
+      - Trash item
+      - ごみ箱 (捨てる)
+      - 아이템 버리기
+      - 垃圾桶(扔掉)
+      - Thùng rác (Vứt vật phẩm)
+      - Gegenstand wegwerfen
+      - Выбросить предмет
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_Whipped cream
+      TermType: 0
+      Languages:
+      - Whipped cream
+      - ホイップクリーム
+      - 휘핑 크림
+      - 鲜奶油
+      - Kem tươi
+      - 'Schlagsahne '
+      - Взбитые сливки
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IMsg_video cassette player
+      TermType: 0
+      Languages:
+      - "video cassette player\nTake out tape"
+      - "ビデオカセットプレーヤー\nテープを取り出す"
+      - "비디오 카세트 플레이어\n테이프를 꺼내십시오"
+      - "磁带录像机\r\n取出磁带"
+      - "Đầu máy video\r\nLấy cuộn băng ra"
+      - "Videokassettenspieler\nKassette entfernen"
+      - "Видеомагнитофон\nВытащить кассету"
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IngredientList_Pastry
+      TermType: 0
+      Languages:
+      - "AmericanSconeCaramelToffee\nStrawberryChurro\nStrawberryAndCreamRoll\nAmericanWaffle\nPumpkinCake\nMatchaChiffonCake\nBaconAndSpinachQuiche\nBakedCheeseTart\nSweetRedBeansAndButterBread\nAmericanApplePie"
+      - "キャラメルスコーン\nストロベリーチュロス\nロールケーキ\nアメリカンワッフル\nパンプキンケーキ\n抹茶シフォンケーキ\nベーコンとほうれん草のキッシュ\nベイクドチーズタルト\nあんこバターサンド\nアップルパイ"
+      - "아메리칸 스콘 카라멜 토피\n딸기 추로\n딸기와 크림롤\n아메리칸 와플\n호박 케이크\n말차 시폰 케이크\n베이컨과 시금치 키슈\n구운 치즈 타르트\n달콤한 팥과 버터빵\n아메리칸 애플파이"
+      - "焦糖烤饼\r\n草莓吉拿棒\r\n草莓瑞士卷\r\n华夫饼干\r\n南瓜饼\r\n抹茶戚风蛋糕\r\n培根菠菜馅饼\r\n芝士挞\r\n豆沙黄油三明治\r\n苹果派\r"
+      - "Bánh nướng caramel\r\nBánh churros dâu\r\nBánh cuộn kem dâu\r\nBánh quế Mỹ\r\nBánh bí ngô\r\nBánh chiffon matcha\r\nBánh quiche thịt xông khói và cải bó xôi\r\nBánh tart phô mai\r\nBánh mì bơ đậu đỏ ngọt\r\nBánh táo"
+      - "AmericanSconeKaramellToffee\nErdbeerchurro\nErdbeersahnerolle\nAmerikanischeWaffel\nKürbiskuchen\nMatchaChiffonKuchen\nSpeckUndSpinatQuiche\nGebackenesKäsetörtchen\nSüßeRoteBohnenUndButterbrot\nAmerikanischerApfelkuchen"
+      - "Тоффи с Карамелью\nКлубничный Чуррос\nКлубничный Рулет со Сливочным Кремом\nАмериканские Вафли\nТыквенный Торт\nБисквитный Торт Маття\nПирог с Беконом и Шпинатом\nСырный Пирог\nСладкая Булочка с Фасолью\nАмериканский Яблочный Пирог"
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: IngredientsList
+      TermType: 0
+      Languages:
+      - "Coffee\nMilk\nSoyMilk\nSteamedMilk\nWhippedCream\nVanillaSyrup\nHazelnutSyrup\nCaramelSyrup\nAlmondSyrup\nCaramelSauce\nChocolateSauce\nWhiteChocolateSauce\nCocoaPowder\nVanillaPowder\nMatchaPowder\nBlendedIce\nIce"
+      - "コーヒー\n牛乳\n豆乳\nスチームミルク\nホイップクリーム\nバニラシロップ\nヘーゼルナッツシロップ\nキャラメルシロップ\nアーモンドシロップ\nキャラメルソース\nチョコレートソース\nホワイトチョコレートソース\nココアパウダー\nバニラパウダー\n抹茶パウダー\nブレンドアイス\n氷"
+      - "커피\n우유\n두유\n스팀 우유\n휘핑 크림\n바닐라 시럽\n헤이즐넛 시럽\n카라멜 시럽\n아몬드 시럽\n카라멜 소스\n초콜릿 소스\n화이트 초콜릿 소스\n코코아 가루\n바닐라 파우더\n말차 가루\n간얼음\n얼음"
+      - "咖啡\n牛奶\n豆奶\n煮牛奶\n鲜奶油\n香草糖浆\n榛子糖浆\n焦糖糖浆\n杏仁糖浆\n焦糖酱\n巧克力酱\n白巧克力酱\n可可粉\n香草粉\n抹茶粉\n冰沙\n冰"
+      - "Cà phê\r\nSữa\r\nSữa đậu nành\r\nBọt sữa\r\nKem tươi\r\nSiro vani\r\nSiro hạt phỉ\r\nSiro caramel\r\nSiro hạnh nhân\r\nSốt caramel\r\nSốt socola\r\nSốt socola trắng\r\nBột cacao\r\nBột vani\r\nBột matcha\r\nĐá xay\r\nĐá lạnh"
+      - "Kaffee\nMilch\nSojamilch\naufgeschäumteMilch\nSchlagsahne\nVanillesirup\nHaselnusssirup\nKaramellsirup\nMandelsirup\nKaramellsauce\nSchokoladensauce\nWeißeSchokoladensauce\nKakaopulver\nVanillepulver\nMatchapulver\nZerkleinertesEis\nEis"
+      - "Кофе\nМолоко\nСоевое Молоко\nВспененное Молоко\nВзбитые сливки\nВанильный сироп\nОреховый сироп\nКарамельный сироп\nМиндальный сироп\nКарамельный соус\nСоус из чёрного шоколада\nСоус из белого шоколада\nКакао\nВаниль\nМаття\nДроблёный лёд\nЛёд"
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Intro_Dialogue
+      TermType: 0
+      Languages:
+      - "Masaki died.\nOne day I found that message right after I woke up in the morning.\nThat can't be. No way...\nBut..\nBut I just met him the other day.\nThe man who was happily talking that his radio job was getting on track died?\nI couldn't believe it.\nAfter hosting the radio, as always, he was found dead at the radio station.\nThe cause of his death is not clear...\nNot clear?\nWhat does that mean?\n\"The police have given up on the investigation,\n  early on classifying the case as a suicide.\"\nSuicide?\nThat's bullshit!\nThat day...\nThat day, something must have happened on the show.\nI decided to find out what happened to my brother by myself."
+      - "将喜が死んだ。\nある日朝、起きたらそんな連絡が入っていた。\nバカな。\nそんな・・・\nだってこの前会ったばかりだ。\nラジオの仕事が軌道に乗ってきたって嬉しそうに話していたあいつが死んだ？\n俺は信じられなかった。\nいつものようにラジオを流した後、ラジオ局で亡くなっていたらしい。\n原因は不明だと・・・\n不明？\nどういうことだ？\n恐らく自殺だろうということで\n警察は早々に捜査を打ち切った。\n自殺？\nふざけている。\nあの夜。\nあの放送で何かがあったのは間違いないはずだ。\n俺は自分で弟に何があったのか調べることにした。"
+      - "지니가 죽었다.\n어느 날, 내가 일어난다면 그런 연락처가있어.\n멍청한.\n저것 ...\n내가 전에 이것을 만났기 때문에.\n나는 라디오 작업에 대해 이야기하게되어 기뻤습니다.\n나는 믿지 않았다.\n평소와 같이 라디오를 흐르면 라디오 방송국에서 사망 한 것 같습니다.\n원인이 알려지지 않은 경우 ...\n명확하지 않습니까?\n무슨 뜻이에요?\n아마도 자살 할 것이기 때문일 것입니다\n경찰은 일찍 조사를 끝내었다.\n자살?\n그것은 재미 있습니다.\n그날 밤.\n그 방송에 문제가 있어야합니다.\n나는 형제가 나 자신을 가진 것을 확인하기로 결정했다."
+      - "死了。\n有一天，我在早上醒来后就发现了那条信息。\n这不可能。不可能...\n但是...\n但我前几天刚见过他。\n那个高兴地说着他的广播工作已经步入正轨的人死了？\n我简直不敢相信。\n在一如既往地主持完广播后，他被发现死在了广播站。\n他的死因还不清楚......\n不清楚？\n那是什么意思？\n\"警方已经放弃了调查。\n  早期将此案归类为自杀。\"\n自杀？\n那是胡说八道！\n那一天...\n那一天，节目中一定发生了什么。\n我决定自己去了解我弟弟的情况。"
+      - "Masaki đã chết rồi.\r\nMột buổi sáng tỉnh giấc, tôi nhận được cuộc gọi báo như vậy.\r\nThật ngu xuẩn.\r\nKhông thể nào...\r\nVừa mới gặp em ấy vài hôm trước thôi mà.\r\nEm ấy vừa mới bảo rằng công việc tại đài phát thanh đang trở nên thuận buồm xuôi gió mà giờ đã chết rồi sao?\r\nKhông thể tin được.\r\nCó vẻ em ấy được tìm thấy đã chết sau khi hoàn tất buổi phát thanh như mọi khi.\r\nKhông rõ nguyên nhân chết sao...\r\nKhông rõ?\r\nThế là thế nào?\r\nPhía cảnh sát cho rằng đây là một vụ tự sát\r\nVà rồi nhanh chóng khép lại vụ án.\r\nTự sát à?\r\nĐùa tôi chắc?\r\nBuổi tối hôm ấy.\r\nBuổi phát thanh tối hôm ấy, chắc chắn có gì đó bí ẩn đã xảy ra.\r\nTôi sẽ tự mình đi tìm hiểu về cái chết của người em trai mình."
+      - "Masaki ist gestorben.\nDas wurde mir eines Morgens direkt nach dem Aufstehen mitgeteilt.\nEs kann nicht sein. Keinesfalls...\nAber...\nIch habe ihn letztens erst getroffen.\nDer Mann, der vor Kurzem noch so fröhlich davon berichtete, dass sein Job beim Radio so gut läuft, soll gestorben sein?\nDas wollte nicht in meinen Kopf.\nNachdem er, wie üblich, im Radio moderiert hat, wurde seine Leiche bei der Radiostation gefunden.\nDie Todesursache ist unklar...\nUnklar?\nWas soll das überhaupt heißen?\n„Die Polizei hat die Ermittlung aufgegeben, \nder Fall wurde schon früh als Suizid eingestuft.“\nSuizid?\nSchwachsinn!\nAn jenem Tag...\nAn jenem Tag muss während der Sendung etwas passiert sein.\nIch habe mich dazu entschieden, auf eigene Faust herauszufinden, was mit meinem Bruder geschehen ist."
+      - "Masaki died.\r\nOne day I found that message right after I woke up in the morning.\r\nThat can't be. No way...\r\nBut..\r\nBut I just met him the other day.\r\nThe man who was happily talking that his radio job was getting on track died?\r\nI couldn't believe it.\r\nAfter hosting the radio, as always, he was found dead at the radio station.\r\nThe cause of his death is not clear...\r\nNot clear?\r\nWhat does that mean?\r\n\"The police have given up on the investigation,\r\n  early on classifying the case as a suicide.\"\r\nSuicide?\r\nThat's bullshit!\r\nThat day...\r\nThat day, something must have happened on the show.\r\nI decided to find out what happened to my brother by myself."
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Item_BlenderCup
+      TermType: 0
+      Languages:
+      - Blender Cup
+      - ブレンダーカップ
+      - 믹서기 컵
+      - 搅拌杯
+      - Cốc xay
+      - Mixer-Becher
+      - Стакан для блендера
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Item_Brick
+      TermType: 0
+      Languages:
+      - Brick
+      - レンガ
+      - 벽돌
+      - 砖块
+      - Gạch
+      - Ziegelstein
+      - Кирпич
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Item_Broom
+      TermType: 0
+      Languages:
+      - Broom
+      - ほうき
+      - 빗자루
+      - 扫帚
+      - Chổi
+      - Besen
+      - Метла
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Item_CarKey
+      TermType: 0
+      Languages:
+      - My Car Key
+      - 私の車の鍵
+      - 내 차키
+      - 我的车钥匙
+      - Chìa khóa xe của tôi
+      - Meine Autoschlüssel
+      - Ключи от моей машины
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Item_CleaningRag
+      TermType: 0
+      Languages:
+      - Cleaning Rag
+      - 雑巾
+      - 청소용 걸레
+      - 抹布
+      - Giẻ
+      - 'Putzlappen '
+      - Тряпка
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Item_ColdCup
+      TermType: 0
+      Languages:
+      - Cold Cup
+      - コールドカップ
+      - 차가운 컵
+      - 冷饮杯
+      - Cốc lạnh
+      - Kaltgetränkbecher
+      - Стакан для холодных напитков
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Item_ColdCupLid
+      TermType: 0
+      Languages:
+      - Cold Cup Lid
+      - コールドカップのふた
+      - 차가운 컵 뚜껑
+      - 冷饮杯盖
+      - Nắp cốc lạnh
+      - Deckel für Kaltgetränkbecher
+      - Крышка для холодных напитков
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Item_CompletedColdCup
+      TermType: 0
+      Languages:
+      - Ready-to-serve cup
+      - 完成したドリンク
+      - 준비가 된 컵
+      - 完成的饮品
+      - Thức uống đã pha xong
+      - Servierfertiges Getränk
+      - Готовый напиток
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Item_CompletedCup
+      TermType: 0
+      Languages:
+      - Ready-to-serve cup
+      - 完成したドリンク
+      - 준비가 된 컵
+      - 完成的饮品
+      - Thức uống đã pha xong
+      - Servierfertiges Getränk
+      - Готовый напиток
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Item_CupCoffee
+      TermType: 0
+      Languages:
+      - Filled cup
+      - 満たされたカップ
+      - 채워진 컵
+      - 装满的杯子
+      - Cốc đã đầy
+      - 'Gefüllter Becher '
+      - Наполненный стакан
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Item_CupLid
+      TermType: 0
+      Languages:
+      - CupLid
+      - カップのふた
+      - 컵뚜껑
+      - 杯盖
+      - Nắp cốc
+      - Becherdeckel
+      - Крышка
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Item_HotCup
+      TermType: 0
+      Languages:
+      - HotCup
+      - ホットカップ
+      - 뜨거운 컵
+      - 热饮
+      - Cốc nóng
+      - Heißgetränkbecher
+      - Стакан для горячих напитков
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Item_Ice
+      TermType: 0
+      Languages:
+      - Ice
+      - 氷
+      - 얼음
+      - 冰
+      - Đá lạnh
+      - Eis
+      - Лёд
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Item_IceBlend
+      TermType: 0
+      Languages:
+      - IceBlend
+      - アイスブレンド
+      - 아이스 블렌드
+      - 冰沙
+      - Đá xay
+      - zerkleinertes Eis
+      - Дроблёный лёд
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Item_Ladder
+      TermType: 0
+      Languages:
+      - Ladder
+      - はしご
+      - 사다리
+      - 梯子
+      - Thang
+      - Leiter
+      - Лестница
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Item_Milk
+      TermType: 0
+      Languages:
+      - Milk
+      - 牛乳
+      - 우유
+      - 牛奶
+      - Sữa
+      - Milch
+      - Молоко
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Item_MilkPitcher
+      TermType: 0
+      Languages:
+      - MilkPitcher
+      - ミルクピッチャー
+      - 우유 주전자
+      - 牛奶罐
+      - Cốc sữa
+      - Milchkanne
+      - Питчер для молока
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Item_Money
+      TermType: 0
+      Languages:
+      - Money
+      - お金
+      - 돈
+      - 钱币
+      - Tiền
+      - Geld
+      - Деньги
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Item_OldPastries
+      TermType: 0
+      Languages:
+      - OldPastries
+      - 賞味期限切れの食べ物
+      - 오래된 빵
+      - 过期食品
+      - Thức ăn hết hạn sử dụng
+      - Altes Gebäck
+      - Старая выпечка
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Item_OrderSticker
+      TermType: 0
+      Languages:
+      - OrderSticker
+      - オーダーステッカー
+      - 주문스티커
+      - 订单小票
+      - Phiếu gọi món
+      - Zettel mit Bestellung
+      - Стикер с заказом
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Item_PastryBag
+      TermType: 0
+      Languages:
+      - Pastry Bag
+      - 紙袋
+      - Pastry 봉투
+      - 食品袋
+      - Túi giấy
+      - Gebäcktüte
+      - Пакет для выпечки
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Item_Photo
+      TermType: 0
+      Languages:
+      - Photo
+      - 写真
+      - 사진
+      - 相片
+      - Tấm ảnh
+      - Foto
+      - Фотография
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Item_ProductScanner
+      TermType: 0
+      Languages:
+      - Product Scanner
+      - 製品スキャナー
+      - 제품 스캐너
+      - 商品收款扫码仪
+      - Máy quét sản phẩm
+      - Barcode Scanner
+      - Продуктовый сканер
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Item_RosaryBracelet
+      TermType: 0
+      Languages:
+      - Rosary Bracelet
+      - ブレスレット
+      - 묵주 팔찌
+      - 手链
+      - Vòng tay
+      - Rosenkranz-Armband
+      - Чётки-браслет
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Item_ScrewDriver
+      TermType: 0
+      Languages:
+      - Screw Driver
+      - ドライバー
+      - 드라이버
+      - 螺丝刀
+      - Tuốc nơ vít
+      - Schraubenzieher
+      - Отвёртка
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Item_SomeonePhone
+      TermType: 0
+      Languages:
+      - Someone's phone
+      - 誰かの携帯
+      - 누군가의 전화기
+      - 某人的手机
+      - Điện thoại của ai đó
+      - Das Handy von jemandem
+      - Чей-то телефон
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Item_SoyMilk
+      TermType: 0
+      Languages:
+      - Soy milk
+      - 豆乳
+      - 두유
+      - 豆奶
+      - Sữa đậu nành
+      - Sojamilch
+      - Соевое молоко
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Item_SpiltMilk
+      TermType: 0
+      Languages:
+      - SpiltMilk
+      - 落ちている牛乳
+      - 떨어진 우유
+      - 掉落的牛奶
+      - Sữa bị đổ
+      - herausgefallene Milch
+      - Брошенное молоко
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Item_SteamedMilk
+      TermType: 0
+      Languages:
+      - Steamed milk
+      - スチームミルク
+      - 스팀 우유
+      - 煮牛奶
+      - Bọt sữa
+      - aufgeschäumte Milch
+      - Вспененное молоко
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Item_ToiletCleaningBucket
+      TermType: 0
+      Languages:
+      - ToiletCleaningBucket
+      - トイレ掃除用品
+      - 화장실 청소 용품
+      - 厕所清洁用具
+      - Dụng cụ dọn nhà vệ sinh
+      - Eimer zur Toilettenreinigung
+      - Средства для уборки туалета
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Item_ToiletPaper
+      TermType: 0
+      Languages:
+      - ToiletPaper
+      - トイレットペーパー
+      - 휴지
+      - 厕纸
+      - Giấy vệ sinh
+      - 'Toilettenpapier '
+      - Туалетная бумага
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Item_Trash
+      TermType: 0
+      Languages:
+      - Trash
+      - ごみ
+      - 쓰레기
+      - 垃圾
+      - Rác
+      - Müll
+      - Мусор
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Item_WhippedCream
+      TermType: 0
+      Languages:
+      - Whipped cream
+      - ホイップクリーム
+      - 휘핑 크림
+      - 鲜奶油
+      - Kem tươi
+      - Schlagsahne
+      - Взбитые сливки
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Item_pastry_01
+      TermType: 0
+      Languages:
+      - Pastry
+      - ペストリー
+      - 패스트리
+      - 糕点柜
+      - Bánh ngọt
+      - Gebäck
+      - Выпечка
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Item_vhs(Food)
+      TermType: 0
+      Languages:
+      - vhs(Food)
+      - vhs（食品）
+      - VHS (음식)
+      - vhs(食品)
+      - VHS (Thức ăn)
+      - VHS(Essen)
+      - Касета (Еда)
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Item_vhs(Hot)
+      TermType: 0
+      Languages:
+      - vhs(Hot)
+      - vhs（ホット）
+      - VHS (뜨거운 음료)
+      - vhs(热饮)
+      - VHS (Đồ uống nóng)
+      - VHS(heiß)
+      - Касета (Горячие напитки)
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Item_vhs(Iced)
+      TermType: 0
+      Languages:
+      - vhs(Iced)
+      - vhs（アイス）
+      - VHS (차가운 음료)
+      - vhs(冷饮)
+      - VHS (Đô uống lạnh)
+      - VHS(kalt)
+      - Касета (Холодные напитки)
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Machine_CoffeeDispenser
+      TermType: 0
+      Languages:
+      - Coffee dispenser
+      - コーヒーディスペンサー
+      - 커피 디스펜서
+      - 咖啡机
+      - Máy pha cà phê
+      - 'Kaffeemaschine '
+      - Кофемашина
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Mametaro Hả! Gì? Cô lo cho tôi à ? Cảm ơn nhé. Nhưng mà thật sự trời nóng mà Hả!? Trời lạnh đấy! Nhiệt độ hiện tại là 1 đấy? Nhưng nếu anh thực sự nghĩ đến những vị khách khác nữa thì tốt biết mấy...
+      TermType: 0
+      Languages:
+      - "Mametaro: \"What! Against me⁉...seriously...\"\nYes... Actually, I'm very much attracted to it.\nHahaha! Just kidding~! But I think it would be 100 times cooler if you wear it!"
+      - "まめたろう「え！僕に対して⁉・・・まじか・・・」\nはい・・・。実はすごく引いてます。\nアハハ！ちょっとした冗談ですよ～！でも着た方が100倍かっこよくなると思います！"
+      - "\"Mametaro : \"\"뭐야! 나한테 ⁉...진지하게\"\"\n네, 사실 굉장히 끌려요\n하하하! 그냥 농담~! 근데 옷 입으면 100배는 더 멋질 것 같아요.!\""
+      - "豆太郎 “欸！说我吗！？……认真的吗……”\r\n是的……说的就是你。\r\n啊哈哈！只是开个玩笑而已哦~！但我觉得你要是穿上衣服的话会帅气100倍哦！"
+      - "Mametaro「Hả! Đối với tôi sao!?... Thật vậy à...」\r\nVâng... Thực ra tôi thực sự khó chịu đấy.\r\nHaha! Em đùa đấy～ Nhưng nếu anh mặc vào thì sẽ ngầu gấp 100 lần hiện tại đấy!"
+      - "Mametaro: „Was? Wegen mir!?... Ernsthaft...“\nJa... So ist es.\nHahaha. Ich mache nur Spaß~. Aber ich fände es trotzdem 100 mal cooler, wenn Sie sich was anziehen würden."
+      - "Маметаро: \"Что! Против меня!?…серьёзно...\"\nДа... На самом деле, это очень привлекает внимание.\nХа-ха-ха! Шучу~! Но думаю, было бы в 100 раз круче, если бы вы оделись!"
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: ReadMat_CreepyNote
+      TermType: 0
+      Languages:
+      - "Creepy text\n>>\nThe day we first met.\nYes, at Chilla's.\nShe smiled at me.\nLike a flower.\n\n\nJust thinking about her makes my heart pound.\nI have never felt this way before.\nI wonder if she is putting a smile on everyone's face like she does mine."
+      - "不気味な文章\n>>\n初めて会った日。\nそう、あのチラズで。\n彼女は僕に笑いかけてくれた。\n1輪の花のように。\n\n彼女を思うだけで胸が高鳴る。\nこんな気持ちは初めてだ。\n今日もいつものように周りを照らしているのだろうか？"
+      - "으시시한 편지\r\n>>\r\n우리가 처음 만난 날.\r\n네, 치라즈에서요\r\n그녀는 나에게 미소 지었다.\r\n꽃처럼.\r\n\r\n\r\n그녀 생각만 해도 가슴이 두근거려\r\n이런 느낌은 처음이에요.\r\n오늘도 그녀는 여느 때처럼 주변을 밝게 하고 있을까?"
+      - "毛骨悚然的文字\n>>\n第一次见面的日子\n没错，就是在那间Chilla's。\n她对我笑了。\n就像一朵花一样。\n\n只是想着她就让我心跳不已。\n这种感觉还是第一次。\n今天她也一如往常地闪闪发光吗？"
+      - "Mảnh giấy quái gở\n>>\nNgày đầu tiên tôi gặp em.\nPhải, tại quán Chilla's.\nEm đã cười với tôi.\nNhư một nụ hoa.\n\nChỉ cần nghĩ đến em thôi cũng đủ hạnh phúc lắm rồi.\nLần đầu tiên tôi có được cảm xúc này.\nLiệu hôm nay em cũng cười như vậy với mọi người xung quanh không nhỉ?"
+      - "Gruseliger Text\n>>\nDer Tag an dem wir uns das erste Mal trafen.\nJa, bei Chilla's.\nDa hat sie mich angelächelt.\nWie eine Blume\n\n\nNur an sie zu denken lässt mein Herz schneller schlagen.\nSo etwas habe ich noch nie gefühlt.\nIch frage mich, ob sie auch anderen ein Lächeln auf die Lippen zaubert, so wie sie es bei mir tut."
+      - "Жуткий текст\n>>\nТот самый день, когда я впервые её встретил.\nДа, это было в кафе Chilla's.\nОна улыбнулась мне.\nСловно цветок.\n\n\nОдни лишь мысли о ней заставляют моё сердце безумно трепетать.\nПрежде я никогда не чувствовал подобного.\nИнтересно, всем ли она улыбается так, как улыбается мне."
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: ReadMat_CreepyNote1
+      TermType: 0
+      Languages:
+      - "Creepy text\n>>\nMy angel.\nI see you every day.\nShe smiles at me every time.\nShe must feel the same way I do.\n\n\nI love her.\nI finally know the name of this feeling.\nI'm too shy to tell her how I feel.\nI have to get to know her first."
+      - "不気味な文章\n>>\n僕だけの天使。\n毎日会いに行くよ。\n毎回笑ってくれる彼女。\n彼女も僕と同じ気持ちに違いない。\n\n彼女が好きだ。\nやっとこの気持ちの名前が分かった。\nまだ気持ちを伝えるのは恥ずかしい。\nまずは彼女のことを知っていこう。"
+      - "으시시한 편지\r\n>>\r\n나만의 천사\r\n나는 매일 당신을 만날 것입니다.\r\n그녀는 매번 나에게 미소 짓는다.\r\n그녀도 나와 같은 마음일 거야\r\n\r\n\r\n난 그녀를 사랑해.\r\n이 감정의 이름을 이제야 알 것 같아요.\r\n나는 아직 너무 부끄러워서 그녀에게 내 감정을 말할 수 없어.\r\n먼저 그녀를 알아가자."
+      - "毛骨悚然的文字\n>>\n只属于我的天使。\n我每天都会去见你。\n每次都向我微笑的你。\n她一定和我有着相同的感情。\n\n我喜欢她。\n我终于知道了这种感情的名字。\n虽然直接传达这种感情还是很不好意思。\n但还是先去了解她的事情吧。"
+      - "Mảnh giấy quái gở\n>>\nThiên thần của riêng tôi.\nNgày nào tôi cũng tìm gặp em.\nEm lần nào cũng cười với tôi.\nChắc hẳn em cũng có cùng cảm xúc như tôi.\n\nTôi thích em.\nCuối cùng tôi cũng biết được tên của cảm xúc ấy.\nTôi vẫn còn ngại để bày tỏ nỗi lòng ấy cho em.\nTôi cần phải hiểu về em trước đã."
+      - "Gruseliger Text\n>>\nMein Engel.\nIch treffe dich jeden Tag.\nJedes Mal lächelt sie mich an.\nSie muss genau so fühlen wie ich.\n\nIch liebe sie.\nEndlich kenne ich den Namen dieses Gefühls.\nIch bin zu schüchtern, um ihr meine Liebe zu gestehen.\nIch muss sie erst besser kennenlernen."
+      - "Жуткий текст\n>>\nМой ангел.\nЯ вижу тебя каждый день.\nКаждую твою улыбку.\nОна должна чувствовать то, что чувствую я.\n\n\nЯ люблю её.\nНаконец я понял, что это за чувство.\nЯ слишком застенчив, чтобы сказать ей об этом.\nСперва нам нужно познакомиться."
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: ReadMat_CreepyNote2
+      TermType: 0
+      Languages:
+      - "Creepy text\n>>\nI know her best.\nMaybe after your mother and father.\nI'll really be number one in time.\n\n\nShe talked to me.\nShe picked up my phone and went out of her way to give it to me.\nI knew she felt the same way I did.\nWe are in love.\nToday is our anniversary."
+      - "不気味な文章\n>>\n彼女のことを1番よく知っているのは僕。\nお母様やお父様の次にかもしれないけど。\nそのうち本当に1番になるよ。\n\n彼女から話しかけてくれた。\n僕の携帯を拾ってわざわざ渡しに来てくれた。\nやっぱり僕と同じ気持ちだったんだね。\n僕達両想い。\n今日は付き合った記念日になるね。"
+      - "으시시한 편지\r\n>>\r\n난 그녀를 가장 잘 알아.\r\n엄마, 아빠 다음으로\r\n난 정말 제시간에 1등이 될 거야.\r\n\r\n\r\n그녀는 나에게 얘기했다.\r\n그녀는 내 전화를 집어들고 일부러 나에게 주었다\r\n나와 같은 마음인 줄 알았어.\r\n우리는 사랑에 빠졌어.\r\n오늘은 우리 기념일입니다.\""
+      - "毛骨悚然的文子\n>>\n我是对她的事情最了解的人。\n至少在除了她父母之外的人里。\n我真的是第一了解的人哦。\n\n她对我说话了。\n她捡到了我的手机还特意还给我。\n果然她和我有着相同的感情。\n她也喜欢我。\n今天就是我们开始交往的纪念日呢。"
+      - "Mảnh giấy quái gở\n>>\nNgười hiểu em nhất chính là tôi.\nCó thể vẫn còn đứng sau bố mẹ của em.\nNhưng chắc chắn tôi sẽ dành đứng nhất.\n\nEm đã mở lời với tôi.\nEm đã nhặt điện thoại của tôi, rồi tìm đến tận chỗ tôi để trả.\nQuả nhiên em có cùng cảm xúc với tôi mà.\nHai ta đang yêu nhau.\nHôm nay là ngày kỉ niệm của hai ta."
+      - "Gruseliger Text\n>>\nIch kenne sie am Besten.\nVielleicht nicht so gut wie deine Mutter und dein Vater.\nAber schon bald werde ich die Nummer 1 sein.\n\nSie sprach mit mir.\nSie hat extra mein Handy aufgehoben, um es mir zu geben.\nIch wusste, sie fühlte genauso wie ich es tat.\nWir sind verliebt.\nHeute ist unser Jahrestag."
+      - "Жуткий текст\n>>\nЯ знаю её лучше всех.\nМожет быть после родителей.\nНо я точно стану для неё номером один.\n\n\nОна говорила со мной.\nПодобрала мой телефон и так стремилась вернуть его мне.\nЯ знал, она чувствует то же, что и я.\nМы влюблены.\nСегодня у нас юбилей."
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: ReadMat_CreepyNote3
+      TermType: 0
+      Languages:
+      - "Creepy text\n>>\nI like you.\nI'm still too shy to put into words\nI will surely make you the happiest person in the world.\n\n\nI love you so much.\nEven though I love you so much.\nI thought you felt the same way.\nHow could she turn that angelic smile on another man?\nAre you going to cheat on me?\n\n\nI have to teach her a lesson.\nThat cheating is wrong.\nThat it is disgusting to trample on someone's feelings.\nBut I love her deeply, so it's okay.\nI'll let her take a rest in my heart."
+      - "不気味な文章\n>>\n｢君が好き｣\nそう言葉にするのはまだ恥ずかしいけど\nきっと世界で1番幸せにしてみせるよ。\n\n大好きなのに。\nこんなにも僕は想ってるのに。\n同じ気持ちじゃなかったのか？\nあの天使のような笑顔を他の男に向けるなんて。\n堂々と浮気をするつもりなのか？\n\n彼女に教えてあげなくちゃ。\n浮気はいけないことだということ。\n人の気持ちを踏みにじるなんて最低だということ。\nでも僕は愛が深いから大丈夫だよ。\n僕の中で眠らせてあげる。"
+      - "으시시한 편지\r\n>>\r\n나 너 좋아해.\r\n나는 아직 너무 부끄러워서 그런 말로 표현하지 못한다.\r\n당신을 세상에서 가장 행복한 사람으로 만들겠습니다.\r\n\r\n\r\n너무 사랑해요.\r\n비록 내가 너를 너무 사랑해.\r\n당신도 그렇게 생각하는 줄 알았어\r\n어떻게 다른 남자에게 천사 같은 미소를 돌릴 수 있지?\r\n당신은 나를 벌칙 없이 바람 피울 거야?\r\n\r\n\r\n그녀를 혼내줘야겠어.\r\n그 부정행위는 잘못된 것이다.\r\n남의 감정을 짓밟는 것이 역겹다는 것\r\n하지만 난 그녀를 깊이 사랑하니까 괜찮아\r\n내 안에서 자게 놔둘게요"
+      - "毛骨悚然的文子\n>>\n“我喜欢你”\n虽然把这句话说出来还是很不好意思\n但我一定会让你成为世界上最幸福的人的。\n\n明明我这么喜欢你。\n明明我是这么想的。\n难道你的感情和我的不同吗？\n向其他男人展示那种天使般的笑颜。\n难道你想要光明正大地背叛我吗？\n\n我得教教她。\n告诉她出轨是不对的。\n告诉她肆意践踏他人的感情是最差劲的。\n但我是如此深爱着她所以没关系哦。\n在我的怀中安眠吧。"
+      - "Mảnh giấy quái gở\n>>\n｢Anh thích em｣\nTôi vẫn còn ngại để thổ lộ như vậy.\nChắc chắn tôi sẽ giúp em trở thành người hạnh phúc nhất thế giới.\n\nTôi thực sự thích em.\nCảm xúc ấy đong đầy đến vậy mà.\nChẳng phải hai mình cùng yêu nhau sao?\nNhưng em lại hướng nụ cười thiên thần ấy đến những người đàn ông khác?\nEm ngoại tình với những người khác hay sao?\n\nTôi phải dạy em một bài học.\nRằng tuyệt đối không được ngoại tình.\nRằng chà đạp lên cảm xúc của người khác là điều tệ bạc.\nNhưng tình yêu của tôi thực sự sâu thẳm.\nTôi sẽ để nó ngủ yên trong tôi."
+      - "Gruseliger Text\n>>\nIch mag dich.\nIch bin immer noch zu schüchtern, um es in Worte zu fassen.\nIch werde dich zur glücklichsten Person der Welt machen.\n\nIch liebe dich so sehr.\nUnd obwohl ich dich so sehr liebe.\nObwohl ich dachte, dass du auch mich liebst.\nHast du dieses engelsgleiche Lächeln einem anderen Mann geschenkt.\nWillst du mich betrügen?\n\nIch muss ihr eine Lektion erteilen.\nDass Betrügen falsch ist.\nDass es ekelhaft ist, die Gefühle von anderen mit Füßen zu treten.\nAber ich liebe sie über alles, also ist es okay.\nIch lasse sie in meinem Herzen ruhen."
+      - "Жуткий текст\n>>\nТы мне так нравишься.\nНо я всё ещё слишком застенчив, чтобы выразить это словами\nЯ обязательно сделаю тебя самым счастливым человеком на свете.\n\n\nЯ так тебя люблю.\nХотя и любовь моя очень сильна.\nЯ думал, ты чувствуешь то же самое.\nКак она могла обратить свою ангельскую улыбку на другого?\nТы собираешься предать меня?\n\n\nЯ преподам ей урок.\nОбман – это так неправильно.\nКак же это мерзко – топтать чьи-то чувства.\nНо любовь моя всё также сильна, так что всё в порядке.\nЯ позволю ей отдохнуть в моём сердце."
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: RecipeList
+      TermType: 0
+      Languages:
+      - "\nChocolateChipChillappucino\nCaramelChillappucino\nVanillaChillappucino\nMatchaChillappucino\nCoffee\nLatte\nGreenTeaLatte\nWhiteMocha\nSaltedCaramelMocha\nCaramelMachiatto\nVanillaLatte"
+      - "\nダークモカチップチラペチーノ\nキャラメルチラペチーノ\nバニラチラペチーノ\n抹茶クリームチラペチーノ\nコーヒー\nラテ\n抹茶ラテ\nホワイトモカ\nソルテッドキャラメルモカ\nキャラメルマキアート\nバニララテ"
+      - "\n초콜립 칩 칠라푸치노\n카라멜 칠라푸치노\n바닐라 칠라푸치노\n말차 칠라푸치노\n커피\n라떼\n녹차라떼\n화이트 모카\n솔티드 카라멜 모카\n카라멜 마키아또\n바닐라 라떼"
+      - "\n巧克力卡布奇诺\n焦糖卡布奇诺\n香草卡布奇诺\n抹茶卡布奇诺\n咖啡\n拿铁\n绿茶拿铁\n白摩卡\n海盐焦糖摩卡\n焦糖玛奇朵\n香草拿铁"
+      - "\nDark Mocha Chip Chillappucino\nCaramel Chillappuccino\nVanilla Chillappucino\nMatcha Cream Chillappucino\nCà phê\nLatte\nMatcha Latte\nWhite Mocha\nSalted Caramel Mocha\nCaramel Macchiato\nVanilla Latte"
+      - "\nChocolateChipChillappucino\nCaramelChillappucino\nVanillaChillappucino\nMatchaChillappucino\nKaffee\nLatte\nMatchaLatte\nWhiteMocha\nSaltedCaramelMocha\nCaramelMachiatto\nVanillaLatte"
+      - "\nШоколадный Чиллапучино\nКарамельный Чиллапучино\nВанильный Чиллапучино\nМаття Чиллапучино\nКофе\nЛатте\nМаття Латте\nМокко Белый шоколад\nМокко Солёная Карамель\nКарамельный Макиато\nВанильный Латте"
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: Task_GetToTheRoof
+      TermType: 0
+      Languages:
+      - Use the ladder & check the roof
+      - はしごを使って屋上を確認する
+      - 사다리를 사용하고 지붕을 확인하십시오
+      - 使用梯子并检查屋顶
+      - Dùng thang và kiểm tra nóc nhà
+      - Benutze die Leiter um das Dach zu überprüfen
+      - Найти лестницу и проверить крышу
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: ToDo_GetReadyForWork
+      TermType: 0
+      Languages:
+      - Put away my stuff & talk to senpai
+      - 自分の荷物を片付けて先輩に話しかける
+      - 내 물건을 놓고 선배와 얘기하세요
+      - 把我的物品放入储物柜并和前辈对话
+      - Cất đồ dùng cá nhân và nói chuyện với cấp trên
+      - Ich sollte meine Sachen weglegen und mit Senpai reden
+      - Сложить вещи в шкафчик и поговорить с сэмпаем
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_Apply
+      TermType: 0
+      Languages:
+      - Apply
+      - 適用
+      - 적용하기
+      - 应用
+      - Áp dụng
+      - Anwenden
+      - Применить
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_AreYouSureNewGame
+      TermType: 0
+      Languages:
+      - "Are you sure?\nYour current save data will be deleted."
+      - "ゲームを最初から始めます。\n前回のセーブは消去されます。"
+      - "확실합니까?\n현재 저장 데이터가 삭제됩니다.\""
+      - "你确定吗?\n目前的存档将会被覆盖."
+      - "Bạn có chắc chắn chơi lại từ đầu không?\nDữ liệu chơi trước đó sẽ bị xoá."
+      - "Bist du dir sicher?\nDein aktueller Spielstand wird gelöscht."
+      - "Вы уверены?\nВаше текущее сохранение будет удалено."
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_AreYouSureQuit
+      TermType: 0
+      Languages:
+      - Are you sure?
+      - 本当に終了しますか？
+      - 확실합니까?
+      - 确定要结束游戏吗?
+      - Bạn có chắc chắn muốn thoát game không?
+      - Bist du dir sicher?
+      - Вы уверены?
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_Back
+      TermType: 0
+      Languages:
+      - Back
+      - 戻る
+      - 뒤로 가기
+      - 返回
+      - Quay lại
+      - Zurück
+      - Назад
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_Backward
+      TermType: 0
+      Languages:
+      - Back
+      - 下がる
+      - 뒤로 가기
+      - 后
+      - Lùi
+      - Rückwärts
+      - Назад
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_Brightness
+      TermType: 0
+      Languages:
+      - Brightness
+      - 明るさ
+      - 밝기
+      - 亮度
+      - Độ sáng
+      - Helligkeit
+      - Яркость
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_CRT
+      TermType: 0
+      Languages:
+      - VHS Filter
+      - VHS フィルター
+      - VHS 필터
+      - VHS画风滤镜
+      - Bộ lọc VHS
+      - VHS Filter
+      - VHS фильтр
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_CollectedCards
+      TermType: 0
+      Languages:
+      - Collectibles
+      - コレクション
+      - 수집품
+      - 收集品
+      - Bộ sưu tập
+      - Sammlung
+      - Коллекционные предметы
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_Continue
+      TermType: 0
+      Languages:
+      - Continue
+      - 続きから
+      - 계속하기
+      - 继续
+      - Tiếp tục
+      - Fortfahren
+      - Продолжить
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_Controls
+      TermType: 0
+      Languages:
+      - Controls
+      - 操作設定
+      - 조작키
+      - 操作设置
+      - Điều khiển
+      - Steuerung
+      - Управление
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_Credits
+      TermType: 0
+      Languages:
+      - Credits
+      - クレジット
+      - 크레딧
+      - 谢幕
+      - Credits
+      - Mitwirkende
+      - Титры
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_Crouch
+      TermType: 0
+      Languages:
+      - Crouch
+      - しゃがむ
+      - 앉기
+      - 蹲下
+      - Cúi thấp
+      - Ducken
+      - Присесть
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_Default
+      TermType: 0
+      Languages:
+      - Default
+      - デフォルト
+      - 기본값
+      - 默认
+      - Mặc định
+      - Standard
+      - По умолчанию
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_DepthOfField
+      TermType: 0
+      Languages:
+      - Depth of field
+      - DOF
+      - 피사계 심도
+      - 景深
+      - Độ sâu trường ảnh
+      - Tiefenschärfe
+      - DOF
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_Escape
+      TermType: 0
+      Languages:
+      - ESC
+      - ESC
+      - 종료
+      - ESC
+      - ESC
+      - ESC
+      - ESC
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_FULLSCREEN
+      TermType: 0
+      Languages:
+      - FullScreen
+      - フルスクリーン
+      - 전체 화면
+      - 全屏
+      - Toàn màn hình
+      - Vollbild
+      - Полный экран
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_FirstPerson
+      TermType: 0
+      Languages:
+      - First person perspective
+      - 一人称視点（ファーストパーソン）
+      - 일인칭 시점
+      - 第一人称视角
+      - Góc nhìn người thứ nhất
+      - Egoperspektive
+      - ESC
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_Forward
+      TermType: 0
+      Languages:
+      - Forward
+      - 前
+      - 앞으로
+      - 前
+      - Tiến
+      - Vorwärts
+      - Вперёд
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_GRAIN
+      TermType: 0
+      Languages:
+      - Film grain
+      - フィルム グレイン
+      - 필름 그레인
+      - 噪点
+      - Nhiễu hạt
+      - 'Filmkörnung '
+      - Grain
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_GameVolume
+      TermType: 0
+      Languages:
+      - Sound Volume
+      - 音量
+      - 사운드 볼륨
+      - 音量
+      - Âm lượng
+      - Lautstärke
+      - Громкость звука
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_General
+      TermType: 0
+      Languages:
+      - General
+      - 一般
+      - 일반
+      - 一般
+      - Chung
+      - Allgemein
+      - Общие
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_Graphic
+      TermType: 0
+      Languages:
+      - Graphics
+      - グラフィック
+      - 그래픽
+      - 图形
+      - Đồ họa
+      - Grafik
+      - Графика
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_Interact
+      TermType: 0
+      Languages:
+      - Interact
+      - アクション
+      - 상호 작용
+      - 交互
+      - Tương tác
+      - Interagieren
+      - Действие
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_Inventory
+      TermType: 0
+      Languages:
+      - Inventory
+      - インベントリ
+      - 인벤토리
+      - 物品栏
+      - Kho vật phẩm
+      - Inventar
+      - Инвентарь
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_Jump
+      TermType: 0
+      Languages:
+      - Jump
+      - ジャンプ
+      - 점프
+      - ' 跳跃'
+      - Nhảy
+      - Springen
+      - Прыжок
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_Left
+      TermType: 0
+      Languages:
+      - Left
+      - 左
+      - 왼쪽
+      - 左
+      - Trái
+      - Links
+      - Влево
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_Light
+      TermType: 0
+      Languages:
+      - Light
+      - ライト
+      - 빛
+      - 照明
+      - Đèn
+      - Licht
+      - Jump
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_MouseSensitivity
+      TermType: 0
+      Languages:
+      - Mouse Sensitivity
+      - マウス感度
+      - 마우스 감도
+      - 鼠标灵敏度
+      - Độ nhạy của chuột
+      - Maus Empfindlichkeit
+      - Чувствительность мыши
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_Movement
+      TermType: 0
+      Languages:
+      - Movement
+      - 動作
+      - 방향키
+      - 移动
+      - Di chuyển
+      - Bewegen
+      - Movement
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_NewGame
+      TermType: 0
+      Languages:
+      - New game
+      - 初めから
+      - 새로운 게임
+      - 新游戏
+      - Chơi từ đầu
+      - Neues Spiel
+      - Новая игра
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_No
+      TermType: 0
+      Languages:
+      - No
+      - いいえ
+      - 아니요
+      - 否
+      - Không
+      - Nein
+      - Нет
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_Objective_Subway
+      TermType: 0
+      Languages:
+      - Get out of subway
+      - 地下鉄を出る
+      - 옵션
+      - 离开地铁站
+      - Rời khỏi ga tàu điện
+      - Steig aus der U-Bahn
+      - Get out of subway
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_Options
+      TermType: 0
+      Languages:
+      - Options
+      - 設定
+      - 설정
+      - 设置
+      - Cài đặt
+      - Einstellungen
+      - Настройки
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_PatronContents
+      TermType: 0
+      Languages:
+      - Supporter Contents
+      - サポーターコンテンツ
+      - 서포터 콘텐츠
+      - 赞助者彩蛋
+      - Nội dung người ủng hộ
+      - Supporter Inhalte
+      - Supporter Contents
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_Play
+      TermType: 0
+      Languages:
+      - Start
+      - 始める
+      - 시작하기
+      - 开始
+      - Bắt đầu
+      - Spielen
+      - Начать
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_Quit
+      TermType: 0
+      Languages:
+      - QUIT
+      - 終了
+      - 종료
+      - 退出
+      - Kết thúc
+      - VERLASSEN
+      - ВЫХОД
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_RESOLUTION
+      TermType: 0
+      Languages:
+      - Resolution
+      - 解像度
+      - 해상도
+      - 分辨率
+      - Độ phân giải
+      - Auflösung
+      - Разрешение
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_Resume
+      TermType: 0
+      Languages:
+      - Resume
+      - 再開
+      - 돌아가기
+      - 恢复
+      - Chơi tiếp
+      - Weiter
+      - Продолжить
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_Retry
+      TermType: 0
+      Languages:
+      - RETRY
+      - リトライ
+      - 다시하기
+      - 重试
+      - Chơi lại
+      - ERNEUT VERSUCHEN
+      - ПОВТОРИТЬ
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_Right
+      TermType: 0
+      Languages:
+      - Right
+      - 右
+      - 오른쪽
+      - 右
+      - Phải
+      - Rechts
+      - Вправо
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_RightClick
+      TermType: 0
+      Languages:
+      - Right click
+      - 右クリック
+      - 우클릭
+      - 右键点击
+      - Kích chuột phải
+      - Rechtsklick
+      - ПКМ
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_Run
+      TermType: 0
+      Languages:
+      - Run
+      - 走る
+      - 달리기
+      - 奔跑
+      - Chạy
+      - Rennen
+      - Бег
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_ShadowQuality
+      TermType: 0
+      Languages:
+      - ShadowQuality
+      - 影品質
+      - 그림자 품질
+      - 阴影质量
+      - Chất lượng bóng
+      - Schattenqualität
+      - Качество теней
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_ShadowQuality_0
+      TermType: 0
+      Languages:
+      - Disable
+      - 無し
+      - 해제하기
+      - 关闭
+      - Vô hiệu
+      - Aus
+      - Отключить
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_ShadowQuality_1
+      TermType: 0
+      Languages:
+      - Hard Only
+      - ハード
+      - Hard Only
+      - 仅硬件
+      - Cứng
+      - Nur harte Schatten
+      - Только жёсткие
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_ShadowQuality_2
+      TermType: 0
+      Languages:
+      - Hard and Soft Shadows
+      - ソフト
+      - Hard and Soft Shadows
+      - 硬件和软件
+      - Mềm
+      - Harte und weiche Schatten
+      - Мягкие и жёсткие тени
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_SkipVOSubtitle
+      TermType: 0
+      Languages:
+      - '(RMB) Skip>> '
+      - '(右クリック) スキップ>>  '
+      - (RMB) 건너 뛰기 >>
+      - (右键)跳过>>
+      - '(Chuột phải) Bỏ qua >>  '
+      - (RMB) Überspringen>>
+      - '(ПКМ) Пропустить>> '
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_TextureQuality
+      TermType: 0
+      Languages:
+      - TextureQuality
+      - テクスチャー品質
+      - 텍스쳐 품질
+      - 纹理品质
+      - Chất lượng Texture
+      - Texturqualität
+      - Качество текстур
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_UseItem
+      TermType: 0
+      Languages:
+      - UseItem
+      - アイテムを使う
+      - 아이템 사용
+      - 使用物品
+      - Sử dụng vật phẩm
+      - Gegenstand nutzen
+      - TextureQuality
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_VSync_0
+      TermType: 0
+      Languages:
+      - Don't Sync
+      - VSync無し
+      - Don't Sync
+      - 关闭垂直同步
+      - Vô hiệu VSync
+      - Aus
+      - Отключить
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_VSync_1
+      TermType: 0
+      Languages:
+      - Every V Bank
+      - モニターのHzに合わせる
+      - Every V Bank
+      - 开启垂直同步
+      - Thích ứng với tần số quét màn hình
+      - Jede V Bank
+      - Средний
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_VSync_2
+      TermType: 0
+      Languages:
+      - Every Second V Bank
+      - モニターのHzの半分に合わせる
+      - Every Second V Bank
+      - 一半垂直同步
+      - Thích ứng với một nửa tần số quét màn hình
+      - Jede zweite V Bank
+      - Высокий
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_Yes
+      TermType: 0
+      Languages:
+      - Yes
+      - はい
+      - 네
+      - 是
+      - Có
+      - Ja
+      - Да
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: UI_headbob
+      TermType: 0
+      Languages:
+      - Headbob
+      - ヘッドボブ
+      - 헤드밥
+      - 头部晃动
+      - Headbob
+      - Headbob
+      - Headbob
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: YesNo_BUS STOP
+      TermType: 0
+      Languages:
+      - "This is the bus stop\nLater...\nWait for bus"
+      - "バス停\n後で...\nバスを待つ"
+      - "버스 정류장입니다\r\n나중에...\r\n버스를 기다리십시오"
+      - "这里是公交车站\r\n以后再来\r\n等公交车"
+      - "Trạm xe bus\r\nĐể sau...\r\nChờ chuyến bus"
+      - "Das ist die Bushaltestelle\nSpäter...\nAuf den Bus warten"
+      - "Автобусная остановка\nПозже...\nПодождать автобус"
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: YesNo_Climb
+      TermType: 0
+      Languages:
+      - "Climb?\nNo\nYes"
+      - "登る？\nいいえ\nはい"
+      - "올라가기?\r\n아니요\r\n네"
+      - "攀爬?\r\n否\r\n是"
+      - "Leo lên không?\r\nKhông\r\nCó"
+      - "Hochklettern?\nNein\nJa"
+      - "Забраться наверх?\nНет\nДа"
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: YesNo_LeaveApt
+      TermType: 0
+      Languages:
+      - "...\nWait...\nLeave apartment"
+      - "..。\n待って...\nアパートを出る"
+      - "...\r\n기다리기...\r\n나가기"
+      - "…\r\n再等一会儿\r\n离开公寓"
+      - "...\r\nChờ đã...\r\nRa khỏi căn hộ"
+      - "...\nNoch warten...\nWohnung verlassen"
+      - "...\nПозже...\nПокинуть квартиру"
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: YesNo_MyCar
+      TermType: 0
+      Languages:
+      - "I have to get out of here as soon as possible.\nWait...\nDrive off"
+      - "できるだけ早くここから出ないと\n待って...\n車に乗る"
+      - "나는 가능한 한 빨리 여기서 나가야 해.\r\n기다리기\r\n운전하기"
+      - "我必须尽快离开这里\r\n再等一会儿\r\n乘车离开"
+      - "Phải nhanh chóng chạy khỏi nơi đây thôi\r\nTừ từ đã...\r\nLeo lên xe"
+      - "Ich muss hier so schnell wie möglich abhauen.\nNoch warten...\nLosfahren"
+      - "Нужно убираться отсюда как можно быстрее.\nПозже...\nУехать"
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: YesNo_ThisIsMyCar
+      TermType: 0
+      Languages:
+      - "This is my car\nWait...\nGo to work"
+      - "私の車\n待って...\n仕事に行く "
+      - "이것은 내 차입니다\r\n기다리다...\r\n일하러 가기"
+      - "这是我的车\r\n再等一会儿\r\n开车去工作"
+      - "Xe của tôi\r\nTừ từ đã...\r\nĐi làm"
+      - "Das ist mein Auto\nNoch warten...\nZur Arbeit fahren "
+      - "Моя машина\nПозже...\nПоехать на работу"
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: YesNo_Unlock door
+      TermType: 0
+      Languages:
+      - "Unlock door?\nNo\nYes"
+      - "ドアを開ける？\nいいえ\nはい"
+      - "잠금 해제\r\n아니요\r\n네"
+      - "开门?\r\n否\r\n是"
+      - "Mở cửa không?\r\nKhông\r\nCó"
+      - "Tür aufschließen?\nNein\nJa"
+      - "Разблокировать дверь?\nНет\nДа"
+      Flags: 00000000000000
+      Languages_Touch: []
+    - Term: YesNo_Use Hatch
+      TermType: 0
+      Languages:
+      - "Go down?\nNo\nYes"
+      - "降りる？\nいいえ\nはい"
+      - "내려가기\r\n아니요\r\n네"
+      - "下去?\r\n否\r\n是"
+      - "Leo xuống không?\r\nKhông\r\nCó"
+      - "Runter gehen?\nNein\nJa"
+      - "Спуститься?\nНет\nДа"
+      Flags: 00000000000000
+      Languages_Touch: []
+    CaseInsensitiveTerms: 0
+    OnMissingTranslation: 1
+    mTerm_AppName:
+    mLanguages:
+    - Name: English
+      Code: en
+      Flags: 0
+    - Name: 日本語
+      Code:
+      Flags: 0
+    - Name: 한국어
+      Code:
+      Flags: 0
+    - Name: 中文
+      Code:
+      Flags: 0
+    - Name: Tiếng Việt
+      Code:
+      Flags: 0
+    - Name: Deutsch
+      Code:
+      Flags: 0
+    - Name: русский
+      Code:
+      Flags: 0
+    IgnoreDeviceLanguage: 0
+    _AllowUnloadingLanguages: 0
+    Google_WebServiceURL: https://script.google.com/macros/s/AKfycbw4VSpC7AnWRWhUwoImDYr9hRbBBInDa94V63YVNleGJqDbZA4yVBgchMFZdxSl-sh6/exec
+    Google_SpreadsheetKey: 1pFrUKBTrDeBLDs-8i-zE67TPVT_dYJ1EZlG3Lc-NGH8
+    Google_SpreadsheetName: I2Loc TheClosingShift Localization
+    Google_LastUpdatedVersion: 1667382294200
+    GoogleUpdateFrequency: 3
+    GoogleInEditorCheckFrequency: 2
+    GoogleUpdateSynchronization: 1
+    GoogleUpdateDelay: 0
+    Assets: []

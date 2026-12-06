@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65b2daed9736e696c0fc0c323ed435c6, type: 3}
+  m_Name: RCC_GroundMaterials
+  m_EditorClassIdentifier:
+  frictions:
+  - groundMaterial: {fileID: 13400000, guid: e84e7f90b914d5e48b272241b8cac066, type: 2}
+    forwardStiffness: 1.2
+    sidewaysStiffness: 1.2
+    slip: 0.275
+    damp: 0.5
+    volume: 0.5
+    groundParticles: {fileID: 1709254077376921, guid: 64573bf4fac6151459b1d39ca641ea27, type: 2}
+    groundSound: {fileID: 8300000, guid: 32c34d06029514c428ecadf095e0bc27, type: 3}
+    skidmark: {fileID: 114703437598541787, guid: 8f6217faf7533f64eb38e3b3846a20df, type: 2}
+  - groundMaterial: {fileID: 13400000, guid: b1d344d73ae6d934e8d5ceb327c5b7a9, type: 2}
+    forwardStiffness: 0.8
+    sidewaysStiffness: 0.8
+    slip: 0.1
+    damp: 1
+    volume: 0.5
+    groundParticles: {fileID: 1709254077376921, guid: d6277e4aed311f54b9866a65d605319d, type: 2}
+    groundSound: {fileID: 8300000, guid: 60dbd52dd10f4814cb5401635d8d5c5a, type: 3}
+    skidmark: {fileID: 114703437598541787, guid: 9e89e3e32ab514248b6fc01773073ca9, type: 2}
+  - groundMaterial: {fileID: 13400000, guid: e3b977da22140084093de892b5c07a3e, type: 2}
+    forwardStiffness: 0.5
+    sidewaysStiffness: 1
+    slip: 0.05
+    damp: 2
+    volume: 0.5
+    groundParticles: {fileID: 1709254077376921, guid: 058f5c0a9c9deab45832e5e330f22d4a, type: 2}
+    groundSound: {fileID: 8300000, guid: 7989fdbd6fd59e8428c508d41189cabb, type: 3}
+    skidmark: {fileID: 114703437598541787, guid: 5e80e95a41389a74cb36f3d79b3a5708, type: 2}
+  terrainFrictions:
+  - groundMaterial: {fileID: 13400000, guid: 483a035541015ff4abcdb5a3c67cacc6, type: 2}
+    splatmapIndexes:
+    - index: 0
+      groundMaterial: {fileID: 13400000, guid: e84e7f90b914d5e48b272241b8cac066, type: 2}
+    - index: 1
+      groundMaterial: {fileID: 13400000, guid: b1d344d73ae6d934e8d5ceb327c5b7a9, type: 2}
+    - index: 2
+      groundMaterial: {fileID: 13400000, guid: e3b977da22140084093de892b5c07a3e, type: 2}

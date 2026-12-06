@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4948c316b84a42ae0a41220e43ba5444, type: 3}
+  m_Name: RCC_ChangableWheels
+  m_EditorClassIdentifier:
+  wheels:
+  - wheel: {fileID: 1709254077376921, guid: 5fdffbe992fcb1b4b9c468f4c8fd7616, type: 2}
+  - wheel: {fileID: 1709254077376921, guid: f791369a5260d1b40bd8f6adf88d1793, type: 2}
+  - wheel: {fileID: 1709254077376921, guid: 928ffb5abc3d76649ab701acaf17efcd, type: 2}
+  - wheel: {fileID: 1709254077376921, guid: c42a01fc37a8c214b92b0502b788b53f, type: 2}
+  - wheel: {fileID: 1709254077376921, guid: f274d669956ad4740afb78be374cfd47, type: 2}
+  - wheel: {fileID: 1709254077376921, guid: 4312152641968df40be6ff25626e8ba8, type: 2}
+  - wheel: {fileID: 1709254077376921, guid: 0818135c95060f1499f1deb7dcf22679, type: 2}
+  - wheel: {fileID: 1709254077376921, guid: 6aaa652dcf0364d4589a7352c06969f3, type: 2}
+  - wheel: {fileID: 1709254077376921, guid: 37310fc13022b82448c68056bd058c50, type: 2}

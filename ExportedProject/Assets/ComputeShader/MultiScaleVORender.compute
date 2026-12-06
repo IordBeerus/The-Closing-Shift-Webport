@@ -1,0 +1,19 @@
+// Stub replacing a compiled-only compute shader exported by AssetRipper.
+// Same kernel names as the original; the kernels do nothing.
+#pragma kernel MultiScaleVORender
+#pragma kernel MultiScaleVORender_interleaved
+#pragma kernel MultiScaleVORender_MSAA
+#pragma kernel MultiScaleVORender_MSAA_interleaved
+
+[numthreads(1, 1, 1)]
+void MultiScaleVORender (uint3 id : SV_DispatchThreadID) { }
+
+[numthreads(1, 1, 1)]
+void MultiScaleVORender_interleaved (uint3 id : SV_DispatchThreadID) { }
+
+[numthreads(1, 1, 1)]
+void MultiScaleVORender_MSAA (uint3 id : SV_DispatchThreadID) { }
+
+[numthreads(1, 1, 1)]
+void MultiScaleVORender_MSAA_interleaved (uint3 id : SV_DispatchThreadID) { }
+
