@@ -57,7 +57,8 @@ fixing console issues) run from their own menu items or report scripts.
   recreates it on first open.
 - **`Builds/`** — the generated WebGL output folder (~519 MB). Its `WebGL.data.unityweb` alone is
   ~532 MB, over GitHub's 100 MB per-file limit, so it is not tracked as loose files: the current player
-  is stored zipped and split into six parts in [`webgl-build/`](webgl-build/README.md) instead.
+  is stored zipped and split into parts in [`webgl-build/`](webgl-build/README.md) instead. After a
+  rebuild, `python pack-webgl.py` refreshes that archive and its checksums in one step.
 
 Both are listed in `.gitignore`, so the Unity project itself stays source only. Get the playable build
 from `webgl-build/`, or rebuild it locally with the menu command above.

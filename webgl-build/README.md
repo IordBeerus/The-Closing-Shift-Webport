@@ -1,8 +1,8 @@
 # The Closing Shift — WebGL player (packed)
 
-The built browser player, stored here as one zip split into six parts so it can live in Git. GitHub
-blocks any file larger than 100 MiB, and the player's data file alone is 532 MB, so the zip is cut into
-parts of 95 MiB or less.
+The built browser player, stored here as one zip split into parts so it can live in Git. GitHub blocks
+any file larger than 100 MiB, and the player's data file alone is 532 MB, so the zip is cut into parts of
+95 MiB or less.
 
 Contents of the archive: `index.html`, `TemplateData/` and `Build/` (`WebGL.data.unityweb`,
 `WebGL.wasm.unityweb`, `WebGL.framework.js.unityweb`, `WebGL.loader.js`).
@@ -25,9 +25,8 @@ unzip TheClosingShift-WebGL.zip -d player
 copy /b TheClosingShift-WebGL.zip.001+TheClosingShift-WebGL.zip.002+TheClosingShift-WebGL.zip.003+TheClosingShift-WebGL.zip.004+TheClosingShift-WebGL.zip.005+TheClosingShift-WebGL.zip.006 TheClosingShift-WebGL.zip
 ```
 
-The rejoined file must be exactly **572,528,769 bytes** with SHA-256
-`0ad9a9f07aab8bd1c2aa6cef0d00de3132b54c70d0a81195adcea632510d7088`. `SHA256SUMS.txt` holds the hash of
-each part if you want to check the downloads individually (`sha256sum -c SHA256SUMS.txt`).
+`SHA256SUMS.txt` holds the SHA-256 of each part, so you can check them individually with
+`sha256sum -c SHA256SUMS.txt`. The packing script prints the joined size and hash every time it runs.
 
 ## Running it
 
@@ -37,3 +36,18 @@ enough; opening `index.html` from `file://` will not work.
 
 To rebuild the player from source instead, use **Tools → Build WebGL and Open in Browser** in the
 Unity project (see the repository README).
+
+## Refreshing this archive after a rebuild
+
+From the repository root:
+
+```bash
+python pack-webgl.py
+```
+
+It zips `ExportedProject/Builds/WebGL`, replaces every part in this folder (stale parts are deleted
+first) and regenerates `SHA256SUMS.txt`. Then commit and push the result:
+
+```bash
+git add webgl-build && git commit -m "Update WebGL player" && git push
+```
