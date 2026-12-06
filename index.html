@@ -127,35 +127,21 @@
       // the canvas DOM size and WebGL render target sizes yourself.
       // config.matchWebGLToCanvasSize = false;
 
-      // WebGLPagePatch: adaptive render size
+      // WebGLPagePatch: fixed render size
+      // The render scale is chosen once from a pixel budget (650k px by default, override with ?pixels=N)
+      // and then left alone. Changing Module.devicePixelRatio while the game runs makes the engine
+      // recreate its offscreen framebuffer, which shows up as a black frame plus a hitch, so it is set
+      // exactly once right after the engine starts and never touched again.
       var csNative = window.devicePixelRatio || 1;
       var csPixelBudget = 650000;
       (function () { var m = /[?&]pixels=(\d+)/.exec(location.search); if (m) csPixelBudget = parseInt(m[1], 10); })();
-      var csScale = csNative, csKey = "", csLow = 0, csHigh = 0, csFrames = 0, csLast = performance.now();
       function csBudgetScale(w, h) { return Math.min(csNative, Math.sqrt(csPixelBudget / Math.max(1, w * h))); }
-      config.devicePixelRatio = csBudgetScale(window.innerWidth, window.innerHeight);
+      var csScale = csBudgetScale(window.innerWidth, window.innerHeight);
+      config.devicePixelRatio = csScale;
       function csApply() {
         var inst = window.closingShiftInstance;
         if (inst && inst.Module) inst.Module.devicePixelRatio = csScale;
       }
-      function csCountFrame() { csFrames++; requestAnimationFrame(csCountFrame); }
-      requestAnimationFrame(csCountFrame);
-      setInterval(function () {
-        var now = performance.now(), fps = csFrames * 1000 / (now - csLast);
-        csFrames = 0; csLast = now;
-        if (document.hidden || !window.closingShiftInstance) return;
-        var w = canvas.clientWidth || window.innerWidth, h = canvas.clientHeight || window.innerHeight, key = w + "x" + h;
-        if (key !== csKey) { // first run, window resized, or fullscreen toggled: start again from the pixel budget
-          csKey = key; csLow = 0; csHigh = 0;
-          csScale = csBudgetScale(w, h);
-          csApply();
-          return;
-        }
-        if (fps < 10) return; // loading hitch, not a steady frame rate
-        if (fps < 42) { csLow++; csHigh = 0; } else if (fps > 56) { csHigh++; csLow = 0; } else { csLow = 0; csHigh = 0; }
-        if (csLow >= 2 && csScale > 0.6) { csScale = Math.max(0.6, csScale * 0.9); csLow = 0; csApply(); }
-        else if (csHigh >= 3 && csScale < csNative) { csScale = Math.min(csNative, csScale * 1.05); csHigh = 0; csApply(); }
-      }, 1000);
 
       if (/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)) {
         container.className = "unity-mobile";
