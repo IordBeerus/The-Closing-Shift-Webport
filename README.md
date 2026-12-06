@@ -55,8 +55,9 @@ fixing console issues) run from their own menu items or report scripts.
 
 - **`Library/`** — Unity's generated import cache (~2.9 GB). Per-machine and fully rebuildable; Unity
   recreates it on first open.
-- **`Builds/`** — the generated WebGL player (~519 MB). It is build output, and its
-  `WebGL.data.unityweb` alone is ~532 MB, well over GitHub's 100 MB per-file limit. Rebuild it locally
-  with the menu command above.
+- **`Builds/`** — the generated WebGL output folder (~519 MB). Its `WebGL.data.unityweb` alone is
+  ~532 MB, over GitHub's 100 MB per-file limit, so it is not tracked as loose files: the current player
+  is stored zipped and split into six parts in [`webgl-build/`](webgl-build/README.md) instead.
 
-Both are listed in `.gitignore`, so a fresh clone is source only.
+Both are listed in `.gitignore`, so the Unity project itself stays source only. Get the playable build
+from `webgl-build/`, or rebuild it locally with the menu command above.
