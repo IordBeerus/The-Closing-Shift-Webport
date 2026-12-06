@@ -1,13 +1,23 @@
-# Unity generated folders (matched at any depth: the Unity project root is ExportedProject/)
-Library/
-Temp/
-obj/
-Build/
-Builds/
-Logs/
-UserSettings/
-MemoryCaptures/
-Recordings/
+# Unity generated folders. Anchored to the Unity project root (ExportedProject/) so that
+# source directories with the same names inside Assets (e.g. Lua/Library) are still tracked.
+/ExportedProject/Library/
+/ExportedProject/Temp/
+/ExportedProject/Obj/
+/ExportedProject/Build/
+/ExportedProject/Builds/
+/ExportedProject/Logs/
+/ExportedProject/UserSettings/
+/ExportedProject/MemoryCaptures/
+/ExportedProject/Recordings/
+
+# Same folders if the Unity project is ever opened from the repo root
+/Library/
+/Temp/
+/Obj/
+/Build/
+/Builds/
+/Logs/
+/UserSettings/
 
 # Unity per-machine / generated project files
 *.csproj
