@@ -1,7 +1,7 @@
 # The Closing Shift — Webport
 <div align="center">
 
-<img src="maxresdefault[1].jpg" width="260" alt="maxresdefault[1].jpg">
+<img src="maxresdefault.jpg" width="260" alt="maxresdefault.jpg">
 
 A Unity project of **The Closing Shift** (Chilla's Art, LLC), reconstructed from the Android build and
 adapted to run in a browser as a WebGL build.
