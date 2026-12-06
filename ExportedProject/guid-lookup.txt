@@ -1,0 +1,10 @@
+e329c3f98b1df86080fa0d9ac8069706 = C:\Users\raypo\Downloads\Output Folder Slop\the closing shift port\ExportedProject\Assets\Plugins\HBAO.Runtime.dll
+64c2c8ba76f63c0c18eda08672e6451d = C:\Users\raypo\Downloads\Output Folder Slop\the closing shift port\ExportedProject\Assets\Plugins\Assembly-CSharp-firstpass\postVHSPro.cs
+306241168f59aa1d416358f6f0cfe212 = C:\Users\raypo\Downloads\Output Folder Slop\the closing shift port\ExportedProject\Assets\Plugins\Assembly-CSharp-firstpass\BeautifyEffect\Beautify.cs
+81f723751b1ebcc832e2958ad46e4046 = C:\Users\raypo\Downloads\Output Folder Slop\the closing shift port\ExportedProject\Assets\Plugins\Assembly-CSharp-firstpass\Colorful\BrightnessContrastGamma.cs
+adb42106b29c35a525fca7077f2f191e = C:\Users\raypo\Downloads\Output Folder Slop\the closing shift port\ExportedProject\Assets\Plugins\Assembly-CSharp-firstpass\Colorful\DoubleVision.cs
+62beb30779f7303fcbb768f81ab1dc51 = C:\Users\raypo\Downloads\Output Folder Slop\the closing shift port\ExportedProject\Assets\Plugins\Assembly-CSharp-firstpass\Colorful\Glitch.cs
+99c18c368b1224a0422d7c867f66a212 = C:\Users\raypo\Downloads\Output Folder Slop\the closing shift port\ExportedProject\Assets\Plugins\Assembly-CSharp-firstpass\Colorful\Letterbox.cs
+2eb9f218209900b1dbc1d96163208e12 = C:\Users\raypo\Downloads\Output Folder Slop\the closing shift port\ExportedProject\Assets\Scripts\Assembly-CSharp\CameraBloodEffect.cs
+81c7531162d938939a1a7b256b14a66a = C:\Users\raypo\Downloads\Output Folder Slop\the closing shift port\ExportedProject\Assets\Scripts\Assembly-CSharp\ChangeCameraClearFlags.cs
+171ec710a1112ff99a08395f569f2c9c = C:\Users\raypo\Downloads\Output Folder Slop\the closing shift port\ExportedProject\Assets\Scripts\Assembly-CSharp\UnityEngine\PostProcessing\Blur.cs

@@ -1,0 +1,10 @@
+C:\Users\raypo\Downloads\Output Folder Slop\the closing shift port\ExportedProject\Assets\Plugins\Assembly-CSharp-firstpass\ES3Types\ES3Type_MeshCollider.cs:13 :: : base(typeof(MeshCollider))
+C:\Users\raypo\Downloads\Output Folder Slop\the closing shift port\ExportedProject\Assets\Plugins\Assembly-CSharp-firstpass\ES3Types\ES3Type_MeshCollider.cs:40 :: meshCollider.convex = reader.Read<bool>(ES3Type_bool.Instance);
+C:\Users\raypo\Downloads\Output Folder Slop\the closing shift port\ExportedProject\Assets\Plugins\Assembly-CSharp-firstpass\LunarCatsStudio\SuperCombiner\CollidersHandler.cs:29 :: else if (type == typeof(MeshCollider))
+C:\Users\raypo\Downloads\Output Folder Slop\the closing shift port\ExportedProject\Assets\Plugins\Assembly-CSharp-firstpass\LunarCatsStudio\SuperCombiner\CollidersHandler.cs:31 :: gameObject.AddComponent<MeshCollider>();
+C:\Users\raypo\Downloads\Output Folder Slop\the closing shift port\ExportedProject\Assets\Plugins\Assembly-CSharp-firstpass\VLB\TriggerZone.cs:78 :: MeshCollider orAddComponent = base.gameObject.GetOrAddComponent<MeshCollider>();
+C:\Users\raypo\Downloads\Output Folder Slop\the closing shift port\ExportedProject\Assets\Plugins\Assembly-CSharp-firstpass\VLB\TriggerZone.cs:82 :: orAddComponent.convex = setIsTrigger;
+C:\Users\raypo\Downloads\Output Folder Slop\the closing shift port\ExportedProject\Assets\Scripts\Assembly-CSharp\ExamineManager.cs:519 :: if (collider.GetType() != typeof(MeshCollider))
+C:\Users\raypo\Downloads\Output Folder Slop\the closing shift port\ExportedProject\Assets\Scripts\Assembly-CSharp\ExamineManager.cs:674 :: if (collider.GetType() != typeof(MeshCollider))
+C:\Users\raypo\Downloads\Output Folder Slop\the closing shift port\ExportedProject\Assets\Scripts\Assembly-CSharp\ExamineManager.cs:713 :: if (!isPaper && objectHeld.GetComponent<Collider>().GetType() != typeof(MeshCollider))
+C:\Users\raypo\Downloads\Output Folder Slop\the closing shift port\ExportedProject\Assets\Scripts\Assembly-CSharp\IconCreator.cs:29 :: (gameObject.AddComponent(typeof(MeshCollider)) as MeshCollider).sharedMesh = mesh;

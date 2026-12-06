@@ -1,0 +1,4 @@
+RESULT: Succeeded
+Time: 00:06:27.9864230   Size: 1282 MB
+Errors: 0   Warnings: 32
+Output: C:\Users\raypo\Downloads\Output Folder Slop\the closing shift port\ExportedProject\Builds\WebGL

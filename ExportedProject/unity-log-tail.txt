@@ -1,0 +1,1500 @@
+UnityEditor.DockArea:OldOnGUI ()
+UnityEngine.UIElements.IMGUIContainer:DoOnGUI (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,bool,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:DoIMGUIRepaint ()
+UnityEngine.UIElements.UIR.RenderChainCommand:ExecuteNonDrawMesh (UnityEngine.UIElements.UIR.DrawParams,single,System.Exception&)
+UnityEngine.UIElements.UIR.UIRenderDevice:EvaluateChain (UnityEngine.UIElements.UIR.RenderChainCommand,UnityEngine.Material,UnityEngine.Material,UnityEngine.Texture,UnityEngine.Texture,UnityEngine.Texture,single,Unity.Collections.NativeSlice`1<UnityEngine.UIElements.UIR.Transform3x4>,Unity.Collections.NativeSlice`1<UnityEngine.Vector4>,UnityEngine.MaterialPropertyBlock,bool,System.Exception&)
+UnityEngine.UIElements.UIR.RenderChain:Render ()
+UnityEngine.UIElements.UIRRepaintUpdater:Update ()
+UnityEngine.UIElements.VisualTreeUpdater:UpdateVisualTreePhase (UnityEngine.UIElements.VisualTreeUpdatePhase)
+UnityEngine.UIElements.Panel:UpdateForRepaint ()
+UnityEngine.UIElements.Panel:Repaint (UnityEngine.Event)
+UnityEngine.UIElements.UIElementsUtility:DoDispatch (UnityEngine.UIElements.BaseVisualElementPanel)
+UnityEngine.UIElements.UIElementsUtility:UnityEngine.UIElements.IUIElementsUtility.ProcessEvent (int,intptr,bool&)
+UnityEngine.UIElements.UIEventRegistration:ProcessEvent (int,intptr)
+UnityEngine.UIElements.UIEventRegistration/<>c:<.cctor>b__1_2 (int,intptr)
+UnityEngine.GUIUtility:ProcessEvent (int,intptr,bool&)
+
+[C:\buildslave\unity\build\Runtime/Camera/ImageFilters.cpp line 950]
+
+Invalid pass number (1) for Graphics.Blit (Material "Hidden/Kronnect/Beautify/Beautify" with 1 passes)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Graphics:Blit (UnityEngine.Texture,UnityEngine.RenderTexture,UnityEngine.Material,int)
+BeautifyEffect.Beautify:OnRenderImage (UnityEngine.RenderTexture,UnityEngine.RenderTexture) (at Assets/Plugins/Assembly-CSharp-firstpass/BeautifyEffect/Beautify.cs:5077)
+UnityEditor.EditorGUIUtility:RenderPlayModeViewCamerasInternal (UnityEngine.RenderTexture,int,UnityEngine.Vector2,bool,bool)
+UnityEditor.PlayModeView:RenderView (UnityEngine.Vector2,bool)
+UnityEditor.GameView:OnGUI ()
+UnityEditor.HostView:InvokeOnGUI (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:DrawView (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:OldOnGUI ()
+UnityEngine.UIElements.IMGUIContainer:DoOnGUI (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,bool,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:DoIMGUIRepaint ()
+UnityEngine.UIElements.UIR.RenderChainCommand:ExecuteNonDrawMesh (UnityEngine.UIElements.UIR.DrawParams,single,System.Exception&)
+UnityEngine.UIElements.UIR.UIRenderDevice:EvaluateChain (UnityEngine.UIElements.UIR.RenderChainCommand,UnityEngine.Material,UnityEngine.Material,UnityEngine.Texture,UnityEngine.Texture,UnityEngine.Texture,single,Unity.Collections.NativeSlice`1<UnityEngine.UIElements.UIR.Transform3x4>,Unity.Collections.NativeSlice`1<UnityEngine.Vector4>,UnityEngine.MaterialPropertyBlock,bool,System.Exception&)
+UnityEngine.UIElements.UIR.RenderChain:Render ()
+UnityEngine.UIElements.UIRRepaintUpdater:Update ()
+UnityEngine.UIElements.VisualTreeUpdater:UpdateVisualTreePhase (UnityEngine.UIElements.VisualTreeUpdatePhase)
+UnityEngine.UIElements.Panel:UpdateForRepaint ()
+UnityEngine.UIElements.Panel:Repaint (UnityEngine.Event)
+UnityEngine.UIElements.UIElementsUtility:DoDispatch (UnityEngine.UIElements.BaseVisualElementPanel)
+UnityEngine.UIElements.UIElementsUtility:UnityEngine.UIElements.IUIElementsUtility.ProcessEvent (int,intptr,bool&)
+UnityEngine.UIElements.UIEventRegistration:ProcessEvent (int,intptr)
+UnityEngine.UIElements.UIEventRegistration/<>c:<.cctor>b__1_2 (int,intptr)
+UnityEngine.GUIUtility:ProcessEvent (int,intptr,bool&)
+
+[C:\buildslave\unity\build\Runtime/Camera/ImageFilters.cpp line 950]
+
+Invalid pass number (1) for Graphics.Blit (Material "Hidden/Kronnect/Beautify/Beautify" with 1 passes)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Graphics:Blit (UnityEngine.Texture,UnityEngine.RenderTexture,UnityEngine.Material,int)
+BeautifyEffect.Beautify:OnRenderImage (UnityEngine.RenderTexture,UnityEngine.RenderTexture) (at Assets/Plugins/Assembly-CSharp-firstpass/BeautifyEffect/Beautify.cs:5077)
+UnityEditor.EditorGUIUtility:RenderPlayModeViewCamerasInternal (UnityEngine.RenderTexture,int,UnityEngine.Vector2,bool,bool)
+UnityEditor.PlayModeView:RenderView (UnityEngine.Vector2,bool)
+UnityEditor.GameView:OnGUI ()
+UnityEditor.HostView:InvokeOnGUI (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:DrawView (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:OldOnGUI ()
+UnityEngine.UIElements.IMGUIContainer:DoOnGUI (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,bool,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:DoIMGUIRepaint ()
+UnityEngine.UIElements.UIR.RenderChainCommand:ExecuteNonDrawMesh (UnityEngine.UIElements.UIR.DrawParams,single,System.Exception&)
+UnityEngine.UIElements.UIR.UIRenderDevice:EvaluateChain (UnityEngine.UIElements.UIR.RenderChainCommand,UnityEngine.Material,UnityEngine.Material,UnityEngine.Texture,UnityEngine.Texture,UnityEngine.Texture,single,Unity.Collections.NativeSlice`1<UnityEngine.UIElements.UIR.Transform3x4>,Unity.Collections.NativeSlice`1<UnityEngine.Vector4>,UnityEngine.MaterialPropertyBlock,bool,System.Exception&)
+UnityEngine.UIElements.UIR.RenderChain:Render ()
+UnityEngine.UIElements.UIRRepaintUpdater:Update ()
+UnityEngine.UIElements.VisualTreeUpdater:UpdateVisualTreePhase (UnityEngine.UIElements.VisualTreeUpdatePhase)
+UnityEngine.UIElements.Panel:UpdateForRepaint ()
+UnityEngine.UIElements.Panel:Repaint (UnityEngine.Event)
+UnityEngine.UIElements.UIElementsUtility:DoDispatch (UnityEngine.UIElements.BaseVisualElementPanel)
+UnityEngine.UIElements.UIElementsUtility:UnityEngine.UIElements.IUIElementsUtility.ProcessEvent (int,intptr,bool&)
+UnityEngine.UIElements.UIEventRegistration:ProcessEvent (int,intptr)
+UnityEngine.UIElements.UIEventRegistration/<>c:<.cctor>b__1_2 (int,intptr)
+UnityEngine.GUIUtility:ProcessEvent (int,intptr,bool&)
+
+[C:\buildslave\unity\build\Runtime/Camera/ImageFilters.cpp line 950]
+
+Invalid pass number (1) for Graphics.Blit (Material "Hidden/Kronnect/Beautify/Beautify" with 1 passes)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Graphics:Blit (UnityEngine.Texture,UnityEngine.RenderTexture,UnityEngine.Material,int)
+BeautifyEffect.Beautify:OnRenderImage (UnityEngine.RenderTexture,UnityEngine.RenderTexture) (at Assets/Plugins/Assembly-CSharp-firstpass/BeautifyEffect/Beautify.cs:5077)
+UnityEditor.EditorGUIUtility:RenderPlayModeViewCamerasInternal (UnityEngine.RenderTexture,int,UnityEngine.Vector2,bool,bool)
+UnityEditor.PlayModeView:RenderView (UnityEngine.Vector2,bool)
+UnityEditor.GameView:OnGUI ()
+UnityEditor.HostView:InvokeOnGUI (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:DrawView (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:OldOnGUI ()
+UnityEngine.UIElements.IMGUIContainer:DoOnGUI (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,bool,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:DoIMGUIRepaint ()
+UnityEngine.UIElements.UIR.RenderChainCommand:ExecuteNonDrawMesh (UnityEngine.UIElements.UIR.DrawParams,single,System.Exception&)
+UnityEngine.UIElements.UIR.UIRenderDevice:EvaluateChain (UnityEngine.UIElements.UIR.RenderChainCommand,UnityEngine.Material,UnityEngine.Material,UnityEngine.Texture,UnityEngine.Texture,UnityEngine.Texture,single,Unity.Collections.NativeSlice`1<UnityEngine.UIElements.UIR.Transform3x4>,Unity.Collections.NativeSlice`1<UnityEngine.Vector4>,UnityEngine.MaterialPropertyBlock,bool,System.Exception&)
+UnityEngine.UIElements.UIR.RenderChain:Render ()
+UnityEngine.UIElements.UIRRepaintUpdater:Update ()
+UnityEngine.UIElements.VisualTreeUpdater:UpdateVisualTreePhase (UnityEngine.UIElements.VisualTreeUpdatePhase)
+UnityEngine.UIElements.Panel:UpdateForRepaint ()
+UnityEngine.UIElements.Panel:Repaint (UnityEngine.Event)
+UnityEngine.UIElements.UIElementsUtility:DoDispatch (UnityEngine.UIElements.BaseVisualElementPanel)
+UnityEngine.UIElements.UIElementsUtility:UnityEngine.UIElements.IUIElementsUtility.ProcessEvent (int,intptr,bool&)
+UnityEngine.UIElements.UIEventRegistration:ProcessEvent (int,intptr)
+UnityEngine.UIElements.UIEventRegistration/<>c:<.cctor>b__1_2 (int,intptr)
+UnityEngine.GUIUtility:ProcessEvent (int,intptr,bool&)
+
+[C:\buildslave\unity\build\Runtime/Camera/ImageFilters.cpp line 950]
+
+Invalid pass number (1) for Graphics.Blit (Material "Hidden/Kronnect/Beautify/Beautify" with 1 passes)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Graphics:Blit (UnityEngine.Texture,UnityEngine.RenderTexture,UnityEngine.Material,int)
+BeautifyEffect.Beautify:OnRenderImage (UnityEngine.RenderTexture,UnityEngine.RenderTexture) (at Assets/Plugins/Assembly-CSharp-firstpass/BeautifyEffect/Beautify.cs:5077)
+UnityEditor.EditorGUIUtility:RenderPlayModeViewCamerasInternal (UnityEngine.RenderTexture,int,UnityEngine.Vector2,bool,bool)
+UnityEditor.PlayModeView:RenderView (UnityEngine.Vector2,bool)
+UnityEditor.GameView:OnGUI ()
+UnityEditor.HostView:InvokeOnGUI (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:DrawView (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:OldOnGUI ()
+UnityEngine.UIElements.IMGUIContainer:DoOnGUI (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,bool,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:DoIMGUIRepaint ()
+UnityEngine.UIElements.UIR.RenderChainCommand:ExecuteNonDrawMesh (UnityEngine.UIElements.UIR.DrawParams,single,System.Exception&)
+UnityEngine.UIElements.UIR.UIRenderDevice:EvaluateChain (UnityEngine.UIElements.UIR.RenderChainCommand,UnityEngine.Material,UnityEngine.Material,UnityEngine.Texture,UnityEngine.Texture,UnityEngine.Texture,single,Unity.Collections.NativeSlice`1<UnityEngine.UIElements.UIR.Transform3x4>,Unity.Collections.NativeSlice`1<UnityEngine.Vector4>,UnityEngine.MaterialPropertyBlock,bool,System.Exception&)
+UnityEngine.UIElements.UIR.RenderChain:Render ()
+UnityEngine.UIElements.UIRRepaintUpdater:Update ()
+UnityEngine.UIElements.VisualTreeUpdater:UpdateVisualTreePhase (UnityEngine.UIElements.VisualTreeUpdatePhase)
+UnityEngine.UIElements.Panel:UpdateForRepaint ()
+UnityEngine.UIElements.Panel:Repaint (UnityEngine.Event)
+UnityEngine.UIElements.UIElementsUtility:DoDispatch (UnityEngine.UIElements.BaseVisualElementPanel)
+UnityEngine.UIElements.UIElementsUtility:UnityEngine.UIElements.IUIElementsUtility.ProcessEvent (int,intptr,bool&)
+UnityEngine.UIElements.UIEventRegistration:ProcessEvent (int,intptr)
+UnityEngine.UIElements.UIEventRegistration/<>c:<.cctor>b__1_2 (int,intptr)
+UnityEngine.GUIUtility:ProcessEvent (int,intptr,bool&)
+
+[C:\buildslave\unity\build\Runtime/Camera/ImageFilters.cpp line 950]
+
+Invalid pass number (1) for Graphics.Blit (Material "Hidden/Kronnect/Beautify/Beautify" with 1 passes)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Graphics:Blit (UnityEngine.Texture,UnityEngine.RenderTexture,UnityEngine.Material,int)
+BeautifyEffect.Beautify:OnRenderImage (UnityEngine.RenderTexture,UnityEngine.RenderTexture) (at Assets/Plugins/Assembly-CSharp-firstpass/BeautifyEffect/Beautify.cs:5077)
+UnityEditor.EditorGUIUtility:RenderPlayModeViewCamerasInternal (UnityEngine.RenderTexture,int,UnityEngine.Vector2,bool,bool)
+UnityEditor.PlayModeView:RenderView (UnityEngine.Vector2,bool)
+UnityEditor.GameView:OnGUI ()
+UnityEditor.HostView:InvokeOnGUI (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:DrawView (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:OldOnGUI ()
+UnityEngine.UIElements.IMGUIContainer:DoOnGUI (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,bool,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:DoIMGUIRepaint ()
+UnityEngine.UIElements.UIR.RenderChainCommand:ExecuteNonDrawMesh (UnityEngine.UIElements.UIR.DrawParams,single,System.Exception&)
+UnityEngine.UIElements.UIR.UIRenderDevice:EvaluateChain (UnityEngine.UIElements.UIR.RenderChainCommand,UnityEngine.Material,UnityEngine.Material,UnityEngine.Texture,UnityEngine.Texture,UnityEngine.Texture,single,Unity.Collections.NativeSlice`1<UnityEngine.UIElements.UIR.Transform3x4>,Unity.Collections.NativeSlice`1<UnityEngine.Vector4>,UnityEngine.MaterialPropertyBlock,bool,System.Exception&)
+UnityEngine.UIElements.UIR.RenderChain:Render ()
+UnityEngine.UIElements.UIRRepaintUpdater:Update ()
+UnityEngine.UIElements.VisualTreeUpdater:UpdateVisualTreePhase (UnityEngine.UIElements.VisualTreeUpdatePhase)
+UnityEngine.UIElements.Panel:UpdateForRepaint ()
+UnityEngine.UIElements.Panel:Repaint (UnityEngine.Event)
+UnityEngine.UIElements.UIElementsUtility:DoDispatch (UnityEngine.UIElements.BaseVisualElementPanel)
+UnityEngine.UIElements.UIElementsUtility:UnityEngine.UIElements.IUIElementsUtility.ProcessEvent (int,intptr,bool&)
+UnityEngine.UIElements.UIEventRegistration:ProcessEvent (int,intptr)
+UnityEngine.UIElements.UIEventRegistration/<>c:<.cctor>b__1_2 (int,intptr)
+UnityEngine.GUIUtility:ProcessEvent (int,intptr,bool&)
+
+[C:\buildslave\unity\build\Runtime/Camera/ImageFilters.cpp line 950]
+
+Invalid pass number (1) for Graphics.Blit (Material "Hidden/Kronnect/Beautify/Beautify" with 1 passes)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Graphics:Blit (UnityEngine.Texture,UnityEngine.RenderTexture,UnityEngine.Material,int)
+BeautifyEffect.Beautify:OnRenderImage (UnityEngine.RenderTexture,UnityEngine.RenderTexture) (at Assets/Plugins/Assembly-CSharp-firstpass/BeautifyEffect/Beautify.cs:5077)
+UnityEditor.EditorGUIUtility:RenderPlayModeViewCamerasInternal (UnityEngine.RenderTexture,int,UnityEngine.Vector2,bool,bool)
+UnityEditor.PlayModeView:RenderView (UnityEngine.Vector2,bool)
+UnityEditor.GameView:OnGUI ()
+UnityEditor.HostView:InvokeOnGUI (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:DrawView (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:OldOnGUI ()
+UnityEngine.UIElements.IMGUIContainer:DoOnGUI (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,bool,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:DoIMGUIRepaint ()
+UnityEngine.UIElements.UIR.RenderChainCommand:ExecuteNonDrawMesh (UnityEngine.UIElements.UIR.DrawParams,single,System.Exception&)
+UnityEngine.UIElements.UIR.UIRenderDevice:EvaluateChain (UnityEngine.UIElements.UIR.RenderChainCommand,UnityEngine.Material,UnityEngine.Material,UnityEngine.Texture,UnityEngine.Texture,UnityEngine.Texture,single,Unity.Collections.NativeSlice`1<UnityEngine.UIElements.UIR.Transform3x4>,Unity.Collections.NativeSlice`1<UnityEngine.Vector4>,UnityEngine.MaterialPropertyBlock,bool,System.Exception&)
+UnityEngine.UIElements.UIR.RenderChain:Render ()
+UnityEngine.UIElements.UIRRepaintUpdater:Update ()
+UnityEngine.UIElements.VisualTreeUpdater:UpdateVisualTreePhase (UnityEngine.UIElements.VisualTreeUpdatePhase)
+UnityEngine.UIElements.Panel:UpdateForRepaint ()
+UnityEngine.UIElements.Panel:Repaint (UnityEngine.Event)
+UnityEngine.UIElements.UIElementsUtility:DoDispatch (UnityEngine.UIElements.BaseVisualElementPanel)
+UnityEngine.UIElements.UIElementsUtility:UnityEngine.UIElements.IUIElementsUtility.ProcessEvent (int,intptr,bool&)
+UnityEngine.UIElements.UIEventRegistration:ProcessEvent (int,intptr)
+UnityEngine.UIElements.UIEventRegistration/<>c:<.cctor>b__1_2 (int,intptr)
+UnityEngine.GUIUtility:ProcessEvent (int,intptr,bool&)
+
+[C:\buildslave\unity\build\Runtime/Camera/ImageFilters.cpp line 950]
+
+Invalid pass number (1) for Graphics.Blit (Material "Hidden/Kronnect/Beautify/Beautify" with 1 passes)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Graphics:Blit (UnityEngine.Texture,UnityEngine.RenderTexture,UnityEngine.Material,int)
+BeautifyEffect.Beautify:OnRenderImage (UnityEngine.RenderTexture,UnityEngine.RenderTexture) (at Assets/Plugins/Assembly-CSharp-firstpass/BeautifyEffect/Beautify.cs:5077)
+UnityEditor.EditorGUIUtility:RenderPlayModeViewCamerasInternal (UnityEngine.RenderTexture,int,UnityEngine.Vector2,bool,bool)
+UnityEditor.PlayModeView:RenderView (UnityEngine.Vector2,bool)
+UnityEditor.GameView:OnGUI ()
+UnityEditor.HostView:InvokeOnGUI (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:DrawView (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:OldOnGUI ()
+UnityEngine.UIElements.IMGUIContainer:DoOnGUI (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,bool,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:DoIMGUIRepaint ()
+UnityEngine.UIElements.UIR.RenderChainCommand:ExecuteNonDrawMesh (UnityEngine.UIElements.UIR.DrawParams,single,System.Exception&)
+UnityEngine.UIElements.UIR.UIRenderDevice:EvaluateChain (UnityEngine.UIElements.UIR.RenderChainCommand,UnityEngine.Material,UnityEngine.Material,UnityEngine.Texture,UnityEngine.Texture,UnityEngine.Texture,single,Unity.Collections.NativeSlice`1<UnityEngine.UIElements.UIR.Transform3x4>,Unity.Collections.NativeSlice`1<UnityEngine.Vector4>,UnityEngine.MaterialPropertyBlock,bool,System.Exception&)
+UnityEngine.UIElements.UIR.RenderChain:Render ()
+UnityEngine.UIElements.UIRRepaintUpdater:Update ()
+UnityEngine.UIElements.VisualTreeUpdater:UpdateVisualTreePhase (UnityEngine.UIElements.VisualTreeUpdatePhase)
+UnityEngine.UIElements.Panel:UpdateForRepaint ()
+UnityEngine.UIElements.Panel:Repaint (UnityEngine.Event)
+UnityEngine.UIElements.UIElementsUtility:DoDispatch (UnityEngine.UIElements.BaseVisualElementPanel)
+UnityEngine.UIElements.UIElementsUtility:UnityEngine.UIElements.IUIElementsUtility.ProcessEvent (int,intptr,bool&)
+UnityEngine.UIElements.UIEventRegistration:ProcessEvent (int,intptr)
+UnityEngine.UIElements.UIEventRegistration/<>c:<.cctor>b__1_2 (int,intptr)
+UnityEngine.GUIUtility:ProcessEvent (int,intptr,bool&)
+
+[C:\buildslave\unity\build\Runtime/Camera/ImageFilters.cpp line 950]
+
+Invalid pass number (1) for Graphics.Blit (Material "Hidden/Kronnect/Beautify/Beautify" with 1 passes)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Graphics:Blit (UnityEngine.Texture,UnityEngine.RenderTexture,UnityEngine.Material,int)
+BeautifyEffect.Beautify:OnRenderImage (UnityEngine.RenderTexture,UnityEngine.RenderTexture) (at Assets/Plugins/Assembly-CSharp-firstpass/BeautifyEffect/Beautify.cs:5077)
+UnityEditor.EditorGUIUtility:RenderPlayModeViewCamerasInternal (UnityEngine.RenderTexture,int,UnityEngine.Vector2,bool,bool)
+UnityEditor.PlayModeView:RenderView (UnityEngine.Vector2,bool)
+UnityEditor.GameView:OnGUI ()
+UnityEditor.HostView:InvokeOnGUI (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:DrawView (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:OldOnGUI ()
+UnityEngine.UIElements.IMGUIContainer:DoOnGUI (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,bool,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:DoIMGUIRepaint ()
+UnityEngine.UIElements.UIR.RenderChainCommand:ExecuteNonDrawMesh (UnityEngine.UIElements.UIR.DrawParams,single,System.Exception&)
+UnityEngine.UIElements.UIR.UIRenderDevice:EvaluateChain (UnityEngine.UIElements.UIR.RenderChainCommand,UnityEngine.Material,UnityEngine.Material,UnityEngine.Texture,UnityEngine.Texture,UnityEngine.Texture,single,Unity.Collections.NativeSlice`1<UnityEngine.UIElements.UIR.Transform3x4>,Unity.Collections.NativeSlice`1<UnityEngine.Vector4>,UnityEngine.MaterialPropertyBlock,bool,System.Exception&)
+UnityEngine.UIElements.UIR.RenderChain:Render ()
+UnityEngine.UIElements.UIRRepaintUpdater:Update ()
+UnityEngine.UIElements.VisualTreeUpdater:UpdateVisualTreePhase (UnityEngine.UIElements.VisualTreeUpdatePhase)
+UnityEngine.UIElements.Panel:UpdateForRepaint ()
+UnityEngine.UIElements.Panel:Repaint (UnityEngine.Event)
+UnityEngine.UIElements.UIElementsUtility:DoDispatch (UnityEngine.UIElements.BaseVisualElementPanel)
+UnityEngine.UIElements.UIElementsUtility:UnityEngine.UIElements.IUIElementsUtility.ProcessEvent (int,intptr,bool&)
+UnityEngine.UIElements.UIEventRegistration:ProcessEvent (int,intptr)
+UnityEngine.UIElements.UIEventRegistration/<>c:<.cctor>b__1_2 (int,intptr)
+UnityEngine.GUIUtility:ProcessEvent (int,intptr,bool&)
+
+[C:\buildslave\unity\build\Runtime/Camera/ImageFilters.cpp line 950]
+
+Invalid pass number (1) for Graphics.Blit (Material "Hidden/Kronnect/Beautify/Beautify" with 1 passes)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Graphics:Blit (UnityEngine.Texture,UnityEngine.RenderTexture,UnityEngine.Material,int)
+BeautifyEffect.Beautify:OnRenderImage (UnityEngine.RenderTexture,UnityEngine.RenderTexture) (at Assets/Plugins/Assembly-CSharp-firstpass/BeautifyEffect/Beautify.cs:5077)
+UnityEditor.EditorGUIUtility:RenderPlayModeViewCamerasInternal (UnityEngine.RenderTexture,int,UnityEngine.Vector2,bool,bool)
+UnityEditor.PlayModeView:RenderView (UnityEngine.Vector2,bool)
+UnityEditor.GameView:OnGUI ()
+UnityEditor.HostView:InvokeOnGUI (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:DrawView (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:OldOnGUI ()
+UnityEngine.UIElements.IMGUIContainer:DoOnGUI (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,bool,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:DoIMGUIRepaint ()
+UnityEngine.UIElements.UIR.RenderChainCommand:ExecuteNonDrawMesh (UnityEngine.UIElements.UIR.DrawParams,single,System.Exception&)
+UnityEngine.UIElements.UIR.UIRenderDevice:EvaluateChain (UnityEngine.UIElements.UIR.RenderChainCommand,UnityEngine.Material,UnityEngine.Material,UnityEngine.Texture,UnityEngine.Texture,UnityEngine.Texture,single,Unity.Collections.NativeSlice`1<UnityEngine.UIElements.UIR.Transform3x4>,Unity.Collections.NativeSlice`1<UnityEngine.Vector4>,UnityEngine.MaterialPropertyBlock,bool,System.Exception&)
+UnityEngine.UIElements.UIR.RenderChain:Render ()
+UnityEngine.UIElements.UIRRepaintUpdater:Update ()
+UnityEngine.UIElements.VisualTreeUpdater:UpdateVisualTreePhase (UnityEngine.UIElements.VisualTreeUpdatePhase)
+UnityEngine.UIElements.Panel:UpdateForRepaint ()
+UnityEngine.UIElements.Panel:Repaint (UnityEngine.Event)
+UnityEngine.UIElements.UIElementsUtility:DoDispatch (UnityEngine.UIElements.BaseVisualElementPanel)
+UnityEngine.UIElements.UIElementsUtility:UnityEngine.UIElements.IUIElementsUtility.ProcessEvent (int,intptr,bool&)
+UnityEngine.UIElements.UIEventRegistration:ProcessEvent (int,intptr)
+UnityEngine.UIElements.UIEventRegistration/<>c:<.cctor>b__1_2 (int,intptr)
+UnityEngine.GUIUtility:ProcessEvent (int,intptr,bool&)
+
+[C:\buildslave\unity\build\Runtime/Camera/ImageFilters.cpp line 950]
+
+Invalid pass number (1) for Graphics.Blit (Material "Hidden/Kronnect/Beautify/Beautify" with 1 passes)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Graphics:Blit (UnityEngine.Texture,UnityEngine.RenderTexture,UnityEngine.Material,int)
+BeautifyEffect.Beautify:OnRenderImage (UnityEngine.RenderTexture,UnityEngine.RenderTexture) (at Assets/Plugins/Assembly-CSharp-firstpass/BeautifyEffect/Beautify.cs:5077)
+UnityEditor.EditorGUIUtility:RenderPlayModeViewCamerasInternal (UnityEngine.RenderTexture,int,UnityEngine.Vector2,bool,bool)
+UnityEditor.PlayModeView:RenderView (UnityEngine.Vector2,bool)
+UnityEditor.GameView:OnGUI ()
+UnityEditor.HostView:InvokeOnGUI (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:DrawView (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:OldOnGUI ()
+UnityEngine.UIElements.IMGUIContainer:DoOnGUI (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,bool,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:DoIMGUIRepaint ()
+UnityEngine.UIElements.UIR.RenderChainCommand:ExecuteNonDrawMesh (UnityEngine.UIElements.UIR.DrawParams,single,System.Exception&)
+UnityEngine.UIElements.UIR.UIRenderDevice:EvaluateChain (UnityEngine.UIElements.UIR.RenderChainCommand,UnityEngine.Material,UnityEngine.Material,UnityEngine.Texture,UnityEngine.Texture,UnityEngine.Texture,single,Unity.Collections.NativeSlice`1<UnityEngine.UIElements.UIR.Transform3x4>,Unity.Collections.NativeSlice`1<UnityEngine.Vector4>,UnityEngine.MaterialPropertyBlock,bool,System.Exception&)
+UnityEngine.UIElements.UIR.RenderChain:Render ()
+UnityEngine.UIElements.UIRRepaintUpdater:Update ()
+UnityEngine.UIElements.VisualTreeUpdater:UpdateVisualTreePhase (UnityEngine.UIElements.VisualTreeUpdatePhase)
+UnityEngine.UIElements.Panel:UpdateForRepaint ()
+UnityEngine.UIElements.Panel:Repaint (UnityEngine.Event)
+UnityEngine.UIElements.UIElementsUtility:DoDispatch (UnityEngine.UIElements.BaseVisualElementPanel)
+UnityEngine.UIElements.UIElementsUtility:UnityEngine.UIElements.IUIElementsUtility.ProcessEvent (int,intptr,bool&)
+UnityEngine.UIElements.UIEventRegistration:ProcessEvent (int,intptr)
+UnityEngine.UIElements.UIEventRegistration/<>c:<.cctor>b__1_2 (int,intptr)
+UnityEngine.GUIUtility:ProcessEvent (int,intptr,bool&)
+
+[C:\buildslave\unity\build\Runtime/Camera/ImageFilters.cpp line 950]
+
+Invalid pass number (1) for Graphics.Blit (Material "Hidden/Kronnect/Beautify/Beautify" with 1 passes)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Graphics:Blit (UnityEngine.Texture,UnityEngine.RenderTexture,UnityEngine.Material,int)
+BeautifyEffect.Beautify:OnRenderImage (UnityEngine.RenderTexture,UnityEngine.RenderTexture) (at Assets/Plugins/Assembly-CSharp-firstpass/BeautifyEffect/Beautify.cs:5077)
+UnityEditor.EditorGUIUtility:RenderPlayModeViewCamerasInternal (UnityEngine.RenderTexture,int,UnityEngine.Vector2,bool,bool)
+UnityEditor.PlayModeView:RenderView (UnityEngine.Vector2,bool)
+UnityEditor.GameView:OnGUI ()
+UnityEditor.HostView:InvokeOnGUI (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:DrawView (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:OldOnGUI ()
+UnityEngine.UIElements.IMGUIContainer:DoOnGUI (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,bool,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:DoIMGUIRepaint ()
+UnityEngine.UIElements.UIR.RenderChainCommand:ExecuteNonDrawMesh (UnityEngine.UIElements.UIR.DrawParams,single,System.Exception&)
+UnityEngine.UIElements.UIR.UIRenderDevice:EvaluateChain (UnityEngine.UIElements.UIR.RenderChainCommand,UnityEngine.Material,UnityEngine.Material,UnityEngine.Texture,UnityEngine.Texture,UnityEngine.Texture,single,Unity.Collections.NativeSlice`1<UnityEngine.UIElements.UIR.Transform3x4>,Unity.Collections.NativeSlice`1<UnityEngine.Vector4>,UnityEngine.MaterialPropertyBlock,bool,System.Exception&)
+UnityEngine.UIElements.UIR.RenderChain:Render ()
+UnityEngine.UIElements.UIRRepaintUpdater:Update ()
+UnityEngine.UIElements.VisualTreeUpdater:UpdateVisualTreePhase (UnityEngine.UIElements.VisualTreeUpdatePhase)
+UnityEngine.UIElements.Panel:UpdateForRepaint ()
+UnityEngine.UIElements.Panel:Repaint (UnityEngine.Event)
+UnityEngine.UIElements.UIElementsUtility:DoDispatch (UnityEngine.UIElements.BaseVisualElementPanel)
+UnityEngine.UIElements.UIElementsUtility:UnityEngine.UIElements.IUIElementsUtility.ProcessEvent (int,intptr,bool&)
+UnityEngine.UIElements.UIEventRegistration:ProcessEvent (int,intptr)
+UnityEngine.UIElements.UIEventRegistration/<>c:<.cctor>b__1_2 (int,intptr)
+UnityEngine.GUIUtility:ProcessEvent (int,intptr,bool&)
+
+[C:\buildslave\unity\build\Runtime/Camera/ImageFilters.cpp line 950]
+
+Invalid pass number (1) for Graphics.Blit (Material "Hidden/Kronnect/Beautify/Beautify" with 1 passes)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Graphics:Blit (UnityEngine.Texture,UnityEngine.RenderTexture,UnityEngine.Material,int)
+BeautifyEffect.Beautify:OnRenderImage (UnityEngine.RenderTexture,UnityEngine.RenderTexture) (at Assets/Plugins/Assembly-CSharp-firstpass/BeautifyEffect/Beautify.cs:5077)
+UnityEditor.EditorGUIUtility:RenderPlayModeViewCamerasInternal (UnityEngine.RenderTexture,int,UnityEngine.Vector2,bool,bool)
+UnityEditor.PlayModeView:RenderView (UnityEngine.Vector2,bool)
+UnityEditor.GameView:OnGUI ()
+UnityEditor.HostView:InvokeOnGUI (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:DrawView (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:OldOnGUI ()
+UnityEngine.UIElements.IMGUIContainer:DoOnGUI (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,bool,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:DoIMGUIRepaint ()
+UnityEngine.UIElements.UIR.RenderChainCommand:ExecuteNonDrawMesh (UnityEngine.UIElements.UIR.DrawParams,single,System.Exception&)
+UnityEngine.UIElements.UIR.UIRenderDevice:EvaluateChain (UnityEngine.UIElements.UIR.RenderChainCommand,UnityEngine.Material,UnityEngine.Material,UnityEngine.Texture,UnityEngine.Texture,UnityEngine.Texture,single,Unity.Collections.NativeSlice`1<UnityEngine.UIElements.UIR.Transform3x4>,Unity.Collections.NativeSlice`1<UnityEngine.Vector4>,UnityEngine.MaterialPropertyBlock,bool,System.Exception&)
+UnityEngine.UIElements.UIR.RenderChain:Render ()
+UnityEngine.UIElements.UIRRepaintUpdater:Update ()
+UnityEngine.UIElements.VisualTreeUpdater:UpdateVisualTreePhase (UnityEngine.UIElements.VisualTreeUpdatePhase)
+UnityEngine.UIElements.Panel:UpdateForRepaint ()
+UnityEngine.UIElements.Panel:Repaint (UnityEngine.Event)
+UnityEngine.UIElements.UIElementsUtility:DoDispatch (UnityEngine.UIElements.BaseVisualElementPanel)
+UnityEngine.UIElements.UIElementsUtility:UnityEngine.UIElements.IUIElementsUtility.ProcessEvent (int,intptr,bool&)
+UnityEngine.UIElements.UIEventRegistration:ProcessEvent (int,intptr)
+UnityEngine.UIElements.UIEventRegistration/<>c:<.cctor>b__1_2 (int,intptr)
+UnityEngine.GUIUtility:ProcessEvent (int,intptr,bool&)
+
+[C:\buildslave\unity\build\Runtime/Camera/ImageFilters.cpp line 950]
+
+Invalid pass number (1) for Graphics.Blit (Material "Hidden/Kronnect/Beautify/Beautify" with 1 passes)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Graphics:Blit (UnityEngine.Texture,UnityEngine.RenderTexture,UnityEngine.Material,int)
+BeautifyEffect.Beautify:OnRenderImage (UnityEngine.RenderTexture,UnityEngine.RenderTexture) (at Assets/Plugins/Assembly-CSharp-firstpass/BeautifyEffect/Beautify.cs:5077)
+UnityEditor.EditorGUIUtility:RenderPlayModeViewCamerasInternal (UnityEngine.RenderTexture,int,UnityEngine.Vector2,bool,bool)
+UnityEditor.PlayModeView:RenderView (UnityEngine.Vector2,bool)
+UnityEditor.GameView:OnGUI ()
+UnityEditor.HostView:InvokeOnGUI (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:DrawView (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:OldOnGUI ()
+UnityEngine.UIElements.IMGUIContainer:DoOnGUI (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,bool,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:DoIMGUIRepaint ()
+UnityEngine.UIElements.UIR.RenderChainCommand:ExecuteNonDrawMesh (UnityEngine.UIElements.UIR.DrawParams,single,System.Exception&)
+UnityEngine.UIElements.UIR.UIRenderDevice:EvaluateChain (UnityEngine.UIElements.UIR.RenderChainCommand,UnityEngine.Material,UnityEngine.Material,UnityEngine.Texture,UnityEngine.Texture,UnityEngine.Texture,single,Unity.Collections.NativeSlice`1<UnityEngine.UIElements.UIR.Transform3x4>,Unity.Collections.NativeSlice`1<UnityEngine.Vector4>,UnityEngine.MaterialPropertyBlock,bool,System.Exception&)
+UnityEngine.UIElements.UIR.RenderChain:Render ()
+UnityEngine.UIElements.UIRRepaintUpdater:Update ()
+UnityEngine.UIElements.VisualTreeUpdater:UpdateVisualTreePhase (UnityEngine.UIElements.VisualTreeUpdatePhase)
+UnityEngine.UIElements.Panel:UpdateForRepaint ()
+UnityEngine.UIElements.Panel:Repaint (UnityEngine.Event)
+UnityEngine.UIElements.UIElementsUtility:DoDispatch (UnityEngine.UIElements.BaseVisualElementPanel)
+UnityEngine.UIElements.UIElementsUtility:UnityEngine.UIElements.IUIElementsUtility.ProcessEvent (int,intptr,bool&)
+UnityEngine.UIElements.UIEventRegistration:ProcessEvent (int,intptr)
+UnityEngine.UIElements.UIEventRegistration/<>c:<.cctor>b__1_2 (int,intptr)
+UnityEngine.GUIUtility:ProcessEvent (int,intptr,bool&)
+
+[C:\buildslave\unity\build\Runtime/Camera/ImageFilters.cpp line 950]
+
+Invalid pass number (1) for Graphics.Blit (Material "Hidden/Kronnect/Beautify/Beautify" with 1 passes)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Graphics:Blit (UnityEngine.Texture,UnityEngine.RenderTexture,UnityEngine.Material,int)
+BeautifyEffect.Beautify:OnRenderImage (UnityEngine.RenderTexture,UnityEngine.RenderTexture) (at Assets/Plugins/Assembly-CSharp-firstpass/BeautifyEffect/Beautify.cs:5077)
+UnityEditor.EditorGUIUtility:RenderPlayModeViewCamerasInternal (UnityEngine.RenderTexture,int,UnityEngine.Vector2,bool,bool)
+UnityEditor.PlayModeView:RenderView (UnityEngine.Vector2,bool)
+UnityEditor.GameView:OnGUI ()
+UnityEditor.HostView:InvokeOnGUI (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:DrawView (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:OldOnGUI ()
+UnityEngine.UIElements.IMGUIContainer:DoOnGUI (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,bool,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:DoIMGUIRepaint ()
+UnityEngine.UIElements.UIR.RenderChainCommand:ExecuteNonDrawMesh (UnityEngine.UIElements.UIR.DrawParams,single,System.Exception&)
+UnityEngine.UIElements.UIR.UIRenderDevice:EvaluateChain (UnityEngine.UIElements.UIR.RenderChainCommand,UnityEngine.Material,UnityEngine.Material,UnityEngine.Texture,UnityEngine.Texture,UnityEngine.Texture,single,Unity.Collections.NativeSlice`1<UnityEngine.UIElements.UIR.Transform3x4>,Unity.Collections.NativeSlice`1<UnityEngine.Vector4>,UnityEngine.MaterialPropertyBlock,bool,System.Exception&)
+UnityEngine.UIElements.UIR.RenderChain:Render ()
+UnityEngine.UIElements.UIRRepaintUpdater:Update ()
+UnityEngine.UIElements.VisualTreeUpdater:UpdateVisualTreePhase (UnityEngine.UIElements.VisualTreeUpdatePhase)
+UnityEngine.UIElements.Panel:UpdateForRepaint ()
+UnityEngine.UIElements.Panel:Repaint (UnityEngine.Event)
+UnityEngine.UIElements.UIElementsUtility:DoDispatch (UnityEngine.UIElements.BaseVisualElementPanel)
+UnityEngine.UIElements.UIElementsUtility:UnityEngine.UIElements.IUIElementsUtility.ProcessEvent (int,intptr,bool&)
+UnityEngine.UIElements.UIEventRegistration:ProcessEvent (int,intptr)
+UnityEngine.UIElements.UIEventRegistration/<>c:<.cctor>b__1_2 (int,intptr)
+UnityEngine.GUIUtility:ProcessEvent (int,intptr,bool&)
+
+[C:\buildslave\unity\build\Runtime/Camera/ImageFilters.cpp line 950]
+
+Invalid pass number (1) for Graphics.Blit (Material "Hidden/Kronnect/Beautify/Beautify" with 1 passes)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Graphics:Blit (UnityEngine.Texture,UnityEngine.RenderTexture,UnityEngine.Material,int)
+BeautifyEffect.Beautify:OnRenderImage (UnityEngine.RenderTexture,UnityEngine.RenderTexture) (at Assets/Plugins/Assembly-CSharp-firstpass/BeautifyEffect/Beautify.cs:5077)
+UnityEditor.EditorGUIUtility:RenderPlayModeViewCamerasInternal (UnityEngine.RenderTexture,int,UnityEngine.Vector2,bool,bool)
+UnityEditor.PlayModeView:RenderView (UnityEngine.Vector2,bool)
+UnityEditor.GameView:OnGUI ()
+UnityEditor.HostView:InvokeOnGUI (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:DrawView (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:OldOnGUI ()
+UnityEngine.UIElements.IMGUIContainer:DoOnGUI (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,bool,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:DoIMGUIRepaint ()
+UnityEngine.UIElements.UIR.RenderChainCommand:ExecuteNonDrawMesh (UnityEngine.UIElements.UIR.DrawParams,single,System.Exception&)
+UnityEngine.UIElements.UIR.UIRenderDevice:EvaluateChain (UnityEngine.UIElements.UIR.RenderChainCommand,UnityEngine.Material,UnityEngine.Material,UnityEngine.Texture,UnityEngine.Texture,UnityEngine.Texture,single,Unity.Collections.NativeSlice`1<UnityEngine.UIElements.UIR.Transform3x4>,Unity.Collections.NativeSlice`1<UnityEngine.Vector4>,UnityEngine.MaterialPropertyBlock,bool,System.Exception&)
+UnityEngine.UIElements.UIR.RenderChain:Render ()
+UnityEngine.UIElements.UIRRepaintUpdater:Update ()
+UnityEngine.UIElements.VisualTreeUpdater:UpdateVisualTreePhase (UnityEngine.UIElements.VisualTreeUpdatePhase)
+UnityEngine.UIElements.Panel:UpdateForRepaint ()
+UnityEngine.UIElements.Panel:Repaint (UnityEngine.Event)
+UnityEngine.UIElements.UIElementsUtility:DoDispatch (UnityEngine.UIElements.BaseVisualElementPanel)
+UnityEngine.UIElements.UIElementsUtility:UnityEngine.UIElements.IUIElementsUtility.ProcessEvent (int,intptr,bool&)
+UnityEngine.UIElements.UIEventRegistration:ProcessEvent (int,intptr)
+UnityEngine.UIElements.UIEventRegistration/<>c:<.cctor>b__1_2 (int,intptr)
+UnityEngine.GUIUtility:ProcessEvent (int,intptr,bool&)
+
+[C:\buildslave\unity\build\Runtime/Camera/ImageFilters.cpp line 950]
+
+Invalid pass number (1) for Graphics.Blit (Material "Hidden/Kronnect/Beautify/Beautify" with 1 passes)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Graphics:Blit (UnityEngine.Texture,UnityEngine.RenderTexture,UnityEngine.Material,int)
+BeautifyEffect.Beautify:OnRenderImage (UnityEngine.RenderTexture,UnityEngine.RenderTexture) (at Assets/Plugins/Assembly-CSharp-firstpass/BeautifyEffect/Beautify.cs:5077)
+UnityEditor.EditorGUIUtility:RenderPlayModeViewCamerasInternal (UnityEngine.RenderTexture,int,UnityEngine.Vector2,bool,bool)
+UnityEditor.PlayModeView:RenderView (UnityEngine.Vector2,bool)
+UnityEditor.GameView:OnGUI ()
+UnityEditor.HostView:InvokeOnGUI (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:DrawView (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:OldOnGUI ()
+UnityEngine.UIElements.IMGUIContainer:DoOnGUI (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,bool,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:DoIMGUIRepaint ()
+UnityEngine.UIElements.UIR.RenderChainCommand:ExecuteNonDrawMesh (UnityEngine.UIElements.UIR.DrawParams,single,System.Exception&)
+UnityEngine.UIElements.UIR.UIRenderDevice:EvaluateChain (UnityEngine.UIElements.UIR.RenderChainCommand,UnityEngine.Material,UnityEngine.Material,UnityEngine.Texture,UnityEngine.Texture,UnityEngine.Texture,single,Unity.Collections.NativeSlice`1<UnityEngine.UIElements.UIR.Transform3x4>,Unity.Collections.NativeSlice`1<UnityEngine.Vector4>,UnityEngine.MaterialPropertyBlock,bool,System.Exception&)
+UnityEngine.UIElements.UIR.RenderChain:Render ()
+UnityEngine.UIElements.UIRRepaintUpdater:Update ()
+UnityEngine.UIElements.VisualTreeUpdater:UpdateVisualTreePhase (UnityEngine.UIElements.VisualTreeUpdatePhase)
+UnityEngine.UIElements.Panel:UpdateForRepaint ()
+UnityEngine.UIElements.Panel:Repaint (UnityEngine.Event)
+UnityEngine.UIElements.UIElementsUtility:DoDispatch (UnityEngine.UIElements.BaseVisualElementPanel)
+UnityEngine.UIElements.UIElementsUtility:UnityEngine.UIElements.IUIElementsUtility.ProcessEvent (int,intptr,bool&)
+UnityEngine.UIElements.UIEventRegistration:ProcessEvent (int,intptr)
+UnityEngine.UIElements.UIEventRegistration/<>c:<.cctor>b__1_2 (int,intptr)
+UnityEngine.GUIUtility:ProcessEvent (int,intptr,bool&)
+
+[C:\buildslave\unity\build\Runtime/Camera/ImageFilters.cpp line 950]
+
+Invalid pass number (1) for Graphics.Blit (Material "Hidden/Kronnect/Beautify/Beautify" with 1 passes)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Graphics:Blit (UnityEngine.Texture,UnityEngine.RenderTexture,UnityEngine.Material,int)
+BeautifyEffect.Beautify:OnRenderImage (UnityEngine.RenderTexture,UnityEngine.RenderTexture) (at Assets/Plugins/Assembly-CSharp-firstpass/BeautifyEffect/Beautify.cs:5077)
+UnityEditor.EditorGUIUtility:RenderPlayModeViewCamerasInternal (UnityEngine.RenderTexture,int,UnityEngine.Vector2,bool,bool)
+UnityEditor.PlayModeView:RenderView (UnityEngine.Vector2,bool)
+UnityEditor.GameView:OnGUI ()
+UnityEditor.HostView:InvokeOnGUI (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:DrawView (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:OldOnGUI ()
+UnityEngine.UIElements.IMGUIContainer:DoOnGUI (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,bool,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:DoIMGUIRepaint ()
+UnityEngine.UIElements.UIR.RenderChainCommand:ExecuteNonDrawMesh (UnityEngine.UIElements.UIR.DrawParams,single,System.Exception&)
+UnityEngine.UIElements.UIR.UIRenderDevice:EvaluateChain (UnityEngine.UIElements.UIR.RenderChainCommand,UnityEngine.Material,UnityEngine.Material,UnityEngine.Texture,UnityEngine.Texture,UnityEngine.Texture,single,Unity.Collections.NativeSlice`1<UnityEngine.UIElements.UIR.Transform3x4>,Unity.Collections.NativeSlice`1<UnityEngine.Vector4>,UnityEngine.MaterialPropertyBlock,bool,System.Exception&)
+UnityEngine.UIElements.UIR.RenderChain:Render ()
+UnityEngine.UIElements.UIRRepaintUpdater:Update ()
+UnityEngine.UIElements.VisualTreeUpdater:UpdateVisualTreePhase (UnityEngine.UIElements.VisualTreeUpdatePhase)
+UnityEngine.UIElements.Panel:UpdateForRepaint ()
+UnityEngine.UIElements.Panel:Repaint (UnityEngine.Event)
+UnityEngine.UIElements.UIElementsUtility:DoDispatch (UnityEngine.UIElements.BaseVisualElementPanel)
+UnityEngine.UIElements.UIElementsUtility:UnityEngine.UIElements.IUIElementsUtility.ProcessEvent (int,intptr,bool&)
+UnityEngine.UIElements.UIEventRegistration:ProcessEvent (int,intptr)
+UnityEngine.UIElements.UIEventRegistration/<>c:<.cctor>b__1_2 (int,intptr)
+UnityEngine.GUIUtility:ProcessEvent (int,intptr,bool&)
+
+[C:\buildslave\unity\build\Runtime/Camera/ImageFilters.cpp line 950]
+
+Invalid pass number (1) for Graphics.Blit (Material "Hidden/Kronnect/Beautify/Beautify" with 1 passes)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Graphics:Blit (UnityEngine.Texture,UnityEngine.RenderTexture,UnityEngine.Material,int)
+BeautifyEffect.Beautify:OnRenderImage (UnityEngine.RenderTexture,UnityEngine.RenderTexture) (at Assets/Plugins/Assembly-CSharp-firstpass/BeautifyEffect/Beautify.cs:5077)
+UnityEditor.EditorGUIUtility:RenderPlayModeViewCamerasInternal (UnityEngine.RenderTexture,int,UnityEngine.Vector2,bool,bool)
+UnityEditor.PlayModeView:RenderView (UnityEngine.Vector2,bool)
+UnityEditor.GameView:OnGUI ()
+UnityEditor.HostView:InvokeOnGUI (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:DrawView (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:OldOnGUI ()
+UnityEngine.UIElements.IMGUIContainer:DoOnGUI (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,bool,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:DoIMGUIRepaint ()
+UnityEngine.UIElements.UIR.RenderChainCommand:ExecuteNonDrawMesh (UnityEngine.UIElements.UIR.DrawParams,single,System.Exception&)
+UnityEngine.UIElements.UIR.UIRenderDevice:EvaluateChain (UnityEngine.UIElements.UIR.RenderChainCommand,UnityEngine.Material,UnityEngine.Material,UnityEngine.Texture,UnityEngine.Texture,UnityEngine.Texture,single,Unity.Collections.NativeSlice`1<UnityEngine.UIElements.UIR.Transform3x4>,Unity.Collections.NativeSlice`1<UnityEngine.Vector4>,UnityEngine.MaterialPropertyBlock,bool,System.Exception&)
+UnityEngine.UIElements.UIR.RenderChain:Render ()
+UnityEngine.UIElements.UIRRepaintUpdater:Update ()
+UnityEngine.UIElements.VisualTreeUpdater:UpdateVisualTreePhase (UnityEngine.UIElements.VisualTreeUpdatePhase)
+UnityEngine.UIElements.Panel:UpdateForRepaint ()
+UnityEngine.UIElements.Panel:Repaint (UnityEngine.Event)
+UnityEngine.UIElements.UIElementsUtility:DoDispatch (UnityEngine.UIElements.BaseVisualElementPanel)
+UnityEngine.UIElements.UIElementsUtility:UnityEngine.UIElements.IUIElementsUtility.ProcessEvent (int,intptr,bool&)
+UnityEngine.UIElements.UIEventRegistration:ProcessEvent (int,intptr)
+UnityEngine.UIElements.UIEventRegistration/<>c:<.cctor>b__1_2 (int,intptr)
+UnityEngine.GUIUtility:ProcessEvent (int,intptr,bool&)
+
+[C:\buildslave\unity\build\Runtime/Camera/ImageFilters.cpp line 950]
+
+Invalid pass number (1) for Graphics.Blit (Material "Hidden/Kronnect/Beautify/Beautify" with 1 passes)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Graphics:Blit (UnityEngine.Texture,UnityEngine.RenderTexture,UnityEngine.Material,int)
+BeautifyEffect.Beautify:OnRenderImage (UnityEngine.RenderTexture,UnityEngine.RenderTexture) (at Assets/Plugins/Assembly-CSharp-firstpass/BeautifyEffect/Beautify.cs:5077)
+UnityEditor.EditorGUIUtility:RenderPlayModeViewCamerasInternal (UnityEngine.RenderTexture,int,UnityEngine.Vector2,bool,bool)
+UnityEditor.PlayModeView:RenderView (UnityEngine.Vector2,bool)
+UnityEditor.GameView:OnGUI ()
+UnityEditor.HostView:InvokeOnGUI (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:DrawView (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:OldOnGUI ()
+UnityEngine.UIElements.IMGUIContainer:DoOnGUI (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,bool,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:DoIMGUIRepaint ()
+UnityEngine.UIElements.UIR.RenderChainCommand:ExecuteNonDrawMesh (UnityEngine.UIElements.UIR.DrawParams,single,System.Exception&)
+UnityEngine.UIElements.UIR.UIRenderDevice:EvaluateChain (UnityEngine.UIElements.UIR.RenderChainCommand,UnityEngine.Material,UnityEngine.Material,UnityEngine.Texture,UnityEngine.Texture,UnityEngine.Texture,single,Unity.Collections.NativeSlice`1<UnityEngine.UIElements.UIR.Transform3x4>,Unity.Collections.NativeSlice`1<UnityEngine.Vector4>,UnityEngine.MaterialPropertyBlock,bool,System.Exception&)
+UnityEngine.UIElements.UIR.RenderChain:Render ()
+UnityEngine.UIElements.UIRRepaintUpdater:Update ()
+UnityEngine.UIElements.VisualTreeUpdater:UpdateVisualTreePhase (UnityEngine.UIElements.VisualTreeUpdatePhase)
+UnityEngine.UIElements.Panel:UpdateForRepaint ()
+UnityEngine.UIElements.Panel:Repaint (UnityEngine.Event)
+UnityEngine.UIElements.UIElementsUtility:DoDispatch (UnityEngine.UIElements.BaseVisualElementPanel)
+UnityEngine.UIElements.UIElementsUtility:UnityEngine.UIElements.IUIElementsUtility.ProcessEvent (int,intptr,bool&)
+UnityEngine.UIElements.UIEventRegistration:ProcessEvent (int,intptr)
+UnityEngine.UIElements.UIEventRegistration/<>c:<.cctor>b__1_2 (int,intptr)
+UnityEngine.GUIUtility:ProcessEvent (int,intptr,bool&)
+
+[C:\buildslave\unity\build\Runtime/Camera/ImageFilters.cpp line 950]
+
+Invalid pass number (1) for Graphics.Blit (Material "Hidden/Kronnect/Beautify/Beautify" with 1 passes)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Graphics:Blit (UnityEngine.Texture,UnityEngine.RenderTexture,UnityEngine.Material,int)
+BeautifyEffect.Beautify:OnRenderImage (UnityEngine.RenderTexture,UnityEngine.RenderTexture) (at Assets/Plugins/Assembly-CSharp-firstpass/BeautifyEffect/Beautify.cs:5077)
+UnityEditor.EditorGUIUtility:RenderPlayModeViewCamerasInternal (UnityEngine.RenderTexture,int,UnityEngine.Vector2,bool,bool)
+UnityEditor.PlayModeView:RenderView (UnityEngine.Vector2,bool)
+UnityEditor.GameView:OnGUI ()
+UnityEditor.HostView:InvokeOnGUI (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:DrawView (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:OldOnGUI ()
+UnityEngine.UIElements.IMGUIContainer:DoOnGUI (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,bool,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:DoIMGUIRepaint ()
+UnityEngine.UIElements.UIR.RenderChainCommand:ExecuteNonDrawMesh (UnityEngine.UIElements.UIR.DrawParams,single,System.Exception&)
+UnityEngine.UIElements.UIR.UIRenderDevice:EvaluateChain (UnityEngine.UIElements.UIR.RenderChainCommand,UnityEngine.Material,UnityEngine.Material,UnityEngine.Texture,UnityEngine.Texture,UnityEngine.Texture,single,Unity.Collections.NativeSlice`1<UnityEngine.UIElements.UIR.Transform3x4>,Unity.Collections.NativeSlice`1<UnityEngine.Vector4>,UnityEngine.MaterialPropertyBlock,bool,System.Exception&)
+UnityEngine.UIElements.UIR.RenderChain:Render ()
+UnityEngine.UIElements.UIRRepaintUpdater:Update ()
+UnityEngine.UIElements.VisualTreeUpdater:UpdateVisualTreePhase (UnityEngine.UIElements.VisualTreeUpdatePhase)
+UnityEngine.UIElements.Panel:UpdateForRepaint ()
+UnityEngine.UIElements.Panel:Repaint (UnityEngine.Event)
+UnityEngine.UIElements.UIElementsUtility:DoDispatch (UnityEngine.UIElements.BaseVisualElementPanel)
+UnityEngine.UIElements.UIElementsUtility:UnityEngine.UIElements.IUIElementsUtility.ProcessEvent (int,intptr,bool&)
+UnityEngine.UIElements.UIEventRegistration:ProcessEvent (int,intptr)
+UnityEngine.UIElements.UIEventRegistration/<>c:<.cctor>b__1_2 (int,intptr)
+UnityEngine.GUIUtility:ProcessEvent (int,intptr,bool&)
+
+[C:\buildslave\unity\build\Runtime/Camera/ImageFilters.cpp line 950]
+
+Invalid pass number (1) for Graphics.Blit (Material "Hidden/Kronnect/Beautify/Beautify" with 1 passes)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Graphics:Blit (UnityEngine.Texture,UnityEngine.RenderTexture,UnityEngine.Material,int)
+BeautifyEffect.Beautify:OnRenderImage (UnityEngine.RenderTexture,UnityEngine.RenderTexture) (at Assets/Plugins/Assembly-CSharp-firstpass/BeautifyEffect/Beautify.cs:5077)
+UnityEditor.EditorGUIUtility:RenderPlayModeViewCamerasInternal (UnityEngine.RenderTexture,int,UnityEngine.Vector2,bool,bool)
+UnityEditor.PlayModeView:RenderView (UnityEngine.Vector2,bool)
+UnityEditor.GameView:OnGUI ()
+UnityEditor.HostView:InvokeOnGUI (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:DrawView (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:OldOnGUI ()
+UnityEngine.UIElements.IMGUIContainer:DoOnGUI (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,bool,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:DoIMGUIRepaint ()
+UnityEngine.UIElements.UIR.RenderChainCommand:ExecuteNonDrawMesh (UnityEngine.UIElements.UIR.DrawParams,single,System.Exception&)
+UnityEngine.UIElements.UIR.UIRenderDevice:EvaluateChain (UnityEngine.UIElements.UIR.RenderChainCommand,UnityEngine.Material,UnityEngine.Material,UnityEngine.Texture,UnityEngine.Texture,UnityEngine.Texture,single,Unity.Collections.NativeSlice`1<UnityEngine.UIElements.UIR.Transform3x4>,Unity.Collections.NativeSlice`1<UnityEngine.Vector4>,UnityEngine.MaterialPropertyBlock,bool,System.Exception&)
+UnityEngine.UIElements.UIR.RenderChain:Render ()
+UnityEngine.UIElements.UIRRepaintUpdater:Update ()
+UnityEngine.UIElements.VisualTreeUpdater:UpdateVisualTreePhase (UnityEngine.UIElements.VisualTreeUpdatePhase)
+UnityEngine.UIElements.Panel:UpdateForRepaint ()
+UnityEngine.UIElements.Panel:Repaint (UnityEngine.Event)
+UnityEngine.UIElements.UIElementsUtility:DoDispatch (UnityEngine.UIElements.BaseVisualElementPanel)
+UnityEngine.UIElements.UIElementsUtility:UnityEngine.UIElements.IUIElementsUtility.ProcessEvent (int,intptr,bool&)
+UnityEngine.UIElements.UIEventRegistration:ProcessEvent (int,intptr)
+UnityEngine.UIElements.UIEventRegistration/<>c:<.cctor>b__1_2 (int,intptr)
+UnityEngine.GUIUtility:ProcessEvent (int,intptr,bool&)
+
+[C:\buildslave\unity\build\Runtime/Camera/ImageFilters.cpp line 950]
+
+Invalid pass number (1) for Graphics.Blit (Material "Hidden/Kronnect/Beautify/Beautify" with 1 passes)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Graphics:Blit (UnityEngine.Texture,UnityEngine.RenderTexture,UnityEngine.Material,int)
+BeautifyEffect.Beautify:OnRenderImage (UnityEngine.RenderTexture,UnityEngine.RenderTexture) (at Assets/Plugins/Assembly-CSharp-firstpass/BeautifyEffect/Beautify.cs:5077)
+UnityEditor.EditorGUIUtility:RenderPlayModeViewCamerasInternal (UnityEngine.RenderTexture,int,UnityEngine.Vector2,bool,bool)
+UnityEditor.PlayModeView:RenderView (UnityEngine.Vector2,bool)
+UnityEditor.GameView:OnGUI ()
+UnityEditor.HostView:InvokeOnGUI (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:DrawView (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:OldOnGUI ()
+UnityEngine.UIElements.IMGUIContainer:DoOnGUI (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,bool,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:DoIMGUIRepaint ()
+UnityEngine.UIElements.UIR.RenderChainCommand:ExecuteNonDrawMesh (UnityEngine.UIElements.UIR.DrawParams,single,System.Exception&)
+UnityEngine.UIElements.UIR.UIRenderDevice:EvaluateChain (UnityEngine.UIElements.UIR.RenderChainCommand,UnityEngine.Material,UnityEngine.Material,UnityEngine.Texture,UnityEngine.Texture,UnityEngine.Texture,single,Unity.Collections.NativeSlice`1<UnityEngine.UIElements.UIR.Transform3x4>,Unity.Collections.NativeSlice`1<UnityEngine.Vector4>,UnityEngine.MaterialPropertyBlock,bool,System.Exception&)
+UnityEngine.UIElements.UIR.RenderChain:Render ()
+UnityEngine.UIElements.UIRRepaintUpdater:Update ()
+UnityEngine.UIElements.VisualTreeUpdater:UpdateVisualTreePhase (UnityEngine.UIElements.VisualTreeUpdatePhase)
+UnityEngine.UIElements.Panel:UpdateForRepaint ()
+UnityEngine.UIElements.Panel:Repaint (UnityEngine.Event)
+UnityEngine.UIElements.UIElementsUtility:DoDispatch (UnityEngine.UIElements.BaseVisualElementPanel)
+UnityEngine.UIElements.UIElementsUtility:UnityEngine.UIElements.IUIElementsUtility.ProcessEvent (int,intptr,bool&)
+UnityEngine.UIElements.UIEventRegistration:ProcessEvent (int,intptr)
+UnityEngine.UIElements.UIEventRegistration/<>c:<.cctor>b__1_2 (int,intptr)
+UnityEngine.GUIUtility:ProcessEvent (int,intptr,bool&)
+
+[C:\buildslave\unity\build\Runtime/Camera/ImageFilters.cpp line 950]
+
+Invalid pass number (1) for Graphics.Blit (Material "Hidden/Kronnect/Beautify/Beautify" with 1 passes)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Graphics:Blit (UnityEngine.Texture,UnityEngine.RenderTexture,UnityEngine.Material,int)
+BeautifyEffect.Beautify:OnRenderImage (UnityEngine.RenderTexture,UnityEngine.RenderTexture) (at Assets/Plugins/Assembly-CSharp-firstpass/BeautifyEffect/Beautify.cs:5077)
+UnityEditor.EditorGUIUtility:RenderPlayModeViewCamerasInternal (UnityEngine.RenderTexture,int,UnityEngine.Vector2,bool,bool)
+UnityEditor.PlayModeView:RenderView (UnityEngine.Vector2,bool)
+UnityEditor.GameView:OnGUI ()
+UnityEditor.HostView:InvokeOnGUI (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:DrawView (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:OldOnGUI ()
+UnityEngine.UIElements.IMGUIContainer:DoOnGUI (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,bool,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:DoIMGUIRepaint ()
+UnityEngine.UIElements.UIR.RenderChainCommand:ExecuteNonDrawMesh (UnityEngine.UIElements.UIR.DrawParams,single,System.Exception&)
+UnityEngine.UIElements.UIR.UIRenderDevice:EvaluateChain (UnityEngine.UIElements.UIR.RenderChainCommand,UnityEngine.Material,UnityEngine.Material,UnityEngine.Texture,UnityEngine.Texture,UnityEngine.Texture,single,Unity.Collections.NativeSlice`1<UnityEngine.UIElements.UIR.Transform3x4>,Unity.Collections.NativeSlice`1<UnityEngine.Vector4>,UnityEngine.MaterialPropertyBlock,bool,System.Exception&)
+UnityEngine.UIElements.UIR.RenderChain:Render ()
+UnityEngine.UIElements.UIRRepaintUpdater:Update ()
+UnityEngine.UIElements.VisualTreeUpdater:UpdateVisualTreePhase (UnityEngine.UIElements.VisualTreeUpdatePhase)
+UnityEngine.UIElements.Panel:UpdateForRepaint ()
+UnityEngine.UIElements.Panel:Repaint (UnityEngine.Event)
+UnityEngine.UIElements.UIElementsUtility:DoDispatch (UnityEngine.UIElements.BaseVisualElementPanel)
+UnityEngine.UIElements.UIElementsUtility:UnityEngine.UIElements.IUIElementsUtility.ProcessEvent (int,intptr,bool&)
+UnityEngine.UIElements.UIEventRegistration:ProcessEvent (int,intptr)
+UnityEngine.UIElements.UIEventRegistration/<>c:<.cctor>b__1_2 (int,intptr)
+UnityEngine.GUIUtility:ProcessEvent (int,intptr,bool&)
+
+[C:\buildslave\unity\build\Runtime/Camera/ImageFilters.cpp line 950]
+
+Invalid pass number (1) for Graphics.Blit (Material "Hidden/Kronnect/Beautify/Beautify" with 1 passes)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Graphics:Blit (UnityEngine.Texture,UnityEngine.RenderTexture,UnityEngine.Material,int)
+BeautifyEffect.Beautify:OnRenderImage (UnityEngine.RenderTexture,UnityEngine.RenderTexture) (at Assets/Plugins/Assembly-CSharp-firstpass/BeautifyEffect/Beautify.cs:5077)
+UnityEditor.EditorGUIUtility:RenderPlayModeViewCamerasInternal (UnityEngine.RenderTexture,int,UnityEngine.Vector2,bool,bool)
+UnityEditor.PlayModeView:RenderView (UnityEngine.Vector2,bool)
+UnityEditor.GameView:OnGUI ()
+UnityEditor.HostView:InvokeOnGUI (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:DrawView (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:OldOnGUI ()
+UnityEngine.UIElements.IMGUIContainer:DoOnGUI (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,bool,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:DoIMGUIRepaint ()
+UnityEngine.UIElements.UIR.RenderChainCommand:ExecuteNonDrawMesh (UnityEngine.UIElements.UIR.DrawParams,single,System.Exception&)
+UnityEngine.UIElements.UIR.UIRenderDevice:EvaluateChain (UnityEngine.UIElements.UIR.RenderChainCommand,UnityEngine.Material,UnityEngine.Material,UnityEngine.Texture,UnityEngine.Texture,UnityEngine.Texture,single,Unity.Collections.NativeSlice`1<UnityEngine.UIElements.UIR.Transform3x4>,Unity.Collections.NativeSlice`1<UnityEngine.Vector4>,UnityEngine.MaterialPropertyBlock,bool,System.Exception&)
+UnityEngine.UIElements.UIR.RenderChain:Render ()
+UnityEngine.UIElements.UIRRepaintUpdater:Update ()
+UnityEngine.UIElements.VisualTreeUpdater:UpdateVisualTreePhase (UnityEngine.UIElements.VisualTreeUpdatePhase)
+UnityEngine.UIElements.Panel:UpdateForRepaint ()
+UnityEngine.UIElements.Panel:Repaint (UnityEngine.Event)
+UnityEngine.UIElements.UIElementsUtility:DoDispatch (UnityEngine.UIElements.BaseVisualElementPanel)
+UnityEngine.UIElements.UIElementsUtility:UnityEngine.UIElements.IUIElementsUtility.ProcessEvent (int,intptr,bool&)
+UnityEngine.UIElements.UIEventRegistration:ProcessEvent (int,intptr)
+UnityEngine.UIElements.UIEventRegistration/<>c:<.cctor>b__1_2 (int,intptr)
+UnityEngine.GUIUtility:ProcessEvent (int,intptr,bool&)
+
+[C:\buildslave\unity\build\Runtime/Camera/ImageFilters.cpp line 950]
+
+Invalid pass number (1) for Graphics.Blit (Material "Hidden/Kronnect/Beautify/Beautify" with 1 passes)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Graphics:Blit (UnityEngine.Texture,UnityEngine.RenderTexture,UnityEngine.Material,int)
+BeautifyEffect.Beautify:OnRenderImage (UnityEngine.RenderTexture,UnityEngine.RenderTexture) (at Assets/Plugins/Assembly-CSharp-firstpass/BeautifyEffect/Beautify.cs:5077)
+UnityEditor.EditorGUIUtility:RenderPlayModeViewCamerasInternal (UnityEngine.RenderTexture,int,UnityEngine.Vector2,bool,bool)
+UnityEditor.PlayModeView:RenderView (UnityEngine.Vector2,bool)
+UnityEditor.GameView:OnGUI ()
+UnityEditor.HostView:InvokeOnGUI (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:DrawView (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:OldOnGUI ()
+UnityEngine.UIElements.IMGUIContainer:DoOnGUI (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,bool,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:DoIMGUIRepaint ()
+UnityEngine.UIElements.UIR.RenderChainCommand:ExecuteNonDrawMesh (UnityEngine.UIElements.UIR.DrawParams,single,System.Exception&)
+UnityEngine.UIElements.UIR.UIRenderDevice:EvaluateChain (UnityEngine.UIElements.UIR.RenderChainCommand,UnityEngine.Material,UnityEngine.Material,UnityEngine.Texture,UnityEngine.Texture,UnityEngine.Texture,single,Unity.Collections.NativeSlice`1<UnityEngine.UIElements.UIR.Transform3x4>,Unity.Collections.NativeSlice`1<UnityEngine.Vector4>,UnityEngine.MaterialPropertyBlock,bool,System.Exception&)
+UnityEngine.UIElements.UIR.RenderChain:Render ()
+UnityEngine.UIElements.UIRRepaintUpdater:Update ()
+UnityEngine.UIElements.VisualTreeUpdater:UpdateVisualTreePhase (UnityEngine.UIElements.VisualTreeUpdatePhase)
+UnityEngine.UIElements.Panel:UpdateForRepaint ()
+UnityEngine.UIElements.Panel:Repaint (UnityEngine.Event)
+UnityEngine.UIElements.UIElementsUtility:DoDispatch (UnityEngine.UIElements.BaseVisualElementPanel)
+UnityEngine.UIElements.UIElementsUtility:UnityEngine.UIElements.IUIElementsUtility.ProcessEvent (int,intptr,bool&)
+UnityEngine.UIElements.UIEventRegistration:ProcessEvent (int,intptr)
+UnityEngine.UIElements.UIEventRegistration/<>c:<.cctor>b__1_2 (int,intptr)
+UnityEngine.GUIUtility:ProcessEvent (int,intptr,bool&)
+
+[C:\buildslave\unity\build\Runtime/Camera/ImageFilters.cpp line 950]
+
+Invalid pass number (1) for Graphics.Blit (Material "Hidden/Kronnect/Beautify/Beautify" with 1 passes)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Graphics:Blit (UnityEngine.Texture,UnityEngine.RenderTexture,UnityEngine.Material,int)
+BeautifyEffect.Beautify:OnRenderImage (UnityEngine.RenderTexture,UnityEngine.RenderTexture) (at Assets/Plugins/Assembly-CSharp-firstpass/BeautifyEffect/Beautify.cs:5077)
+UnityEditor.EditorGUIUtility:RenderPlayModeViewCamerasInternal (UnityEngine.RenderTexture,int,UnityEngine.Vector2,bool,bool)
+UnityEditor.PlayModeView:RenderView (UnityEngine.Vector2,bool)
+UnityEditor.GameView:OnGUI ()
+UnityEditor.HostView:InvokeOnGUI (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:DrawView (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:OldOnGUI ()
+UnityEngine.UIElements.IMGUIContainer:DoOnGUI (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,bool,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:DoIMGUIRepaint ()
+UnityEngine.UIElements.UIR.RenderChainCommand:ExecuteNonDrawMesh (UnityEngine.UIElements.UIR.DrawParams,single,System.Exception&)
+UnityEngine.UIElements.UIR.UIRenderDevice:EvaluateChain (UnityEngine.UIElements.UIR.RenderChainCommand,UnityEngine.Material,UnityEngine.Material,UnityEngine.Texture,UnityEngine.Texture,UnityEngine.Texture,single,Unity.Collections.NativeSlice`1<UnityEngine.UIElements.UIR.Transform3x4>,Unity.Collections.NativeSlice`1<UnityEngine.Vector4>,UnityEngine.MaterialPropertyBlock,bool,System.Exception&)
+UnityEngine.UIElements.UIR.RenderChain:Render ()
+UnityEngine.UIElements.UIRRepaintUpdater:Update ()
+UnityEngine.UIElements.VisualTreeUpdater:UpdateVisualTreePhase (UnityEngine.UIElements.VisualTreeUpdatePhase)
+UnityEngine.UIElements.Panel:UpdateForRepaint ()
+UnityEngine.UIElements.Panel:Repaint (UnityEngine.Event)
+UnityEngine.UIElements.UIElementsUtility:DoDispatch (UnityEngine.UIElements.BaseVisualElementPanel)
+UnityEngine.UIElements.UIElementsUtility:UnityEngine.UIElements.IUIElementsUtility.ProcessEvent (int,intptr,bool&)
+UnityEngine.UIElements.UIEventRegistration:ProcessEvent (int,intptr)
+UnityEngine.UIElements.UIEventRegistration/<>c:<.cctor>b__1_2 (int,intptr)
+UnityEngine.GUIUtility:ProcessEvent (int,intptr,bool&)
+
+[C:\buildslave\unity\build\Runtime/Camera/ImageFilters.cpp line 950]
+
+Invalid pass number (1) for Graphics.Blit (Material "Hidden/Kronnect/Beautify/Beautify" with 1 passes)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Graphics:Blit (UnityEngine.Texture,UnityEngine.RenderTexture,UnityEngine.Material,int)
+BeautifyEffect.Beautify:OnRenderImage (UnityEngine.RenderTexture,UnityEngine.RenderTexture) (at Assets/Plugins/Assembly-CSharp-firstpass/BeautifyEffect/Beautify.cs:5077)
+UnityEditor.EditorGUIUtility:RenderPlayModeViewCamerasInternal (UnityEngine.RenderTexture,int,UnityEngine.Vector2,bool,bool)
+UnityEditor.PlayModeView:RenderView (UnityEngine.Vector2,bool)
+UnityEditor.GameView:OnGUI ()
+UnityEditor.HostView:InvokeOnGUI (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:DrawView (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:OldOnGUI ()
+UnityEngine.UIElements.IMGUIContainer:DoOnGUI (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,bool,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:DoIMGUIRepaint ()
+UnityEngine.UIElements.UIR.RenderChainCommand:ExecuteNonDrawMesh (UnityEngine.UIElements.UIR.DrawParams,single,System.Exception&)
+UnityEngine.UIElements.UIR.UIRenderDevice:EvaluateChain (UnityEngine.UIElements.UIR.RenderChainCommand,UnityEngine.Material,UnityEngine.Material,UnityEngine.Texture,UnityEngine.Texture,UnityEngine.Texture,single,Unity.Collections.NativeSlice`1<UnityEngine.UIElements.UIR.Transform3x4>,Unity.Collections.NativeSlice`1<UnityEngine.Vector4>,UnityEngine.MaterialPropertyBlock,bool,System.Exception&)
+UnityEngine.UIElements.UIR.RenderChain:Render ()
+UnityEngine.UIElements.UIRRepaintUpdater:Update ()
+UnityEngine.UIElements.VisualTreeUpdater:UpdateVisualTreePhase (UnityEngine.UIElements.VisualTreeUpdatePhase)
+UnityEngine.UIElements.Panel:UpdateForRepaint ()
+UnityEngine.UIElements.Panel:Repaint (UnityEngine.Event)
+UnityEngine.UIElements.UIElementsUtility:DoDispatch (UnityEngine.UIElements.BaseVisualElementPanel)
+UnityEngine.UIElements.UIElementsUtility:UnityEngine.UIElements.IUIElementsUtility.ProcessEvent (int,intptr,bool&)
+UnityEngine.UIElements.UIEventRegistration:ProcessEvent (int,intptr)
+UnityEngine.UIElements.UIEventRegistration/<>c:<.cctor>b__1_2 (int,intptr)
+UnityEngine.GUIUtility:ProcessEvent (int,intptr,bool&)
+
+[C:\buildslave\unity\build\Runtime/Camera/ImageFilters.cpp line 950]
+
+Invalid pass number (1) for Graphics.Blit (Material "Hidden/Kronnect/Beautify/Beautify" with 1 passes)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Graphics:Blit (UnityEngine.Texture,UnityEngine.RenderTexture,UnityEngine.Material,int)
+BeautifyEffect.Beautify:OnRenderImage (UnityEngine.RenderTexture,UnityEngine.RenderTexture) (at Assets/Plugins/Assembly-CSharp-firstpass/BeautifyEffect/Beautify.cs:5077)
+UnityEditor.EditorGUIUtility:RenderPlayModeViewCamerasInternal (UnityEngine.RenderTexture,int,UnityEngine.Vector2,bool,bool)
+UnityEditor.PlayModeView:RenderView (UnityEngine.Vector2,bool)
+UnityEditor.GameView:OnGUI ()
+UnityEditor.HostView:InvokeOnGUI (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:DrawView (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:OldOnGUI ()
+UnityEngine.UIElements.IMGUIContainer:DoOnGUI (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,bool,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:DoIMGUIRepaint ()
+UnityEngine.UIElements.UIR.RenderChainCommand:ExecuteNonDrawMesh (UnityEngine.UIElements.UIR.DrawParams,single,System.Exception&)
+UnityEngine.UIElements.UIR.UIRenderDevice:EvaluateChain (UnityEngine.UIElements.UIR.RenderChainCommand,UnityEngine.Material,UnityEngine.Material,UnityEngine.Texture,UnityEngine.Texture,UnityEngine.Texture,single,Unity.Collections.NativeSlice`1<UnityEngine.UIElements.UIR.Transform3x4>,Unity.Collections.NativeSlice`1<UnityEngine.Vector4>,UnityEngine.MaterialPropertyBlock,bool,System.Exception&)
+UnityEngine.UIElements.UIR.RenderChain:Render ()
+UnityEngine.UIElements.UIRRepaintUpdater:Update ()
+UnityEngine.UIElements.VisualTreeUpdater:UpdateVisualTreePhase (UnityEngine.UIElements.VisualTreeUpdatePhase)
+UnityEngine.UIElements.Panel:UpdateForRepaint ()
+UnityEngine.UIElements.Panel:Repaint (UnityEngine.Event)
+UnityEngine.UIElements.UIElementsUtility:DoDispatch (UnityEngine.UIElements.BaseVisualElementPanel)
+UnityEngine.UIElements.UIElementsUtility:UnityEngine.UIElements.IUIElementsUtility.ProcessEvent (int,intptr,bool&)
+UnityEngine.UIElements.UIEventRegistration:ProcessEvent (int,intptr)
+UnityEngine.UIElements.UIEventRegistration/<>c:<.cctor>b__1_2 (int,intptr)
+UnityEngine.GUIUtility:ProcessEvent (int,intptr,bool&)
+
+[C:\buildslave\unity\build\Runtime/Camera/ImageFilters.cpp line 950]
+
+Invalid pass number (1) for Graphics.Blit (Material "Hidden/Kronnect/Beautify/Beautify" with 1 passes)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Graphics:Blit (UnityEngine.Texture,UnityEngine.RenderTexture,UnityEngine.Material,int)
+BeautifyEffect.Beautify:OnRenderImage (UnityEngine.RenderTexture,UnityEngine.RenderTexture) (at Assets/Plugins/Assembly-CSharp-firstpass/BeautifyEffect/Beautify.cs:5077)
+UnityEditor.EditorGUIUtility:RenderPlayModeViewCamerasInternal (UnityEngine.RenderTexture,int,UnityEngine.Vector2,bool,bool)
+UnityEditor.PlayModeView:RenderView (UnityEngine.Vector2,bool)
+UnityEditor.GameView:OnGUI ()
+UnityEditor.HostView:InvokeOnGUI (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:DrawView (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:OldOnGUI ()
+UnityEngine.UIElements.IMGUIContainer:DoOnGUI (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,bool,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:DoIMGUIRepaint ()
+UnityEngine.UIElements.UIR.RenderChainCommand:ExecuteNonDrawMesh (UnityEngine.UIElements.UIR.DrawParams,single,System.Exception&)
+UnityEngine.UIElements.UIR.UIRenderDevice:EvaluateChain (UnityEngine.UIElements.UIR.RenderChainCommand,UnityEngine.Material,UnityEngine.Material,UnityEngine.Texture,UnityEngine.Texture,UnityEngine.Texture,single,Unity.Collections.NativeSlice`1<UnityEngine.UIElements.UIR.Transform3x4>,Unity.Collections.NativeSlice`1<UnityEngine.Vector4>,UnityEngine.MaterialPropertyBlock,bool,System.Exception&)
+UnityEngine.UIElements.UIR.RenderChain:Render ()
+UnityEngine.UIElements.UIRRepaintUpdater:Update ()
+UnityEngine.UIElements.VisualTreeUpdater:UpdateVisualTreePhase (UnityEngine.UIElements.VisualTreeUpdatePhase)
+UnityEngine.UIElements.Panel:UpdateForRepaint ()
+UnityEngine.UIElements.Panel:Repaint (UnityEngine.Event)
+UnityEngine.UIElements.UIElementsUtility:DoDispatch (UnityEngine.UIElements.BaseVisualElementPanel)
+UnityEngine.UIElements.UIElementsUtility:UnityEngine.UIElements.IUIElementsUtility.ProcessEvent (int,intptr,bool&)
+UnityEngine.UIElements.UIEventRegistration:ProcessEvent (int,intptr)
+UnityEngine.UIElements.UIEventRegistration/<>c:<.cctor>b__1_2 (int,intptr)
+UnityEngine.GUIUtility:ProcessEvent (int,intptr,bool&)
+
+[C:\buildslave\unity\build\Runtime/Camera/ImageFilters.cpp line 950]
+
+Invalid pass number (1) for Graphics.Blit (Material "Hidden/Kronnect/Beautify/Beautify" with 1 passes)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Graphics:Blit (UnityEngine.Texture,UnityEngine.RenderTexture,UnityEngine.Material,int)
+BeautifyEffect.Beautify:OnRenderImage (UnityEngine.RenderTexture,UnityEngine.RenderTexture) (at Assets/Plugins/Assembly-CSharp-firstpass/BeautifyEffect/Beautify.cs:5077)
+UnityEditor.EditorGUIUtility:RenderPlayModeViewCamerasInternal (UnityEngine.RenderTexture,int,UnityEngine.Vector2,bool,bool)
+UnityEditor.PlayModeView:RenderView (UnityEngine.Vector2,bool)
+UnityEditor.GameView:OnGUI ()
+UnityEditor.HostView:InvokeOnGUI (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:DrawView (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:OldOnGUI ()
+UnityEngine.UIElements.IMGUIContainer:DoOnGUI (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,bool,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:DoIMGUIRepaint ()
+UnityEngine.UIElements.UIR.RenderChainCommand:ExecuteNonDrawMesh (UnityEngine.UIElements.UIR.DrawParams,single,System.Exception&)
+UnityEngine.UIElements.UIR.UIRenderDevice:EvaluateChain (UnityEngine.UIElements.UIR.RenderChainCommand,UnityEngine.Material,UnityEngine.Material,UnityEngine.Texture,UnityEngine.Texture,UnityEngine.Texture,single,Unity.Collections.NativeSlice`1<UnityEngine.UIElements.UIR.Transform3x4>,Unity.Collections.NativeSlice`1<UnityEngine.Vector4>,UnityEngine.MaterialPropertyBlock,bool,System.Exception&)
+UnityEngine.UIElements.UIR.RenderChain:Render ()
+UnityEngine.UIElements.UIRRepaintUpdater:Update ()
+UnityEngine.UIElements.VisualTreeUpdater:UpdateVisualTreePhase (UnityEngine.UIElements.VisualTreeUpdatePhase)
+UnityEngine.UIElements.Panel:UpdateForRepaint ()
+UnityEngine.UIElements.Panel:Repaint (UnityEngine.Event)
+UnityEngine.UIElements.UIElementsUtility:DoDispatch (UnityEngine.UIElements.BaseVisualElementPanel)
+UnityEngine.UIElements.UIElementsUtility:UnityEngine.UIElements.IUIElementsUtility.ProcessEvent (int,intptr,bool&)
+UnityEngine.UIElements.UIEventRegistration:ProcessEvent (int,intptr)
+UnityEngine.UIElements.UIEventRegistration/<>c:<.cctor>b__1_2 (int,intptr)
+UnityEngine.GUIUtility:ProcessEvent (int,intptr,bool&)
+
+[C:\buildslave\unity\build\Runtime/Camera/ImageFilters.cpp line 950]
+
+Invalid pass number (1) for Graphics.Blit (Material "Hidden/Kronnect/Beautify/Beautify" with 1 passes)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Graphics:Blit (UnityEngine.Texture,UnityEngine.RenderTexture,UnityEngine.Material,int)
+BeautifyEffect.Beautify:OnRenderImage (UnityEngine.RenderTexture,UnityEngine.RenderTexture) (at Assets/Plugins/Assembly-CSharp-firstpass/BeautifyEffect/Beautify.cs:5077)
+UnityEditor.EditorGUIUtility:RenderPlayModeViewCamerasInternal (UnityEngine.RenderTexture,int,UnityEngine.Vector2,bool,bool)
+UnityEditor.PlayModeView:RenderView (UnityEngine.Vector2,bool)
+UnityEditor.GameView:OnGUI ()
+UnityEditor.HostView:InvokeOnGUI (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:DrawView (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:OldOnGUI ()
+UnityEngine.UIElements.IMGUIContainer:DoOnGUI (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,bool,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:DoIMGUIRepaint ()
+UnityEngine.UIElements.UIR.RenderChainCommand:ExecuteNonDrawMesh (UnityEngine.UIElements.UIR.DrawParams,single,System.Exception&)
+UnityEngine.UIElements.UIR.UIRenderDevice:EvaluateChain (UnityEngine.UIElements.UIR.RenderChainCommand,UnityEngine.Material,UnityEngine.Material,UnityEngine.Texture,UnityEngine.Texture,UnityEngine.Texture,single,Unity.Collections.NativeSlice`1<UnityEngine.UIElements.UIR.Transform3x4>,Unity.Collections.NativeSlice`1<UnityEngine.Vector4>,UnityEngine.MaterialPropertyBlock,bool,System.Exception&)
+UnityEngine.UIElements.UIR.RenderChain:Render ()
+UnityEngine.UIElements.UIRRepaintUpdater:Update ()
+UnityEngine.UIElements.VisualTreeUpdater:UpdateVisualTreePhase (UnityEngine.UIElements.VisualTreeUpdatePhase)
+UnityEngine.UIElements.Panel:UpdateForRepaint ()
+UnityEngine.UIElements.Panel:Repaint (UnityEngine.Event)
+UnityEngine.UIElements.UIElementsUtility:DoDispatch (UnityEngine.UIElements.BaseVisualElementPanel)
+UnityEngine.UIElements.UIElementsUtility:UnityEngine.UIElements.IUIElementsUtility.ProcessEvent (int,intptr,bool&)
+UnityEngine.UIElements.UIEventRegistration:ProcessEvent (int,intptr)
+UnityEngine.UIElements.UIEventRegistration/<>c:<.cctor>b__1_2 (int,intptr)
+UnityEngine.GUIUtility:ProcessEvent (int,intptr,bool&)
+
+[C:\buildslave\unity\build\Runtime/Camera/ImageFilters.cpp line 950]
+
+Invalid pass number (1) for Graphics.Blit (Material "Hidden/Kronnect/Beautify/Beautify" with 1 passes)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Graphics:Blit (UnityEngine.Texture,UnityEngine.RenderTexture,UnityEngine.Material,int)
+BeautifyEffect.Beautify:OnRenderImage (UnityEngine.RenderTexture,UnityEngine.RenderTexture) (at Assets/Plugins/Assembly-CSharp-firstpass/BeautifyEffect/Beautify.cs:5077)
+UnityEditor.EditorGUIUtility:RenderPlayModeViewCamerasInternal (UnityEngine.RenderTexture,int,UnityEngine.Vector2,bool,bool)
+UnityEditor.PlayModeView:RenderView (UnityEngine.Vector2,bool)
+UnityEditor.GameView:OnGUI ()
+UnityEditor.HostView:InvokeOnGUI (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:DrawView (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:OldOnGUI ()
+UnityEngine.UIElements.IMGUIContainer:DoOnGUI (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,bool,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:DoIMGUIRepaint ()
+UnityEngine.UIElements.UIR.RenderChainCommand:ExecuteNonDrawMesh (UnityEngine.UIElements.UIR.DrawParams,single,System.Exception&)
+UnityEngine.UIElements.UIR.UIRenderDevice:EvaluateChain (UnityEngine.UIElements.UIR.RenderChainCommand,UnityEngine.Material,UnityEngine.Material,UnityEngine.Texture,UnityEngine.Texture,UnityEngine.Texture,single,Unity.Collections.NativeSlice`1<UnityEngine.UIElements.UIR.Transform3x4>,Unity.Collections.NativeSlice`1<UnityEngine.Vector4>,UnityEngine.MaterialPropertyBlock,bool,System.Exception&)
+UnityEngine.UIElements.UIR.RenderChain:Render ()
+UnityEngine.UIElements.UIRRepaintUpdater:Update ()
+UnityEngine.UIElements.VisualTreeUpdater:UpdateVisualTreePhase (UnityEngine.UIElements.VisualTreeUpdatePhase)
+UnityEngine.UIElements.Panel:UpdateForRepaint ()
+UnityEngine.UIElements.Panel:Repaint (UnityEngine.Event)
+UnityEngine.UIElements.UIElementsUtility:DoDispatch (UnityEngine.UIElements.BaseVisualElementPanel)
+UnityEngine.UIElements.UIElementsUtility:UnityEngine.UIElements.IUIElementsUtility.ProcessEvent (int,intptr,bool&)
+UnityEngine.UIElements.UIEventRegistration:ProcessEvent (int,intptr)
+UnityEngine.UIElements.UIEventRegistration/<>c:<.cctor>b__1_2 (int,intptr)
+UnityEngine.GUIUtility:ProcessEvent (int,intptr,bool&)
+
+[C:\buildslave\unity\build\Runtime/Camera/ImageFilters.cpp line 950]
+
+Invalid pass number (1) for Graphics.Blit (Material "Hidden/Kronnect/Beautify/Beautify" with 1 passes)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Graphics:Blit (UnityEngine.Texture,UnityEngine.RenderTexture,UnityEngine.Material,int)
+BeautifyEffect.Beautify:OnRenderImage (UnityEngine.RenderTexture,UnityEngine.RenderTexture) (at Assets/Plugins/Assembly-CSharp-firstpass/BeautifyEffect/Beautify.cs:5077)
+UnityEditor.EditorGUIUtility:RenderPlayModeViewCamerasInternal (UnityEngine.RenderTexture,int,UnityEngine.Vector2,bool,bool)
+UnityEditor.PlayModeView:RenderView (UnityEngine.Vector2,bool)
+UnityEditor.GameView:OnGUI ()
+UnityEditor.HostView:InvokeOnGUI (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:DrawView (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:OldOnGUI ()
+UnityEngine.UIElements.IMGUIContainer:DoOnGUI (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,bool,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:DoIMGUIRepaint ()
+UnityEngine.UIElements.UIR.RenderChainCommand:ExecuteNonDrawMesh (UnityEngine.UIElements.UIR.DrawParams,single,System.Exception&)
+UnityEngine.UIElements.UIR.UIRenderDevice:EvaluateChain (UnityEngine.UIElements.UIR.RenderChainCommand,UnityEngine.Material,UnityEngine.Material,UnityEngine.Texture,UnityEngine.Texture,UnityEngine.Texture,single,Unity.Collections.NativeSlice`1<UnityEngine.UIElements.UIR.Transform3x4>,Unity.Collections.NativeSlice`1<UnityEngine.Vector4>,UnityEngine.MaterialPropertyBlock,bool,System.Exception&)
+UnityEngine.UIElements.UIR.RenderChain:Render ()
+UnityEngine.UIElements.UIRRepaintUpdater:Update ()
+UnityEngine.UIElements.VisualTreeUpdater:UpdateVisualTreePhase (UnityEngine.UIElements.VisualTreeUpdatePhase)
+UnityEngine.UIElements.Panel:UpdateForRepaint ()
+UnityEngine.UIElements.Panel:Repaint (UnityEngine.Event)
+UnityEngine.UIElements.UIElementsUtility:DoDispatch (UnityEngine.UIElements.BaseVisualElementPanel)
+UnityEngine.UIElements.UIElementsUtility:UnityEngine.UIElements.IUIElementsUtility.ProcessEvent (int,intptr,bool&)
+UnityEngine.UIElements.UIEventRegistration:ProcessEvent (int,intptr)
+UnityEngine.UIElements.UIEventRegistration/<>c:<.cctor>b__1_2 (int,intptr)
+UnityEngine.GUIUtility:ProcessEvent (int,intptr,bool&)
+
+[C:\buildslave\unity\build\Runtime/Camera/ImageFilters.cpp line 950]
+
+Invalid pass number (1) for Graphics.Blit (Material "Hidden/Kronnect/Beautify/Beautify" with 1 passes)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Graphics:Blit (UnityEngine.Texture,UnityEngine.RenderTexture,UnityEngine.Material,int)
+BeautifyEffect.Beautify:OnRenderImage (UnityEngine.RenderTexture,UnityEngine.RenderTexture) (at Assets/Plugins/Assembly-CSharp-firstpass/BeautifyEffect/Beautify.cs:5077)
+UnityEditor.EditorGUIUtility:RenderPlayModeViewCamerasInternal (UnityEngine.RenderTexture,int,UnityEngine.Vector2,bool,bool)
+UnityEditor.PlayModeView:RenderView (UnityEngine.Vector2,bool)
+UnityEditor.GameView:OnGUI ()
+UnityEditor.HostView:InvokeOnGUI (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:DrawView (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:OldOnGUI ()
+UnityEngine.UIElements.IMGUIContainer:DoOnGUI (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,bool,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:DoIMGUIRepaint ()
+UnityEngine.UIElements.UIR.RenderChainCommand:ExecuteNonDrawMesh (UnityEngine.UIElements.UIR.DrawParams,single,System.Exception&)
+UnityEngine.UIElements.UIR.UIRenderDevice:EvaluateChain (UnityEngine.UIElements.UIR.RenderChainCommand,UnityEngine.Material,UnityEngine.Material,UnityEngine.Texture,UnityEngine.Texture,UnityEngine.Texture,single,Unity.Collections.NativeSlice`1<UnityEngine.UIElements.UIR.Transform3x4>,Unity.Collections.NativeSlice`1<UnityEngine.Vector4>,UnityEngine.MaterialPropertyBlock,bool,System.Exception&)
+UnityEngine.UIElements.UIR.RenderChain:Render ()
+UnityEngine.UIElements.UIRRepaintUpdater:Update ()
+UnityEngine.UIElements.VisualTreeUpdater:UpdateVisualTreePhase (UnityEngine.UIElements.VisualTreeUpdatePhase)
+UnityEngine.UIElements.Panel:UpdateForRepaint ()
+UnityEngine.UIElements.Panel:Repaint (UnityEngine.Event)
+UnityEngine.UIElements.UIElementsUtility:DoDispatch (UnityEngine.UIElements.BaseVisualElementPanel)
+UnityEngine.UIElements.UIElementsUtility:UnityEngine.UIElements.IUIElementsUtility.ProcessEvent (int,intptr,bool&)
+UnityEngine.UIElements.UIEventRegistration:ProcessEvent (int,intptr)
+UnityEngine.UIElements.UIEventRegistration/<>c:<.cctor>b__1_2 (int,intptr)
+UnityEngine.GUIUtility:ProcessEvent (int,intptr,bool&)
+
+[C:\buildslave\unity\build\Runtime/Camera/ImageFilters.cpp line 950]
+
+Invalid pass number (1) for Graphics.Blit (Material "Hidden/Kronnect/Beautify/Beautify" with 1 passes)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Graphics:Blit (UnityEngine.Texture,UnityEngine.RenderTexture,UnityEngine.Material,int)
+BeautifyEffect.Beautify:OnRenderImage (UnityEngine.RenderTexture,UnityEngine.RenderTexture) (at Assets/Plugins/Assembly-CSharp-firstpass/BeautifyEffect/Beautify.cs:5077)
+UnityEditor.EditorGUIUtility:RenderPlayModeViewCamerasInternal (UnityEngine.RenderTexture,int,UnityEngine.Vector2,bool,bool)
+UnityEditor.PlayModeView:RenderView (UnityEngine.Vector2,bool)
+UnityEditor.GameView:OnGUI ()
+UnityEditor.HostView:InvokeOnGUI (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:DrawView (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:OldOnGUI ()
+UnityEngine.UIElements.IMGUIContainer:DoOnGUI (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,bool,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:DoIMGUIRepaint ()
+UnityEngine.UIElements.UIR.RenderChainCommand:ExecuteNonDrawMesh (UnityEngine.UIElements.UIR.DrawParams,single,System.Exception&)
+UnityEngine.UIElements.UIR.UIRenderDevice:EvaluateChain (UnityEngine.UIElements.UIR.RenderChainCommand,UnityEngine.Material,UnityEngine.Material,UnityEngine.Texture,UnityEngine.Texture,UnityEngine.Texture,single,Unity.Collections.NativeSlice`1<UnityEngine.UIElements.UIR.Transform3x4>,Unity.Collections.NativeSlice`1<UnityEngine.Vector4>,UnityEngine.MaterialPropertyBlock,bool,System.Exception&)
+UnityEngine.UIElements.UIR.RenderChain:Render ()
+UnityEngine.UIElements.UIRRepaintUpdater:Update ()
+UnityEngine.UIElements.VisualTreeUpdater:UpdateVisualTreePhase (UnityEngine.UIElements.VisualTreeUpdatePhase)
+UnityEngine.UIElements.Panel:UpdateForRepaint ()
+UnityEngine.UIElements.Panel:Repaint (UnityEngine.Event)
+UnityEngine.UIElements.UIElementsUtility:DoDispatch (UnityEngine.UIElements.BaseVisualElementPanel)
+UnityEngine.UIElements.UIElementsUtility:UnityEngine.UIElements.IUIElementsUtility.ProcessEvent (int,intptr,bool&)
+UnityEngine.UIElements.UIEventRegistration:ProcessEvent (int,intptr)
+UnityEngine.UIElements.UIEventRegistration/<>c:<.cctor>b__1_2 (int,intptr)
+UnityEngine.GUIUtility:ProcessEvent (int,intptr,bool&)
+
+[C:\buildslave\unity\build\Runtime/Camera/ImageFilters.cpp line 950]
+
+Invalid pass number (1) for Graphics.Blit (Material "Hidden/Kronnect/Beautify/Beautify" with 1 passes)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Graphics:Blit (UnityEngine.Texture,UnityEngine.RenderTexture,UnityEngine.Material,int)
+BeautifyEffect.Beautify:OnRenderImage (UnityEngine.RenderTexture,UnityEngine.RenderTexture) (at Assets/Plugins/Assembly-CSharp-firstpass/BeautifyEffect/Beautify.cs:5077)
+UnityEditor.EditorGUIUtility:RenderPlayModeViewCamerasInternal (UnityEngine.RenderTexture,int,UnityEngine.Vector2,bool,bool)
+UnityEditor.PlayModeView:RenderView (UnityEngine.Vector2,bool)
+UnityEditor.GameView:OnGUI ()
+UnityEditor.HostView:InvokeOnGUI (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:DrawView (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:OldOnGUI ()
+UnityEngine.UIElements.IMGUIContainer:DoOnGUI (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,bool,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:DoIMGUIRepaint ()
+UnityEngine.UIElements.UIR.RenderChainCommand:ExecuteNonDrawMesh (UnityEngine.UIElements.UIR.DrawParams,single,System.Exception&)
+UnityEngine.UIElements.UIR.UIRenderDevice:EvaluateChain (UnityEngine.UIElements.UIR.RenderChainCommand,UnityEngine.Material,UnityEngine.Material,UnityEngine.Texture,UnityEngine.Texture,UnityEngine.Texture,single,Unity.Collections.NativeSlice`1<UnityEngine.UIElements.UIR.Transform3x4>,Unity.Collections.NativeSlice`1<UnityEngine.Vector4>,UnityEngine.MaterialPropertyBlock,bool,System.Exception&)
+UnityEngine.UIElements.UIR.RenderChain:Render ()
+UnityEngine.UIElements.UIRRepaintUpdater:Update ()
+UnityEngine.UIElements.VisualTreeUpdater:UpdateVisualTreePhase (UnityEngine.UIElements.VisualTreeUpdatePhase)
+UnityEngine.UIElements.Panel:UpdateForRepaint ()
+UnityEngine.UIElements.Panel:Repaint (UnityEngine.Event)
+UnityEngine.UIElements.UIElementsUtility:DoDispatch (UnityEngine.UIElements.BaseVisualElementPanel)
+UnityEngine.UIElements.UIElementsUtility:UnityEngine.UIElements.IUIElementsUtility.ProcessEvent (int,intptr,bool&)
+UnityEngine.UIElements.UIEventRegistration:ProcessEvent (int,intptr)
+UnityEngine.UIElements.UIEventRegistration/<>c:<.cctor>b__1_2 (int,intptr)
+UnityEngine.GUIUtility:ProcessEvent (int,intptr,bool&)
+
+[C:\buildslave\unity\build\Runtime/Camera/ImageFilters.cpp line 950]
+
+Invalid pass number (1) for Graphics.Blit (Material "Hidden/Kronnect/Beautify/Beautify" with 1 passes)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Graphics:Blit (UnityEngine.Texture,UnityEngine.RenderTexture,UnityEngine.Material,int)
+BeautifyEffect.Beautify:OnRenderImage (UnityEngine.RenderTexture,UnityEngine.RenderTexture) (at Assets/Plugins/Assembly-CSharp-firstpass/BeautifyEffect/Beautify.cs:5077)
+UnityEditor.EditorGUIUtility:RenderPlayModeViewCamerasInternal (UnityEngine.RenderTexture,int,UnityEngine.Vector2,bool,bool)
+UnityEditor.PlayModeView:RenderView (UnityEngine.Vector2,bool)
+UnityEditor.GameView:OnGUI ()
+UnityEditor.HostView:InvokeOnGUI (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:DrawView (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:OldOnGUI ()
+UnityEngine.UIElements.IMGUIContainer:DoOnGUI (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,bool,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:DoIMGUIRepaint ()
+UnityEngine.UIElements.UIR.RenderChainCommand:ExecuteNonDrawMesh (UnityEngine.UIElements.UIR.DrawParams,single,System.Exception&)
+UnityEngine.UIElements.UIR.UIRenderDevice:EvaluateChain (UnityEngine.UIElements.UIR.RenderChainCommand,UnityEngine.Material,UnityEngine.Material,UnityEngine.Texture,UnityEngine.Texture,UnityEngine.Texture,single,Unity.Collections.NativeSlice`1<UnityEngine.UIElements.UIR.Transform3x4>,Unity.Collections.NativeSlice`1<UnityEngine.Vector4>,UnityEngine.MaterialPropertyBlock,bool,System.Exception&)
+UnityEngine.UIElements.UIR.RenderChain:Render ()
+UnityEngine.UIElements.UIRRepaintUpdater:Update ()
+UnityEngine.UIElements.VisualTreeUpdater:UpdateVisualTreePhase (UnityEngine.UIElements.VisualTreeUpdatePhase)
+UnityEngine.UIElements.Panel:UpdateForRepaint ()
+UnityEngine.UIElements.Panel:Repaint (UnityEngine.Event)
+UnityEngine.UIElements.UIElementsUtility:DoDispatch (UnityEngine.UIElements.BaseVisualElementPanel)
+UnityEngine.UIElements.UIElementsUtility:UnityEngine.UIElements.IUIElementsUtility.ProcessEvent (int,intptr,bool&)
+UnityEngine.UIElements.UIEventRegistration:ProcessEvent (int,intptr)
+UnityEngine.UIElements.UIEventRegistration/<>c:<.cctor>b__1_2 (int,intptr)
+UnityEngine.GUIUtility:ProcessEvent (int,intptr,bool&)
+
+[C:\buildslave\unity\build\Runtime/Camera/ImageFilters.cpp line 950]
+
+Invalid pass number (1) for Graphics.Blit (Material "Hidden/Kronnect/Beautify/Beautify" with 1 passes)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Graphics:Blit (UnityEngine.Texture,UnityEngine.RenderTexture,UnityEngine.Material,int)
+BeautifyEffect.Beautify:OnRenderImage (UnityEngine.RenderTexture,UnityEngine.RenderTexture) (at Assets/Plugins/Assembly-CSharp-firstpass/BeautifyEffect/Beautify.cs:5077)
+UnityEditor.EditorGUIUtility:RenderPlayModeViewCamerasInternal (UnityEngine.RenderTexture,int,UnityEngine.Vector2,bool,bool)
+UnityEditor.PlayModeView:RenderView (UnityEngine.Vector2,bool)
+UnityEditor.GameView:OnGUI ()
+UnityEditor.HostView:InvokeOnGUI (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:DrawView (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:OldOnGUI ()
+UnityEngine.UIElements.IMGUIContainer:DoOnGUI (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,bool,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:DoIMGUIRepaint ()
+UnityEngine.UIElements.UIR.RenderChainCommand:ExecuteNonDrawMesh (UnityEngine.UIElements.UIR.DrawParams,single,System.Exception&)
+UnityEngine.UIElements.UIR.UIRenderDevice:EvaluateChain (UnityEngine.UIElements.UIR.RenderChainCommand,UnityEngine.Material,UnityEngine.Material,UnityEngine.Texture,UnityEngine.Texture,UnityEngine.Texture,single,Unity.Collections.NativeSlice`1<UnityEngine.UIElements.UIR.Transform3x4>,Unity.Collections.NativeSlice`1<UnityEngine.Vector4>,UnityEngine.MaterialPropertyBlock,bool,System.Exception&)
+UnityEngine.UIElements.UIR.RenderChain:Render ()
+UnityEngine.UIElements.UIRRepaintUpdater:Update ()
+UnityEngine.UIElements.VisualTreeUpdater:UpdateVisualTreePhase (UnityEngine.UIElements.VisualTreeUpdatePhase)
+UnityEngine.UIElements.Panel:UpdateForRepaint ()
+UnityEngine.UIElements.Panel:Repaint (UnityEngine.Event)
+UnityEngine.UIElements.UIElementsUtility:DoDispatch (UnityEngine.UIElements.BaseVisualElementPanel)
+UnityEngine.UIElements.UIElementsUtility:UnityEngine.UIElements.IUIElementsUtility.ProcessEvent (int,intptr,bool&)
+UnityEngine.UIElements.UIEventRegistration:ProcessEvent (int,intptr)
+UnityEngine.UIElements.UIEventRegistration/<>c:<.cctor>b__1_2 (int,intptr)
+UnityEngine.GUIUtility:ProcessEvent (int,intptr,bool&)
+
+[C:\buildslave\unity\build\Runtime/Camera/ImageFilters.cpp line 950]
+
+Invalid pass number (1) for Graphics.Blit (Material "Hidden/Kronnect/Beautify/Beautify" with 1 passes)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Graphics:Blit (UnityEngine.Texture,UnityEngine.RenderTexture,UnityEngine.Material,int)
+BeautifyEffect.Beautify:OnRenderImage (UnityEngine.RenderTexture,UnityEngine.RenderTexture) (at Assets/Plugins/Assembly-CSharp-firstpass/BeautifyEffect/Beautify.cs:5077)
+UnityEditor.EditorGUIUtility:RenderPlayModeViewCamerasInternal (UnityEngine.RenderTexture,int,UnityEngine.Vector2,bool,bool)
+UnityEditor.PlayModeView:RenderView (UnityEngine.Vector2,bool)
+UnityEditor.GameView:OnGUI ()
+UnityEditor.HostView:InvokeOnGUI (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:DrawView (UnityEngine.Rect,UnityEngine.Rect)
+UnityEditor.DockArea:OldOnGUI ()
+UnityEngine.UIElements.IMGUIContainer:DoOnGUI (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,bool,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:HandleIMGUIEvent (UnityEngine.Event,UnityEngine.Matrix4x4,UnityEngine.Rect,System.Action,bool)
+UnityEngine.UIElements.IMGUIContainer:DoIMGUIRepaint ()
+UnityEngine.UIElements.UIR.RenderChainCommand:ExecuteNonDrawMesh (UnityEngine.UIElements.UIR.DrawParams,single,System.Exception&)
+UnityEngine.UIElements.UIR.UIRenderDevice:EvaluateChain (UnityEngine.UIElements.UIR.RenderChainCommand,UnityEngine.Material,UnityEngine.Material,UnityEngine.Texture,UnityEngine.Texture,UnityEngine.Texture,single,Unity.Collections.NativeSlice`1<UnityEngine.UIElements.UIR.Transform3x4>,Unity.Collections.NativeSlice`1<UnityEngine.Vector4>,UnityEngine.MaterialPropertyBlock,bool,System.Exception&)
+UnityEngine.UIElements.UIR.RenderChain:Render ()
+UnityEngine.UIElements.UIRRepaintUpdater:Update ()
+UnityEngine.UIElements.VisualTreeUpdater:UpdateVisualTreePhase (UnityEngine.UIElements.VisualTreeUpdatePhase)
+UnityEngine.UIElements.Panel:UpdateForRepaint ()
+UnityEngine.UIElements.Panel:Repaint (UnityEngine.Event)
+UnityEngine.UIElements.UIElementsUtility:DoDispatch (UnityEngine.UIElements.BaseVisualElementPanel)
+UnityEngine.UIElements.UIElementsUtility:UnityEngine.UIElements.IUIElementsUtility.ProcessEvent (int,intptr,bool&)
+UnityEngine.UIElements.UIEventRegistration:ProcessEvent (int,intptr)
+UnityEngine.UIElements.UIEventRegistration/<>c:<.cctor>b__1_2 (int,intptr)
+UnityEngine.GUIUtility:ProcessEvent (int,intptr,bool&)
+
+[C:\buildslave\unity\build\Runtime/Camera/ImageFilters.cpp line 950]
+
+Start importing Assets/Shader/EasyRoads3D_ER Dual Blend UV1.shader using Guid(80885336763f5b2428ce3baf930ba57b) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'c3533f831a30b0bc4c35ce8552e8bcc4') in 0.175236 seconds 
+Start importing Assets/Resources/shaders/blit.shader using Guid(907fee22b7cb84b49a630ef9a5caa8b0) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '5ce7b83f6c87f18e6d72a1c5961b42af') in 0.023603 seconds 
+Start importing Assets/Shader/BTAStandardDSZF.shader using Guid(b0989179de49c4040ba861a03fa86291) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '08cc3c148d291faa0bed314963b20533') in 0.014193 seconds 
+Start importing Assets/Shader/Hidden_MK_Glow_MKGlowSM30.shader using Guid(01e757c34a56f8f4fa9c2fd596b11f6c) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'c05871916c2c9865822903a4f5f075b2') in 0.024984 seconds 
+Start importing Assets/Resources/shaders/screenspacesnowoccluders.shader using Guid(11b00ae35b480e248803567f16af2c08) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'e0410f96358683459c8f169818f868bf') in 0.016753 seconds 
+Start importing Assets/Shader/EasyRoads3D_Terrain_ER Terrain Mesh Tesselation.shader using Guid(5152b83b4c2a23b4f9226f19265e4e58) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '35693add5cd2debdf9926d5e92fd7d30') in 0.161970 seconds 
+Start importing Assets/Shader/EasyRoads3D_Misc_Terrain Mask.shader using Guid(51bebb26f9b77a8478ac66192c2dfa2c) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '0f714facc250e4cb39e401597a604a01') in 0.013994 seconds 
+Start importing Assets/Shader/TextMeshPro_Mobile_Distance Field.shader using Guid(81bdd2410f514f148b591cdae14b21a4) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '7228bf76bb3f18df93dde9fab7ee4001') in 0.014475 seconds 
+Start importing Assets/Shader/Projector_Multiply.shader using Guid(a1478b05ede022b4a882c46ee1c26f45) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'e3e2bfaa871efe14261370dc27067a03') in 0.013491 seconds 
+Start importing Assets/Resources/shaders/copydepthbiased.shader using Guid(c1f5aad3812543f4990060626ff5887e) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '5139553d20f44d49e7b520a89d23f180') in 0.022992 seconds 
+Start importing Assets/Shader/EasyRoads3D_ER Dual Road Blend.shader using Guid(524cf817053a6fc409de3724ced81f52) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'a942d271ea4e53d4a584d863c6e7dc48') in 0.148833 seconds 
+Start importing Assets/Shader/Hidden_Colorful_LensDistortionBlur.shader using Guid(62e62916b5f7a324da7b575cce50e126) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '77cdafe5e84337670151f2ae7a8734a1') in 0.023047 seconds 
+Start importing Assets/Resources/luxwater_debug.shader using Guid(62d8d7cb552e0d949aaf97b71891bf95) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '31c8117fd2789c1f16d6b7272cf1c1dc') in 0.022709 seconds 
+Start importing Assets/Shader/TextMeshPro_Sprite.shader using Guid(b284dba284b97d846a49321ce21522d3) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'c5bdbdcdcbefcc985ad96e9d07a6416a') in 0.013791 seconds 
+Start importing Assets/Shader/EasyRoads3D_ER I Connector Blend.shader using Guid(03490eb3a83925c4f90042c8a67a5d5f) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '1f81d45ff35e9d43319fa95f7708964b') in 0.139360 seconds 
+Start importing Assets/Shader/NatureManufacture Shaders_Trees_Tree_Leaves_Specular.shader using Guid(03d9204248103da48ae61a89aa9a1da3) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '9009d59ed92d7085738385a5ab387eca') in 0.145974 seconds 
+Start importing Assets/Shader/Hidden_Colorful_Letterbox.shader using Guid(13d474bd938e3e041af5180b10f50a59) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'e3b84c7a8e4f1c549e83727461fb16a9') in 0.015482 seconds 
+Start importing Assets/Resources/postvhspro_tape.shader using Guid(63f0c48ee1e200442ac2c7bb1fd6b675) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'd618442c2a9960ee8d24dfc262dca464') in 0.023968 seconds 
+Start importing Assets/Shader/Hidden_BlurEffectConeTap.shader using Guid(63324e5f64f125249af3f8450c4867ef) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'e9f419876969dbafa0a4038dfd543a33') in 0.023253 seconds 
+Start importing Assets/Shader/Hidden_Colorful_TV Vignette.shader using Guid(7302f8371aed57c468993f72c389655e) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '80ce3425ce390fe2a51c9efa3794efea') in 0.016336 seconds 
+Start importing Assets/Shader/FX_Water GrabPass.shader using Guid(731722ac8f1eaaf439af48f3fa5c3d9e) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'a7ca80b481ee99e42572e72b6183597c') in 0.013900 seconds 
+Start importing Assets/Shader/Hidden_Colorful_Grayscale.shader using Guid(9368ceb75a58d224cba723fd928dcb52) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '57ad85f20481ecf9e808f029af2bbb32') in 0.015808 seconds 
+Start importing Assets/Resources/particles/particleblendzbuffer.shader using Guid(c3fc449ad1f04d8448cde3971020d918) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'cbfa1b946bad3d728119193d52689265') in 0.012444 seconds 
+Start importing Assets/Shader/TextMeshPro_Distance Field.shader using Guid(34a0c48003c410d4cbc0dc2710dd75d5) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '8304c91523dd690bc82f58865a6398d0') in 0.015970 seconds 
+Start importing Assets/Resources/shaders/builtindebugviews.shader using Guid(44665c5a3db78884b9857d4e172f4f3b) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'fb9b67b3d9d0dd3691d2eaaa79d305d3') in 0.022474 seconds 
+Start importing Assets/Shader/BlendedDecal.shader using Guid(549795866c2f4294aa73b7104ae5b160) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '0f7a756262ebd48d304f6bdd4583325f') in 0.118902 seconds 
+Start importing Assets/Shader/NatureManufacture Shaders_Standard Metalic Road Material Parallax.shader using Guid(641196624ce35174b923a4ed76df7e3a) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '55100581cc38c1e23fe9d6afd3fd253f') in 0.143815 seconds 
+Start importing Assets/Shader/EasyRoads3D_Transparent_VertexLit-2sided.shader using Guid(9459be4004b16f04ebb02bd03f0a4c47) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '57323b9fe965bbaa332226a340af6413') in 0.122694 seconds 
+Start importing Assets/Shader/EasyRoads3D_Misc_ER Race Track.shader using Guid(d467643852a30c74ea97069f8394712b) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'a6c8ea92ec9c52c00e2a9d410da93ba9') in 0.132007 seconds 
+Start importing Assets/Resources/postvhspro_forth.shader using Guid(35050c9c6c8fa8c4bb5092de096cb675) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '6f1f159b3152e4b456074feadd83f02e') in 0.023970 seconds 
+Start importing Assets/Resources/shaders/copydepth.shader using Guid(4534a5d997a38e74a906e37310614292) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '9100b6a406d54be42f67e23ab465c05c') in 0.024971 seconds 
+Start importing Assets/Shader/Hidden_MK_Glow_MKGlowSM35.shader using Guid(5553213c8fd01f44ba35bb6465990b21) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'dc215388ce9e4d29061d2e81fa41e0ec') in 0.021661 seconds 
+Start importing Assets/Shader/Custom_UVLightReveal.shader using Guid(55793ea6e64036e45b8c74c46291a648) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '1fd1c0f0ae28fe34c149366ad73d57f7') in 0.133152 seconds 
+Start importing Assets/Resources/shaders/motionblur.shader using Guid(a5a28950883721e498f05c3d62f5e694) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '3d402fb4b7026dabec90d4afbf178ba9') in 0.023136 seconds 
+Start importing Assets/Shader/Invisible_InvisibleShadowCaster.shader using Guid(a55da0e167c2c3245a0461b370a230ee) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'cc223b88c1ae15938f78481c556c0175') in 0.012995 seconds 
+Start importing Assets/Shader/Hidden_MK_Glow_MKGlowSM20.shader using Guid(f5a2f4c875cfc1a4aa923b197878b27b) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '3bdc1001191c469a756a367292f93fa4') in 0.024205 seconds 
+Start importing Assets/Resources/shaders/bloom.shader using Guid(464430d0e61d0d544b5d035c53fd5919) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '99278adf2b741923f1445cdd28d2f763') in 0.024825 seconds 
+Start importing Assets/Shader/Hidden_MK_Glow_SelectiveRender.shader using Guid(964d42a14b21e1a4289155efc5433590) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'de8d60b533afa9e686f5d5ef7cf46586') in 0.013940 seconds 
+Start importing Assets/Resources/shaders/leaves/snowytreecreatorleaves.shader using Guid(d6ed6203f5772f241bd1fbb571fa838b) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'ebbe0b74ab567f7839db3d09397a5184') in 0.136682 seconds 
+Start importing Assets/Resources/luxwater_watermask.shader using Guid(37e573cbfec37b540883e26fef20f13c) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'ec9378640d0153f9b4db621ad4f0bb78') in 0.014577 seconds 
+Start importing Assets/Resources/luxwater_blureffectconetaps.shader using Guid(37cdb4d30ba656844bcff1ca6b9574ee) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '8dfe10f65b68f8a2c036ffd643eee1a0') in 0.023803 seconds 
+Start importing Assets/Shader/Hidden_Colorful_Channel Mixer.shader using Guid(47b5b294f29933c46806197d9baa06d6) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '738708b29a222856486184396d392c24') in 0.013907 seconds 
+Start importing Assets/Resources/shaders/eyeadaptation.shader using Guid(573735a7c0bfc6947bb7d37f67c1781b) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '758de8011e3a4703ee8eac6de754e1d1') in 0.022981 seconds 
+Start importing Assets/Shader/NatureManufacture Shaders_Trees_Cross Model Shader.shader using Guid(57e9fe5dff3d7b94a8f8e18680386f5e) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'c028c56dd330d9774aa49ee6b4b93052') in 0.134794 seconds 
+Start importing Assets/Resources/shaders/uber.shader using Guid(577c94796d8cef94faa0f2e9a540d5b7) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'ff1727cd6c8a8d3fb939b75a428ce733') in 0.024463 seconds 
+Start importing Assets/Resources/shaders/leaves/snowytreecreatorleavesoptimized.shader using Guid(77eb37c92062f794d9ef1999915aefc5) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'faf81c75129ef59530ba55569962d5cc') in 0.136589 seconds 
+Start importing Assets/Shader/EasyRoads3D_ER Road Decal.shader using Guid(b7f34780ce7319e4fa8db99ac98d4008) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'e3ed1476a1a7634f734572a7ac5751e4') in 0.126589 seconds 
+Start importing Assets/Resources/shaders/leaves/snowytreecreatorleavesfast.shader using Guid(b7d97142120e3a341afb21806b181685) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '6b5b2013dc488214c1d97331af9d6de3') in 0.133843 seconds 
+Start importing Assets/Resources/shaders/screenspacereflection.shader using Guid(18ca3520dc708284cbfcbfea114cdc99) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'b215875efb82eb885dc4f9d0213fd927') in 0.025079 seconds 
+Start importing Assets/Resources/shaders/fxaa.shader using Guid(883032bc731fb1d46929b597aaae8967) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '089267e8543cc016c0202794b1d9c620') in 0.022200 seconds 
+Start importing Assets/Resources/shaders/lutgen.shader using Guid(b89040b1dd476324891a0c7d937e5dc4) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '4f725fc2e4b5956072ad976ddf33df83') in 0.022988 seconds 
+Start importing Assets/Shader/EasyRoads3D_ER Invisible.shader using Guid(f85430af104993a4da6df054755d52ae) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '4309bef403b3fe3928a06420d607ecaf') in 0.012295 seconds 
+Start importing Assets/Shader/Aura 2_Sprites_Sprite.shader using Guid(192080373b6dc7f4e9776daa19956f01) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '92fe8c737bc7e1ef62c36a1e3c06d6bb') in 0.138409 seconds 
+Start importing Assets/Resources/shaders/beautify.shader using Guid(19aba294fec78ce4c9addf571da12cfa) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'ea821117a9299f2813cf808b00096f9c') in 0.032621 seconds 
+Start importing Assets/Resources/luxwater_debugnormals.shader using Guid(39814a39c50828644a22b081f92b34d7) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'dcbbbdb88f2c6ae0ecf64ce47cfc532f') in 0.023104 seconds 
+Start importing Assets/Shader/Aura 2_Sprites_Sprite Unlit.shader using Guid(49d6445134147444084d31cd8eae628f) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'ea3d060535ec22dc98956a5a2621464d') in 0.138940 seconds 
+Start importing Assets/Resources/shaders/beautifymobile.shader using Guid(69e41abfc2e8bfe44bf1ae56b48913ff) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '83e139298879eab69294107d9a0d599d') in 0.030824 seconds 
+Start importing Assets/Resources/shaders/beautifybasic.shader using Guid(c9201a3539248db41ab323ccca34d03f) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'a3fec27973785fe6dec01ae7c06401f9') in 0.022894 seconds 
+Start importing Assets/Shader/EasyRoads3D_ER Blend UV4.shader using Guid(c9bcecedfeeedff48a20ed1d32d5555d) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '354919a8a30bdc23ff95a992f5dc5e2b') in 0.149923 seconds 
+Start importing Assets/Resources/shaders/depthoffield.shader using Guid(e9b02c78d28992a46a84a2b51730d8e0) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '09974b254b3f3d983d5a2c0c2d1a7c96') in 0.023493 seconds 
+Start importing Assets/Shader/EasyRoads3D_ER Road Transparency.shader using Guid(e9380ad45a59c9a43bb0edb209cd1fb0) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '04de6f4b29fd304662d17e58c3107c65') in 0.120721 seconds 
+Start importing Assets/Shader/Hidden_Colorful_Brightness Contrast Gamma.shader using Guid(e9bf8dcdb8a54354890d37fe330c2a13) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '7279e6bfc77dbe001309cc7344f168ac') in 0.015832 seconds 
+Start importing Assets/Shader/EasyRoads3D_Misc_ER Terrain Shader.shader using Guid(f99015e8c9a2cd743a7b4597cc2e6c3e) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '310d00a37ade81b7ce1117bd972f51ac') in 0.154782 seconds 
+Start importing Assets/Shader/EasyRoads3D_ER Edit Mode Surface.shader using Guid(1ad83c9bcfb56b741b3f72d89867ec43) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'eb575211f89d096cbc229d91568cade4') in 0.109229 seconds 
+Start importing Assets/Shader/Bakery_Skybox.shader using Guid(2a349df0b60b9f24eac0bd3a8e646205) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '448e717a6f66bd9cbe4d30fb5ce6fa4a') in 0.014165 seconds 
+Start importing Assets/Resources/shaders/graingen.shader using Guid(6aa1b7fb2f0a8124ca643d1ea6e9dfe1) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'ecb848c37fe02ab7c15487670c204779') in 0.022143 seconds 
+Start importing Assets/Shader/EasyRoads3D_EasyRoads3D - Standard Unity 2018+.shader using Guid(8a405dc80d368b3439f2c1faadf96d2f) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'c090416de5f1e64300461d19e13ebcd5') in 0.014268 seconds 
+Start importing Assets/Shader/EasyRoads3D_ER Road Decal Splat Blend.shader using Guid(8a1e4fd480f8ae742883ddaad9a88086) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '68f0d5649603f97047266fa161e7e512') in 0.121155 seconds 
+Start importing Assets/Resources/luxwater_underwaterpost.shader using Guid(ca5bada1440928e48aee7843967623bb) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'f4c6bb15f9d6081591fdb4c71a51adc2') in 0.024216 seconds 
+Start importing Assets/Resources/shaders/fog.shader using Guid(ca4f96ed6185b8f4eb4a33705f81708a) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '3246bf0070b5bf3e33c8563c1860a3be') in 0.023493 seconds 
+Start importing Assets/Resources/postvhspro_second.shader using Guid(ea9f4267b5b3adc4080adcb2e55a2def) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'cbc71a6ac0b8bb4ed5b7190a02beb984') in 0.023842 seconds 
+Start importing Assets/Shader/EasyRoads3D_ER Dirt Road Fade In - Out.shader using Guid(0b20da175597cb043aae87ff31b1d505) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '0f8d7e4eefa4d0d17f78a5a71347b5bf') in 0.127161 seconds 
+Start importing Assets/Shader/EasyRoads3D_ER Road Mask Blend.shader using Guid(2b26e411147e1c541bdcb8bf070ea7de) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '11401472a659383b7c826a8653f05585') in 0.135192 seconds 
+Start importing Assets/Shader/EasyRoads3D_Misc_ER Tunnel.shader using Guid(6b97d92aa1d2442409b28b01fc97834e) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'f26c110e3f8efde3f69a09a56caf8914') in 0.139127 seconds 
+Start importing Assets/Shader/Hidden_MK_Glow_MKGlowSM25.shader using Guid(8ba29fcf265f74747b04758e488ff920) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'd16dacfd27a7f66536a1657d50def83d') in 0.022946 seconds 
+Start importing Assets/Shader/Hidden_CameraBloodEffect.shader using Guid(9b6fa5a63b0dd0f4a9935904a7aa5af6) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '343c98032a5c2a835d69ceffb962d9c1') in 0.014422 seconds 
+Start importing Assets/Shader/EasyRoads3D_ER Retaining Wall Blend.shader using Guid(cb56d3542e0ecb2409d1ddaf97aa70cc) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'ae48257a2a0dbc4cb6e2872a702b372d') in 0.132699 seconds 
+Start importing Assets/Shader/Hidden_HBAO.shader using Guid(cb7ecffe4f9b34241b643d3dcbad460c) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'a44366576e0e46ed7b765dc0ca26cdc5') in 0.023758 seconds 
+Start importing Assets/Resources/shaders/screenspacesnow.shader using Guid(0c1dc6e715514b447b19c4a07b99c822) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '631d6b01d0d02a72a4f532cb8186b18c') in 0.021810 seconds 
+Start importing Assets/Resources/shaders/screenspacesnowforward.shader using Guid(3c339d55a843b294fb0eb204be437009) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '51d0be7d36bd7e2885c40faa12dd16ef') in 0.013213 seconds 
+Start importing Assets/Resources/shaders/taa.shader using Guid(4c6ee78ca24ec3845baa05d0a8145ab2) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '2327bc03f67f1e51b5e05bcd7c4b2a13') in 0.021443 seconds 
+Start importing Assets/Shader/NatureManufacture Shaders_Trees_Tree Bark Metalic.shader using Guid(5cfdee71c3efbbd45ae2299a31848063) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '79b019f0bea000fb1a5bd1eac432fe9c') in 0.133494 seconds 
+Start importing Assets/Shader/Bakery_Standard.shader using Guid(5c8ea35575d4c1e418b7ba645093e0e9) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '27db69e580a09c7c75f73f06cdfbe292') in 0.014716 seconds 
+Start importing Assets/Shader/Hidden_MK_Glow_MKGlowSM40.shader using Guid(9c225bb521b6e2a4d98a8659d783c5f5) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '7f30a03ebdbbb667a0c2f0bacd86996d') in 0.022961 seconds 
+Start importing Assets/Shader/NatureManufacture Shaders_Standard Metalic Cross Road Material Parallax.shader using Guid(acb923ef06d8b734b88dac10be9d05b8) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'c4eab682114649915a156ec5414d71f3') in 0.141869 seconds 
+Start importing Assets/Resources/luxwater_watermasknotess.shader using Guid(dcdf82d6ece2eb045b77b4d63020b184) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'f57a1aa97ddfcc6de82a277fdcc91b57') in 0.014230 seconds 
+Start importing Assets/Resources/postvhspro_clear.shader using Guid(3d9b69e79591c5a498bbfe6215902e93) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '4c62419b6497b0868cd75988f2c37a13') in 0.022140 seconds 
+Start importing Assets/Shader/Hidden_Colorful_Chromatic Aberration.shader using Guid(bd66f57dba67d0e48a0c0d9ef185c543) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '2f82dccbfe85d7b79496421c5eb32066') in 0.014295 seconds 
+Start importing Assets/Shader/Hidden_VLB_BuiltIn_SinglePass.shader using Guid(bd598b00d1a3eca4cb88a3eb5e923c0d) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'c102ca3b70e55020e43c47c4b9d8521e') in 0.012279 seconds 
+Start importing Assets/Resources/luxwater_copydepth.shader using Guid(bdcc8da1f3c730f4e8d433a175fc56f6) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '81ca47975b10447f04c1c140dd261314') in 0.013218 seconds 
+Start importing Assets/Shader/Custom_UIBlur.shader using Guid(fd6fa8190933c714997b8f147dbbea4a) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'd4be166d23c4dd626fdd0ab49c33b3ed') in 0.015071 seconds 
+Start importing Assets/Shader/EasyRoads3D_ER Road.shader using Guid(2ea6d2b9669c8384087c45b97a39ebf6) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'c604c2361ae1a8480012ac0b626cab76') in 0.132819 seconds 
+Start importing Assets/Resources/postvhspro_first.shader using Guid(3e47674f1f843f744ac4f1d538090e47) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '88791428b7df0152fefb41ae5528419b') in 0.024366 seconds 
+Start importing Assets/Shader/Hidden_Colorful_Kuwahara.shader using Guid(4eaf19757b6cc6b488600bb92fbc0891) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'cece12f8b75a20bbebd985a34d24c1f4') in 0.024028 seconds 
+Start importing Assets/Shader/Transparent_VertexLit-2sided.shader using Guid(7e41acb8fbccbc0458a62b3c90f64e4b) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '4449465d1cc426c56433db760d24a2b7') in 0.121021 seconds 
+Start importing Assets/Shader/UVFree_StandardMetallic_Single-Texture.shader using Guid(8ea32766ae32da44eb7d3f07abaa8dea) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'c6c1b059a5ec66a61108abac49d2408f') in 0.160411 seconds 
+Start importing Assets/Resources/shaders/leaves/snowytreecreatorleavesrendertex.shader using Guid(8e7893d8f3f329a44a42bd7ee46d8545) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '334b7bbfc974f7f931978a4ad5eb59ca') in 0.134469 seconds 
+Start importing Assets/Resources/postvhspro_third.shader using Guid(ae94c4c682d465141a564d3228ecb5f5) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '61b0573927ab77710d532bc1f12faa69') in 0.022860 seconds 
+Start importing Assets/Shader/Hidden_Colorful_Double Vision.shader using Guid(ae69885498c3c7f4d9bcbe208498bf20) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'c57b91f4d680256ae64b0cc8941a505e') in 0.014708 seconds 
+Start importing Assets/Shader/EasyRoads3D_Terrain_Road Splat 4 UV4.shader using Guid(be80c3989ee4c824699a0887e520dc13) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '869ae03570674f67e9e2e5eef190188a') in 0.158211 seconds 
+Start importing Assets/Shader/EasyRoads3D_Rock Blend.shader using Guid(bea98808a7a2c06478e64f5e17fb8ef4) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '23328c509c22a3a15c9757960b292678') in 0.143782 seconds 
+Start importing Assets/Shader/RCCSkidmarks.shader using Guid(ce03e3f3a52a4234ba126ca1af3de915) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '7a14b75fd8b8e9134274588dd996bdb5') in 0.114549 seconds 
+Start importing Assets/Resources/shaders/leaves/snowytreecreatorleavesfastoptimized.shader using Guid(1f1b3854edd54144fab392664653eb97) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'ceba7909b3e73b89e2952473e5afb7dc') in 0.134939 seconds 
+Start importing Assets/Shader/Hidden_Colorful_Gaussian Blur.shader using Guid(cfc74e19d2dc0fb488627f7a359093eb) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '30eacddbe957bccb7a227c9ad261cea1') in 0.023700 seconds 
+Start importing Assets/Shader/EasyRoads3D_ER Road Detail.shader using Guid(cfc95162ab83958449e4abfea95fa5ea) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'f317d4a39ed8a73359eac83078e3191c') in 0.138062 seconds 
+Start importing Assets/Resources/shaders/ambientocclusion.shader using Guid(df4803e1b9c8b704a8c99b406bdf7b66) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '2b74bd01eb2cda4790bb8dfed28b5beb') in 0.024360 seconds 
+Start importing Assets/Shader/Hidden_Colorful_Glitch.shader using Guid(ef19e4af7c14d1f4a8b05b8ad321a1ad) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '51c1e8838b8e1b4d6f29bfc3a0846b27') in 0.023289 seconds 
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.07 seconds
+Shader warning in 'Custom/UIBlur': Keyword UNITY_UI_CLIP_RECT declared as global and local. It will be treated as local keyword.
+Refreshing native plugins compatible for Editor in 0.74 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Refresh completed in 9.359737 seconds.
+RefreshInfo: RefreshV2(AllowForceSynchronousImport) scanfilter: 
+RefreshProfiler: Total: 9359.629ms
+	InvokeBeforeRefreshCallbacks: 1.232ms
+	ApplyChangesToAssetFolders: 0.039ms
+	Scan: 208.142ms
+	OnSourceAssetsModified: 1.984ms
+	InitializeImportedAssetsSnapshot: 9.296ms
+	GetAllGuidsForCategorization: 0.247ms
+	CategorizeAssets: 3.257ms
+	ImportAndPostprocessOutOfDateAssets: 6757.289ms (15.951ms without children)
+		ImportManagerImport: 6557.207ms (18.912ms without children)
+			ImportInProcess: 6537.843ms
+			UpdateCategorizedAssets: 0.451ms
+		PostProcessAllAssets: 163.914ms
+		ReloadImportedAssets: 0.206ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.739ms
+		InitializingProgressBar: 0.003ms
+		PostProcessAllAssetNotificationsAddChangedAssets: 0.420ms
+		OnDemandSchedulerStart: 0.261ms
+		RestoreLoadedAssetsState: 7.236ms
+	UpdateImportedAssetsSnapshot: 11.353ms
+	ReloadSourceAssets: 2.404ms
+	UnloadImportedAssets: 6.008ms
+	Hotreload: 2364.625ms
+	FixTempGuids: 0.003ms
+	GatherAllCurrentPrimaryArtifactRevisions: 0.323ms
+	UnloadStreamsBegin: 0.273ms
+	LoadedImportedAssetsSnapshotReleaseGCHandles: 0.675ms
+	GetLoadedSourceAssetsSnapshot: 15.705ms
+	PersistCurrentRevisions: 0.904ms
+	UnloadStreamsEnd: 0.664ms
+	Untracked: -13.443ms
+[LAYOUT] About to save layout C:\Users\raypo\Downloads\Output Folder Slop\the closing shift port\ExportedProject\Library/CurrentLayout-default.dwlt
+[LAYOUT] About to save layout C:/Users/raypo/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\default\LastLayout.dwlt
+[Performance] WinEditorMain                                                 :        1 samples, Peak.  1.85 s (1.0x), Avg.  1.85 s, Total. 1.851 s (0.1%)
+[Performance] WinEditorMain.ConfigureCrashHandler                           :        1 samples, Peak.  19.5 us (1.0x), Avg.  19.5 us, Total. 19.50 us (0.0%)
+[Performance] WinEditorMain.CurlRequestInitialize                           :        1 samples, Peak.   359 us (1.0x), Avg.   359 us, Total. 359.3 us (0.0%)
+[Performance] WinEditorMain.SetupLogFile                                    :        1 samples, Peak.  1.90 ms (1.0x), Avg.  1.90 ms, Total. 1.896 ms (0.0%)
+[Performance] WinEditorMain.RunNativeTestsIfRequiredAndExit                 :        1 samples, Peak. 100.0 ns (1.0x), Avg. 100.0 ns, Total. 100.00 ns (0.0%)
+[Performance] WinEditorMain.Licensing                                       :        1 samples, Peak.  1.79 s (1.0x), Avg.  1.79 s, Total. 1.789 s (0.1%)
+[Performance] WinEditorMain.InitializeCrashHandler                          :        1 samples, Peak.  13.4 ms (1.0x), Avg.  13.4 ms, Total. 13.44 ms (0.0%)
+[Performance] WinEditorMain.CreateApplication                               :        1 samples, Peak.  88.0 us (1.0x), Avg.  88.0 us, Total. 88.00 us (0.0%)
+[Performance] Application.InitializeProject                                 :        1 samples, Peak.  4.20 s (1.0x), Avg.  4.20 s, Total. 4.204 s (0.2%)
+[Performance] Application.PackageManager.StartServer                        :        1 samples, Peak.  3.41 ms (1.0x), Avg.  3.41 ms, Total. 3.408 ms (0.0%)
+[Performance] Application.AcquireProjectLock                                :        1 samples, Peak.  3.95 ms (1.0x), Avg.  3.95 ms, Total. 3.952 ms (0.0%)
+[Performance] Application.InitializeEngineNoGraphics                        :        1 samples, Peak.  27.3 ms (1.0x), Avg.  27.3 ms, Total. 27.35 ms (0.0%)
+[Performance] Application.PackageManager.Initialize                         :        1 samples, Peak.   507 ms (1.0x), Avg.   507 ms, Total. 506.5 ms (0.0%)
+[Performance] CurlRequestCheck                                              :       10 samples, Peak.  1.38 ms (9.1x), Avg.   151 us, Total. 1.514 ms (0.0%)
+[Performance] VersionControl.Task.Wait                                      :        2 samples, Peak.  14.7 us (1.6x), Avg.  9.05 us, Total. 18.10 us (0.0%)
+[Performance] Application.EngineGraphics.Initialize                         :        1 samples, Peak.   259 ms (1.0x), Avg.   259 ms, Total. 258.7 ms (0.0%)
+[Performance] Application.GI.Initialize                                     :        1 samples, Peak.  3.26 ms (1.0x), Avg.  3.26 ms, Total. 3.257 ms (0.0%)
+[Performance] Application.LoadAllDefaultResourcesFromEditor                 :        1 samples, Peak.  1.08 ms (1.0x), Avg.  1.08 ms, Total. 1.080 ms (0.0%)
+[Performance] Application.LoadMonoAssemblies                                :        1 samples, Peak.   417 ms (1.0x), Avg.   417 ms, Total. 416.7 ms (0.0%)
+[Performance] RestoreManagedReferences                                      :        3 samples, Peak.   190 ms (2.6x), Avg.  74.1 ms, Total. 222.2 ms (0.0%)
+[Performance] ProcessService.EditorAfterLoadAllAssemblies                   :        3 samples, Peak.   192 us (1.2x), Avg.   164 us, Total. 493.4 us (0.0%)
+[Performance] Application.ReadLicenseInfo                                   :        1 samples, Peak.  11.3 ms (1.0x), Avg.  11.3 ms, Total. 11.26 ms (0.0%)
+[Performance] Application.InitialScriptRefresh                              :        1 samples, Peak.  1.45 s (1.0x), Avg.  1.45 s, Total. 1.446 s (0.1%)
+[Performance] Compiling Scripts                                             :        1 samples, Peak.  14.5 ms (1.0x), Avg.  14.5 ms, Total. 14.53 ms (0.0%)
+[Performance] Application.AssetDatabase.Refresh                             :        1 samples, Peak.   129 ms (1.0x), Avg.   129 ms, Total. 128.8 ms (0.0%)
+[Performance] AssetDatabase.Refresh                                         :        4 samples, Peak.  9.36 s (3.9x), Avg.  2.40 s, Total. 9.581 s (0.4%)
+[Performance] PresetManagerPostProcessor.OnPreprocessAsset                  :      108 samples, Peak.   214 us (16.6x), Avg.  12.9 us, Total. 1.397 ms (0.0%)
+[Performance] CancelSplashScreenOnAssetChange.OnPreprocessAsset             :      108 samples, Peak.   262 us (57.5x), Avg.  4.55 us, Total. 491.8 us (0.0%)
+[Performance] AssetDatabase.ImportAssets                                    :        2 samples, Peak.  1.10 us (1.4x), Avg.   800 ns, Total. 1.600 us (0.0%)
+[Performance] AudioMixerPostprocessor.OnPostprocessAllAssets                :        4 samples, Peak.  2.04 ms (2.5x), Avg.   828 us, Total. 3.313 ms (0.0%)
+[Performance] RetainedMode.OnPostprocessAllAssets                           :        2 samples, Peak.  2.79 ms (1.8x), Avg.  1.53 ms, Total. 3.060 ms (0.0%)
+[Performance] EditorAtlasMonitorInjector.OnPostprocessAllAssets             :        2 samples, Peak.   432 us (1.5x), Avg.   287 us, Total. 573.1 us (0.0%)
+[Performance] AssetEvents.OnPostprocessAllAssets                            :        4 samples, Peak.  3.56 ms (3.4x), Avg.  1.05 ms, Total. 4.198 ms (0.0%)
+[Performance] ModelImporterPostProcessor.OnPostprocessAllAssets             :        2 samples, Peak.  22.2 ms (2.0x), Avg.  11.3 ms, Total. 22.67 ms (0.0%)
+[Performance] StyleCatalogPostProcessor.OnPostprocessAllAssets              :        2 samples, Peak.  71.2 ms (2.0x), Avg.  36.3 ms, Total. 72.61 ms (0.0%)
+[Performance] BuildCatalog                                                  :        2 samples, Peak.  70.6 ms (1.1x), Avg.  61.4 ms, Total. 122.8 ms (0.0%)
+[Performance] Application.ImportAssetsWithMismatchingAssetImporterVersion   :        1 samples, Peak.  60.2 ms (1.0x), Avg.  60.2 ms, Total. 60.16 ms (0.0%)
+[Performance] Application.SyncCurrentColorSpace                             :        1 samples, Peak.  87.4 ms (1.0x), Avg.  87.4 ms, Total. 87.38 ms (0.0%)
+[Performance] Application.OnUsbDevicesChanged                               :        1 samples, Peak.  49.8 ms (1.0x), Avg.  49.8 ms, Total. 49.82 ms (0.0%)
+[Performance] Application.AssetInstanceCacheUpdate                          :        1 samples, Peak.   300 ns (1.0x), Avg.   300 ns, Total. 300.0 ns (0.0%)
+[Performance] Application.UnityExtensions.Initialize                        :        1 samples, Peak.  1.09 ms (1.0x), Avg.  1.09 ms, Total. 1.092 ms (0.0%)
+[Performance] Application.InitializeManagedCompilationPipeline              :        1 samples, Peak.  17.8 ms (1.0x), Avg.  17.8 ms, Total. 17.75 ms (0.0%)
+[Performance] Application.ExecuteStartups                                   :        1 samples, Peak.  43.8 ms (1.0x), Avg.  43.8 ms, Total. 43.82 ms (0.0%)
+[Performance] Gizmo.RebuildRenderers                                        :        3 samples, Peak.  40.5 ms (2.9x), Avg.  14.0 ms, Total. 42.15 ms (0.0%)
+[Performance] Gizmo.AddGizmoRenderers                                       :      144 samples, Peak.   888 us (40.9x), Avg.  21.7 us, Total. 3.131 ms (0.0%)
+[Performance] Application.InitializeMenu                                    :        1 samples, Peak.   109 ms (1.0x), Avg.   109 ms, Total. 108.7 ms (0.0%)
+[Performance] UpdateAllMenus                                                :       51 samples, Peak.   107 ms (26.0x), Avg.  4.10 ms, Total. 209.0 ms (0.0%)
+[Performance] Application.editorInitializingProject                         :        1 samples, Peak.  75.7 ms (1.0x), Avg.  75.7 ms, Total. 75.67 ms (0.0%)
+[Performance] Application.FinishLoadingProject                              :        1 samples, Peak.  2.96 s (1.0x), Avg.  2.96 s, Total. 2.957 s (0.1%)
+[Performance] Application.RestoreLastOpenedScenes                           :        1 samples, Peak.  2.80 s (1.0x), Avg.  2.80 s, Total. 2.796 s (0.1%)
+[Performance] Inspector.InitOrRebuild                                       :        2 samples, Peak.  2.84 ms (1.7x), Avg.  1.67 ms, Total. 3.337 ms (0.0%)
+[Performance] Application.InvokeFinishedLoadingProject                      :        1 samples, Peak.  7.03 ms (1.0x), Avg.  7.03 ms, Total. 7.033 ms (0.0%)
+[Performance] ProcessService.OnProjectLoaded                                :        1 samples, Peak.  25.8 us (1.0x), Avg.  25.8 us, Total. 25.80 us (0.0%)
+[Performance] Application.InvokeProjectWasLoaded                            :        1 samples, Peak.   880 us (1.0x), Avg.   880 us, Total. 879.8 us (0.0%)
+[Performance] Application.Message                                           :   155964 samples, Peak.   413 ms (47794.7x), Avg.  8.65 us, Total. 1.349 s (0.1%)
+[Performance] Application.Message.Timer                                     :       36 samples, Peak.  82.0 us (4.2x), Avg.  19.4 us, Total. 697.3 us (0.0%)
+[Performance] Application.Message.WM_00060                                  :       20 samples, Peak.  1.90 us (2.9x), Avg.   660 ns, Total. 13.20 us (0.0%)
+[Performance] Application.Message.WM_0031F                                  :        1 samples, Peak.  4.70 us (1.0x), Avg.  4.70 us, Total. 4.700 us (0.0%)
+[Performance] Application.Message.WM_0C0DD                                  :        1 samples, Peak.   400 ns (1.0x), Avg.   400 ns, Total. 400.0 ns (0.0%)
+[Performance] Application.Message.Paint                                     :       84 samples, Peak.   412 ms (81.6x), Avg.  5.05 ms, Total. 424.1 ms (0.0%)
+[Performance] SceneHierarchyWindow.Paint                                    :      763 samples, Peak.   212 ms (207.7x), Avg.  1.02 ms, Total. 779.6 ms (0.0%)
+[Performance] SceneHierarchyWindow.Repaint                                  :      763 samples, Peak.   211 ms (212.5x), Avg.   994 us, Total. 758.7 ms (0.0%)
+[Performance] RefreshSkin                                                   :        2 samples, Peak.  89.8 ms (1.8x), Avg.  48.6 ms, Total. 97.17 ms (0.0%)
+[Performance] SceneHierarchyWindow.OnGUI.Layout                             :      767 samples, Peak.  17.5 ms (189.4x), Avg.  92.6 us, Total. 71.03 ms (0.0%)
+[Performance] SceneHierarchyWindow.OnGUI.repaint                            :      763 samples, Peak.  4.52 ms (28.8x), Avg.   157 us, Total. 119.9 ms (0.0%)
+[Performance] SceneVisibilityState.IsFlagSetInParents                       :     5155 samples, Peak.  3.30 us (6.1x), Avg.   543 ns, Total. 2.801 ms (0.0%)
+[Performance] SceneVisibilityState.HasData                                  :     3058 samples, Peak.   200 ns (3.2x), Avg.  62.3 ns, Total. 190.5 us (0.0%)
+[Performance] Toolbar.Paint                                                 :       20 samples, Peak.  23.4 ms (10.2x), Avg.  2.30 ms, Total. 45.91 ms (0.0%)
+[Performance] Toolbar.Repaint                                               :       20 samples, Peak.  23.4 ms (11.8x), Avg.  1.98 ms, Total. 39.54 ms (0.0%)
+[Performance] ProjectBrowser.Paint                                          :       85 samples, Peak.  74.7 ms (23.9x), Avg.  3.13 ms, Total. 266.1 ms (0.0%)
+[Performance] ProjectBrowser.Repaint                                        :       85 samples, Peak.  74.6 ms (24.5x), Avg.  3.05 ms, Total. 259.5 ms (0.0%)
+[Performance] ProjectBrowser.OnGUI.Layout                                   :       90 samples, Peak.  64.1 ms (62.9x), Avg.  1.02 ms, Total. 91.70 ms (0.0%)
+[Performance] ProjectBrowser.OnGUI.repaint                                  :       85 samples, Peak.  6.07 ms (7.7x), Avg.   783 us, Total. 66.58 ms (0.0%)
+[Performance] AppStatusBar.Paint                                            :       55 samples, Peak.  11.5 ms (14.1x), Avg.   820 us, Total. 45.09 ms (0.0%)
+[Performance] AppStatusBar.Repaint                                          :       55 samples, Peak.  11.5 ms (19.5x), Avg.   588 us, Total. 32.37 ms (0.0%)
+[Performance] InspectorWindow.Paint                                         :       47 samples, Peak.  18.3 ms (9.8x), Avg.  1.86 ms, Total. 87.65 ms (0.0%)
+[Performance] InspectorWindow.Repaint                                       :       47 samples, Peak.  18.2 ms (10.5x), Avg.  1.73 ms, Total. 81.49 ms (0.0%)
+[Performance] InspectorWindow.OnGUI.Layout                                  :       81 samples, Peak.  1.96 ms (78.9x), Avg.  24.9 us, Total. 2.015 ms (0.0%)
+[Performance] InspectorWindow.OnGUI.repaint                                 :       47 samples, Peak.   500 ns (3.0x), Avg.   166 ns, Total. 7.800 us (0.0%)
+[Performance] SceneView.Paint                                               :       10 samples, Peak.  68.3 ms (8.1x), Avg.  8.46 ms, Total. 84.61 ms (0.0%)
+[Performance] SceneView.Repaint                                             :       10 samples, Peak.  68.3 ms (8.3x), Avg.  8.23 ms, Total. 82.33 ms (0.0%)
+[Performance] SceneView.OnGUI.Layout                                        :       12 samples, Peak.  29.5 ms (11.4x), Avg.  2.59 ms, Total. 31.02 ms (0.0%)
+[Performance] SceneView.OnGUI.repaint                                       :       10 samples, Peak.  34.4 ms (7.6x), Avg.  4.50 ms, Total. 45.00 ms (0.0%)
+[Performance] GizmoManager.DrawGizmos                                       :       20 samples, Peak.  2.36 ms (11.6x), Avg.   205 us, Total. 4.094 ms (0.0%)
+[Performance] GizmoManager.RecalculateGizmosIfDirty                         :        2 samples, Peak.   225 us (1.5x), Avg.   146 us, Total. 292.9 us (0.0%)
+[Performance] GizmoManager.RecalculateGizmos                                :        2 samples, Peak.   205 us (1.6x), Avg.   130 us, Total. 259.3 us (0.0%)
+[Performance] Application.Message.MouseMove                                 :      868 samples, Peak.  2.25 ms (13.9x), Avg.   162 us, Total. 140.5 ms (0.0%)
+[Performance] SceneView.Ignore                                              :        9 samples, Peak.   800 ns (1.4x), Avg.   578 ns, Total. 5.200 us (0.0%)
+[Performance] Application.Tick                                              :   155964 samples, Peak.  11.8 s (844.9x), Avg.  14.0 ms, Total. 2.181 ks (97.1%)
+[Performance] CheckLicensingClient                                          :      443 samples, Peak.  22.1 us (1.6x), Avg.  13.9 us, Total. 6.148 ms (0.0%)
+[Performance] Application.TickVersionControl                                :   155964 samples, Peak.  85.8 us (123.6x), Avg.   694 ns, Total. 108.2 ms (0.0%)
+[Performance] MonoCompiler.Tick                                             :    10592 samples, Peak.   446 us (90.4x), Avg.  4.94 us, Total. 52.29 ms (0.0%)
+[Performance] UnityConnect.Tick                                             :      859 samples, Peak.  1.52 ms (374.2x), Avg.  4.06 us, Total. 3.484 ms (0.0%)
+[Performance] UnityConnect.PollInfo                                         :        9 samples, Peak.   700 ns (1.9x), Avg.   378 ns, Total. 3.400 us (0.0%)
+[Performance] Collab.Tick                                                   :      859 samples, Peak.   323 us (242.6x), Avg.  1.33 us, Total. 1.145 ms (0.0%)
+[Performance] CurlRequest.Tick                                              :    20293 samples, Peak.   659 us (782.4x), Avg.   843 ns, Total. 17.10 ms (0.0%)
+[Performance] WebSocketClient.Tick                                          :    20293 samples, Peak.   135 us (187.7x), Avg.   721 ns, Total. 14.64 ms (0.0%)
+[Performance] AssetDatabase.Tick                                            :    20293 samples, Peak.   138 us (791.6x), Avg.   174 ns, Total. 3.533 ms (0.0%)
+[Performance] SceneBackgroundTask.Tick                                      :    13925 samples, Peak.  11.5 us (57.0x), Avg.   202 ns, Total. 2.809 ms (0.0%)
+[Performance] Scheduler.Tick                                                :   134218 samples, Peak.  2.68 ms (413.3x), Avg.  6.48 us, Total. 870.2 ms (0.0%)
+[Performance] RepaintAllProfilerWindows                                     :     4352 samples, Peak.   139 us (135.9x), Avg.  1.03 us, Total. 4.466 ms (0.0%)
+[Performance] PlayerUpdates.Tick                                            :    37384 samples, Peak.   112 us (6.1x), Avg.  18.4 us, Total. 688.9 ms (0.0%)
+[Performance] Application.TickGlobalCallbacks                               :   155964 samples, Peak.   113 ms (9565.7x), Avg.  11.8 us, Total. 1.843 s (0.1%)
+[Performance] CoreBusinessMetrics.Tick                                      :        1 samples, Peak.   133 us (1.0x), Avg.   133 us, Total. 132.6 us (0.0%)
+[Performance] EditorAnalytics.Tick                                          :     8552 samples, Peak.  84.5 us (33.0x), Avg.  2.56 us, Total. 21.90 ms (0.0%)
+[Performance] GI.Tick                                                       :      859 samples, Peak.   299 us (20.9x), Avg.  14.3 us, Total. 12.30 ms (0.0%)
+[Performance] Video.Update                                                  :   155964 samples, Peak.  36.4 us (160.0x), Avg.   227 ns, Total. 35.47 ms (0.0%)
+[Performance] UnitySynchronization.ExecuteTasks                             :      859 samples, Peak.   459 us (235.9x), Avg.  1.95 us, Total. 1.671 ms (0.0%)
+[Performance] Application.TickPreloadManager                                :    13169 samples, Peak.  20.7 us (6.1x), Avg.  3.37 us, Total. 44.38 ms (0.0%)
+[Performance] Application.TickProgress                                      :   155964 samples, Peak.   515 us (1386.3x), Avg.   371 ns, Total. 57.90 ms (0.0%)
+[Performance] Application.TickSceneTracker                                  :   155964 samples, Peak.  9.45 ms (2068.3x), Avg.  4.57 us, Total. 712.7 ms (0.0%)
+[Performance] EditorApplication.update                                      :   155964 samples, Peak.  9.44 ms (3491.8x), Avg.  2.70 us, Total. 421.8 ms (0.0%)
+[Performance] ConsoleLog.Tick                                               :    10593 samples, Peak.  51.2 us (26.5x), Avg.  1.93 us, Total. 20.45 ms (0.0%)
+[Performance] HierarchyWindow.Tick                                          :    13927 samples, Peak.   327 us (108.2x), Avg.  3.02 us, Total. 42.05 ms (0.0%)
+[Performance] Inspector.Tick                                                :    13927 samples, Peak.  10.2 ms (263.8x), Avg.  38.7 us, Total. 539.5 ms (0.0%)
+[Performance] Tooltip.Tick                                                  :    37337 samples, Peak.  2.86 ms (3903.8x), Avg.   734 ns, Total. 27.40 ms (0.0%)
+[Performance] Application.RequestRepaintForPanels                           :   155964 samples, Peak.   323 us (367.7x), Avg.   878 ns, Total. 137.0 ms (0.0%)
+[Performance] Application.UpdateScene                                       :   155964 samples, Peak.  11.8 s (847.9x), Avg.  13.9 ms, Total. 2.173 ks (96.7%)
+[Performance] GUIView.RepaintAll.PlayerLoopController                       :   142802 samples, Peak.   185 ms (95.6x), Avg.  1.94 ms, Total. 276.7 s (12.3%)
+[Performance] Application.UpdateTextureStreaming                            :    13169 samples, Peak.   102 us (211.9x), Avg.   479 ns, Total. 6.308 ms (0.0%)
+[Performance] Application.UpdateVideoTextures                               :    13169 samples, Peak.   800 ns (8.8x), Avg.  91.2 ns, Total. 1.201 ms (0.0%)
+[Performance] PackageImporter.Tick                                          :    10591 samples, Peak.  7.30 us (11.7x), Avg.   624 ns, Total. 6.609 ms (0.0%)
+[Performance] InspectorBackground.Tick                                      :    13919 samples, Peak.  34.7 us (87.5x), Avg.   397 ns, Total. 5.523 ms (0.0%)
+[Performance] Application.ChangeLayoutIfNeeded                              :   155964 samples, Peak.   141 us (823.8x), Avg.   171 ns, Total. 26.73 ms (0.0%)
+[Performance] AsyncReadManager.ForceCloseFiles                              :     2196 samples, Peak.   195 us (151.0x), Avg.  1.29 us, Total. 2.828 ms (0.0%)
+[Performance] Application.Message.MouseHover                                :       24 samples, Peak.  6.56 ms (13.1x), Avg.   500 us, Total. 12.00 ms (0.0%)
+[Performance] SceneView.MouseEnterWindow                                    :        1 samples, Peak.  6.54 ms (1.0x), Avg.  6.54 ms, Total. 6.544 ms (0.0%)
+[Performance] SceneView.OnGUI.MouseEnterWindow                              :        1 samples, Peak.   453 us (1.0x), Avg.   453 us, Total. 453.1 us (0.0%)
+[Performance] GUIView.RepaintAll.RepaintScene                               :    13163 samples, Peak.  4.08 ms (4084.7x), Avg.   999 ns, Total. 13.15 ms (0.0%)
+[Performance] Application.Idle                                              :    13163 samples, Peak.  4.69 ms (1.4x), Avg.  3.32 ms, Total. 43.73 s (1.9%)
+[Performance] Application.Message.Input                                     :     1675 samples, Peak.  48.4 us (21.3x), Avg.  2.27 us, Total. 3.808 ms (0.0%)
+[Performance] Application.Message.MouseLeave                                :       49 samples, Peak.  2.12 ms (12.1x), Avg.   176 us, Total. 8.632 ms (0.0%)
+[Performance] SceneView.MouseLeaveWindow                                    :        1 samples, Peak.  1.67 ms (1.0x), Avg.  1.67 ms, Total. 1.671 ms (0.0%)
+[Performance] SceneView.OnGUI.MouseLeaveWindow                              :        1 samples, Peak.  50.3 us (1.0x), Avg.  50.3 us, Total. 50.30 us (0.0%)
+[Performance] Toolbar.Ignore                                                :       11 samples, Peak.   500 ns (2.1x), Avg.   236 ns, Total. 2.600 us (0.0%)
+[Performance] Toolbar.MouseEnterWindow                                      :        1 samples, Peak.  87.1 us (1.0x), Avg.  87.1 us, Total. 87.10 us (0.0%)
+[Performance] Application.Message.LeftButtonDown                            :        8 samples, Peak.  5.96 ms (2.2x), Avg.  2.72 ms, Total. 21.76 ms (0.0%)
+[Performance] Toolbar.MouseDown                                             :        1 samples, Peak.  3.90 ms (1.0x), Avg.  3.90 ms, Total. 3.895 ms (0.0%)
+[Performance] Application.Message.LeftButtonUp                              :        8 samples, Peak.  3.51 ms (3.6x), Avg.   973 us, Total. 7.783 ms (0.0%)
+[Performance] Toolbar.MouseUp                                               :        1 samples, Peak.  3.39 ms (1.0x), Avg.  3.39 ms, Total. 3.386 ms (0.0%)
+[Performance] EditorApplication.playModeStateChanged                        :        1 samples, Peak.   746 us (1.0x), Avg.   746 us, Total. 745.8 us (0.0%)
+[Performance] Application.EnterPlayMode                                     :        1 samples, Peak.  1.57 s (1.0x), Avg.  1.57 s, Total. 1.571 s (0.1%)
+[Performance] Application.Reload                                            :        1 samples, Peak.   762 ms (1.0x), Avg.   762 ms, Total. 762.5 ms (0.0%)
+[Performance] GameView.Used                                                 :        1 samples, Peak.  42.1 ms (1.0x), Avg.  42.1 ms, Total. 42.15 ms (0.0%)
+[Performance] GameView.OnGUI.Layout                                         :   142798 samples, Peak.  13.2 ms (210.2x), Avg.  63.0 us, Total. 8.996 s (0.4%)
+[Performance] GameView.OnGUI.Used                                           :       88 samples, Peak.  19.6 us (1.6x), Avg.  11.9 us, Total. 1.047 ms (0.0%)
+[Performance] SceneDataContainer.TransformHierarchyChangedSetParentCallback :      231 samples, Peak.  4.60 us (3.4x), Avg.  1.36 us, Total. 313.6 us (0.0%)
+[Performance] GameView.Paint                                                :   142797 samples, Peak.   179 ms (93.2x), Avg.  1.92 ms, Total. 274.4 s (12.2%)
+[Performance] GameView.Repaint                                              :   142797 samples, Peak.   179 ms (93.7x), Avg.  1.91 ms, Total. 272.3 s (12.1%)
+[Performance] GameView.OnGUI.repaint                                        :   142797 samples, Peak.   178 ms (108.7x), Avg.  1.64 ms, Total. 234.3 s (10.4%)
+[Performance] Toolbar.MouseLeaveWindow                                      :        4 samples, Peak.  2.08 ms (3.7x), Avg.   560 us, Total. 2.239 ms (0.0%)
+[Performance] GameView.Ignore                                               :      119 samples, Peak.  1000 ns (3.9x), Avg.   256 ns, Total. 30.50 us (0.0%)
+[Performance] GameView.MouseEnterWindow                                     :       13 samples, Peak.  3.26 ms (11.7x), Avg.   279 us, Total. 3.624 ms (0.0%)
+[Performance] GameView.MouseDown                                            :        5 samples, Peak.  3.39 ms (3.2x), Avg.  1.05 ms, Total. 5.231 ms (0.0%)
+[Performance] GameView.OnGUI.mouseDown                                      :        3 samples, Peak.   413 us (2.4x), Avg.   175 us, Total. 525.4 us (0.0%)
+[Performance] GameView.MouseUp                                              :        5 samples, Peak.  1.37 ms (2.3x), Avg.   593 us, Total. 2.966 ms (0.0%)
+[Performance] GameView.OnGUI.mouseUp                                        :        3 samples, Peak.   103 us (1.2x), Avg.  83.9 us, Total. 251.6 us (0.0%)
+[Performance] GameView.MouseLeaveWindow                                     :       23 samples, Peak.   860 us (9.3x), Avg.  92.3 us, Total. 2.122 ms (0.0%)
+[Performance] ProjectBrowser.MouseMove                                      :      137 samples, Peak.  1.01 ms (18.4x), Avg.  55.1 us, Total. 7.550 ms (0.0%)
+[Performance] ProjectBrowser.MouseLeaveWindow                               :       14 samples, Peak.  79.9 us (1.4x), Avg.  58.6 us, Total. 819.7 us (0.0%)
+[Performance] ProjectBrowser.MouseEnterWindow                               :        6 samples, Peak.  62.2 us (1.3x), Avg.  46.1 us, Total. 276.6 us (0.0%)
+[Performance] AppStatusBar.Ignore                                           :        2 samples, Peak.   700 ns (2.0x), Avg.   350 ns, Total. 700.0 ns (0.0%)
+[Performance] AppStatusBar.MouseMove                                        :        3 samples, Peak.  78.7 us (1.3x), Avg.  58.6 us, Total. 175.8 us (0.0%)
+[Performance] AppStatusBar.MouseLeaveWindow                                 :        3 samples, Peak.  63.0 us (1.3x), Avg.  49.1 us, Total. 147.2 us (0.0%)
+[Performance] GameView.MouseMove                                            :      374 samples, Peak.   125 us (2.6x), Avg.  47.3 us, Total. 17.70 ms (0.0%)
+[Performance] SceneHierarchyWindow.Ignore                                   :        2 samples, Peak. 100.0 ns (1.0x), Avg. 100.0 ns, Total. 200.0 ns (0.0%)
+[Performance] SceneHierarchyWindow.MouseMove                                :       14 samples, Peak.  94.1 us (1.8x), Avg.  50.9 us, Total. 712.2 us (0.0%)
+[Performance] SceneHierarchyWindow.MouseEnterWindow                         :        2 samples, Peak.   789 us (1.6x), Avg.   493 us, Total. 986.4 us (0.0%)
+[Performance] SceneHierarchyWindow.OnGUI.MouseEnterWindow                   :        2 samples, Peak.   651 us (1.9x), Avg.   344 us, Total. 687.3 us (0.0%)
+[Performance] SceneHierarchyWindow.MouseLeaveWindow                         :        2 samples, Peak.   199 us (1.1x), Avg.   181 us, Total. 361.6 us (0.0%)
+[Performance] SceneHierarchyWindow.OnGUI.MouseLeaveWindow                   :        2 samples, Peak.  35.0 us (1.2x), Avg.  29.2 us, Total. 58.50 us (0.0%)
+[Performance] GameView.OnGUI.Ignore                                         :        2 samples, Peak.  60.1 us (1.1x), Avg.  55.6 us, Total. 111.3 us (0.0%)
+[Performance] ProjectBrowser.Ignore                                         :       34 samples, Peak.  1.50 us (3.9x), Avg.   388 ns, Total. 13.20 us (0.0%)
+[Performance] GameView.OnGUI.mouseDrag                                      :        2 samples, Peak.   204 us (1.6x), Avg.   128 us, Total. 256.0 us (0.0%)
+[Performance] Application.Message.NonClientMouseMove                        :       41 samples, Peak.   170 us (16.0x), Avg.  10.6 us, Total. 436.0 us (0.0%)
+[Performance] Application.Message.WM_002A2                                  :        1 samples, Peak.  3.40 us (1.0x), Avg.  3.40 us, Total. 3.400 us (0.0%)
+[Performance] Toolbar.MouseMove                                             :        2 samples, Peak.  77.4 us (1.1x), Avg.  71.9 us, Total. 143.7 us (0.0%)
+[Performance] InspectorWindow.Ignore                                        :        5 samples, Peak.   500 ns (2.1x), Avg.   240 ns, Total. 1.200 us (0.0%)
+[Performance] InspectorWindow.MouseMove                                     :       34 samples, Peak.  1.06 ms (14.2x), Avg.  75.1 us, Total. 2.555 ms (0.0%)
+[Performance] InspectorWindow.MouseLeaveWindow                              :        2 samples, Peak.   233 us (1.6x), Avg.   150 us, Total. 300.5 us (0.0%)
+[Performance] ProjectBrowser.MouseDown                                      :        1 samples, Peak.   908 us (1.0x), Avg.   908 us, Total. 907.7 us (0.0%)
+[Performance] ProjectBrowser.OnGUI.Used                                     :        4 samples, Peak.   234 us (2.2x), Avg.   108 us, Total. 431.3 us (0.0%)
+[Performance] ProjectBrowser.MouseUp                                        :        1 samples, Peak.   294 us (1.0x), Avg.   294 us, Total. 294.4 us (0.0%)
+[Performance] ProjectBrowser.OnGUI.Ignore                                   :        1 samples, Peak.  43.6 us (1.0x), Avg.  43.6 us, Total. 43.60 us (0.0%)
+[Performance] InspectorWindow.MouseEnterWindow                              :        1 samples, Peak.  30.8 us (1.0x), Avg.  30.8 us, Total. 30.80 us (0.0%)
+[Performance] InspectorWindow.MouseDown                                     :        1 samples, Peak.   930 us (1.0x), Avg.   930 us, Total. 930.5 us (0.0%)
+[Performance] InspectorWindow.OnGUI.Used                                    :       33 samples, Peak.   800 ns (1.5x), Avg.   518 ns, Total. 17.10 us (0.0%)
+[Performance] InspectorWindow.MouseUp                                       :        1 samples, Peak.   150 us (1.0x), Avg.   150 us, Total. 149.7 us (0.0%)
+[Performance] InspectorWindow.OnGUI.mouseUp                                 :        1 samples, Peak. 100.0 ns (1.0x), Avg. 100.0 ns, Total. 100.00 ns (0.0%)
+[Performance] Application.Message.KeyDown                                   :        3 samples, Peak.  3.04 ms (2.5x), Avg.  1.23 ms, Total. 3.696 ms (0.0%)
+[Performance] GameView.KeyDown                                              :        5 samples, Peak.   609 us (2.9x), Avg.   211 us, Total. 1.054 ms (0.0%)
+[Performance] GameView.OnGUI.KeyDown                                        :        5 samples, Peak.   210 us (4.2x), Avg.  50.0 us, Total. 249.9 us (0.0%)
+[Performance] Application.Message.Character                                 :        3 samples, Peak.  82.6 us (2.1x), Avg.  39.2 us, Total. 117.5 us (0.0%)
+[Performance] Application.Message.KeyUp                                     :        3 samples, Peak.   518 us (1.8x), Avg.   280 us, Total. 841.2 us (0.0%)
+[Performance] GameView.KeyUp                                                :        3 samples, Peak.   358 us (2.2x), Avg.   164 us, Total. 493.5 us (0.0%)
+[Performance] GameView.OnGUI.keyUp                                          :        3 samples, Peak.  9.70 us (1.0x), Avg.  9.30 us, Total. 27.90 us (0.0%)
+[Performance] Application.Message.WM_00400                                  :        6 samples, Peak.  90.2 us (1.8x), Avg.  51.4 us, Total. 308.5 us (0.0%)
+[Performance] ShaderImporter.Import                                         :      107 samples, Peak.   152 ms (3.2x), Avg.  47.0 ms, Total. 5.025 s (0.2%)
+Start importing Assets/Material/Hidden_postVHSPro_Second.mat using Guid(052e0e435794eb04d9b65126e4cfbc36) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '31bb38d7387c3c56451c3e4e7336aa7f') in 0.012235 seconds 
+Start importing Assets/Material/Hidden_postVHSPro_Second_0.mat using Guid(9b6fea8fbf021f2488fa68f87d3a5752) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'e9f820d1cd9aea7e3653e6adf3b7e710') in 0.005951 seconds 
+Start importing Assets/Mesh/Decal Mesh_1.asset using Guid(96ca8b6068700b64ab5adc90439bb5fa) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'd4ae10749f0e83d0916b02331cdc8c9a') in 0.005665 seconds 
+Start importing Assets/Mesh/Decal Mesh.asset using Guid(78ff0297d5e85474591dd1799962cf57) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'c0168311276ebd2c6b65015f61e3165a') in 0.002012 seconds 
+Refreshing native plugins compatible for Editor in 0.85 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+RefreshInfo: StopAssetImportingV2(NoUpdateAssetOptions) scanfilter: 
+RefreshProfiler: Total: 2007.730ms
+	InvokeBeforeRefreshCallbacks: 0.000ms
+	ApplyChangesToAssetFolders: 0.041ms
+	Scan: 7.104ms
+	OnSourceAssetsModified: 0.055ms
+	InitializeImportedAssetsSnapshot: 7.810ms
+	GetAllGuidsForCategorization: 0.307ms
+	CategorizeAssets: 3.473ms
+	ImportAndPostprocessOutOfDateAssets: 66.395ms (7.916ms without children)
+		ImportManagerImport: 31.615ms (3.702ms without children)
+			ImportInProcess: 27.875ms
+			UpdateCategorizedAssets: 0.039ms
+		PostProcessAllAssets: 9.633ms
+		ReloadImportedAssets: 0.003ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.822ms
+		InitializingProgressBar: 0.004ms
+		PostProcessAllAssetNotificationsAddChangedAssets: 0.337ms
+		OnDemandSchedulerStart: 0.272ms
+		RestoreLoadedAssetsState: 9.080ms
+	UpdateImportedAssetsSnapshot: 6.715ms
+	ReloadSourceAssets: 3.540ms
+	UnloadImportedAssets: 0.555ms
+	Hotreload: 1914.265ms
+	FixTempGuids: 0.004ms
+	GatherAllCurrentPrimaryArtifactRevisions: 0.166ms
+	UnloadStreamsBegin: 0.045ms
+	LoadedImportedAssetsSnapshotReleaseGCHandles: 1.156ms
+	GetLoadedSourceAssetsSnapshot: 16.054ms
+	PersistCurrentRevisions: 0.263ms
+	UnloadStreamsEnd: 0.159ms
+	Untracked: -13.663ms
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+debugger-agent: Unable to listen on 5168
+Checking for leaked weakptr:
+  Found no leaked weakptrs.
+[Package Manager] Server::Kill -- Server was shutdown
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1796328799616,"processId":38420,"allocatedMemory":950664,"memoryLabels":[{"Default":-1292},{"Permanent":384},{"NewDelete":267817},{"Thread":167},{"Manager":3000},{"Texture":152},{"Shader":29104},{"GfxDevice":196744},{"FontEngine":4096},{"Physics":1},{"Serialization":64120},{"BaseObject":-29104},{"File":8462},{"WebCam":72},{"String":106735},{"DynamicArray":119554},{"HashMap":23183},{"Utility":400},{"Curl":3009},{"PoolAlloc":176},{"GI":360},{"VR":1888},{"Secure":288},{"Subsystems":96},{"EditorGui":2056},{"EditorUtility":100728},{"AssetDatabase":7477},{"RestService":304},{"License":6944},{"UnityConnect":28094},{"Collab":779},{"TLS":2958},{"Licensing":1912}]}

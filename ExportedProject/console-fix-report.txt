@@ -1,0 +1,37 @@
+=== 1. MISSING SCRIPTS ===
+  scanned 1101 files for references to prefab components; hits: 0
+SKIP Assets/Resources/BCG_FPSController.prefab: found 0 missing-script components, expected 3
+SKIP Assets/Resources/setup/mainmenu/MENUMANAGER.prefab: found 0 missing-script components, expected 1
+SKIP Assets/Resources/setup/SceneLoader.prefab: found 0 missing-script components, expected 2
+SKIP Assets/Scenes/TCS_MainMenu.unity: found 0 missing-script components, expected 1
+SKIP Assets/Scenes/TCS_MainScene.unity: found 0 missing-script components, expected 5
+
+=== 2. CONVEX COLLIDERS ===
+  hull ok: Assets/Mesh/Body_33_ConvexCollider.asset (121 verts, 238 tris)
+  hull ok: Assets/Mesh/Body_34_ConvexCollider.asset (119 verts, 234 tris)
+  hull ok: Assets/Mesh/Front Bumper_7_ConvexCollider.asset (120 verts, 236 tris)
+  hull ok: Assets/Mesh/Collider_ConvexCollider.asset (122 verts, 240 tris)
+  hull ok: Assets/Mesh/Body_37_ConvexCollider.asset (118 verts, 232 tris)
+  hull ok: Assets/Mesh/Front Bumper_0_ConvexCollider.asset (121 verts, 238 tris)
+  hull ok: Assets/Mesh/Hood_0_ConvexCollider.asset (121 verts, 238 tris)
+  hull ok: Assets/Mesh/Rear Bumper_1_ConvexCollider.asset (120 verts, 236 tris)
+  hull ok: Assets/Mesh/Body_32_ConvexCollider.asset (121 verts, 238 tris)
+  hull ok: Assets/Mesh/Body_31_ConvexCollider.asset (121 verts, 238 tris)
+  hull ok: Assets/Mesh/Body_38_ConvexCollider.asset (121 verts, 238 tris)
+  hull ok: Assets/Mesh/Body_35_ConvexCollider.asset (119 verts, 234 tris)
+  hull ok: Assets/Mesh/Body_40_ConvexCollider.asset (122 verts, 240 tris)
+  hull ok: Assets/Mesh/Hood_2_ConvexCollider.asset (119 verts, 234 tris)
+SKIP Assets/GameObject/Coupe.prefab: 0 colliders matched, expected 1
+SKIP Assets/GameObject/Jeep.prefab: 0 colliders matched, expected 2
+SKIP Assets/GameObject/M3_E36.prefab: 0 colliders matched, expected 1
+SKIP Assets/GameObject/M3_E46.prefab: 0 colliders matched, expected 4
+SKIP Assets/GameObject/Model_Skyline.prefab: 0 colliders matched, expected 1
+SKIP Assets/GameObject/Pickup.prefab: 0 colliders matched, expected 1
+SKIP Assets/GameObject/Sedan.prefab: 0 colliders matched, expected 1
+SKIP Assets/GameObject/Skala.prefab: 0 colliders matched, expected 1
+SKIP Assets/GameObject/T-100.prefab: 0 colliders matched, expected 2
+
+=== 3. DECAL MESH BONE DATA ===
+  meshes with bone indices past their bind poses: 1
+  cleared skin data: Assets/Mesh/Decal Mesh_38.asset
+  1 decal meshes saved

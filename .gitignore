@@ -1,0 +1,39 @@
+# Unity generated folders (matched at any depth: the Unity project root is ExportedProject/)
+Library/
+Temp/
+obj/
+Build/
+Builds/
+Logs/
+UserSettings/
+MemoryCaptures/
+Recordings/
+
+# Unity per-machine / generated project files
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Unity crash / build logs
+sysinfo.txt
+crashlytics-build.properties
+
+# OS and editor junk
+.DS_Store
+Thumbs.db
+.vs/
+.idea/
+.vscode/

@@ -1,0 +1,1 @@
+Shader warning in 'Custom/UIBlur': Keyword UNITY_UI_CLIP_RECT declared as global and local. It will be treated as local keyword.

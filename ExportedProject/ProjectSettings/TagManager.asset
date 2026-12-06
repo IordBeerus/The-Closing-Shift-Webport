@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - water
+  - WaterOverKnee
+  - Interact
+  - WeaponCamera
+  - GameManager
+  - Wood
+  - Carpet
+  - Grab
+  - Flesh
+  - Metal
+  - Water Volume
+  - DynamicObject
+  - Ladder
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Enemy
+  - Icon
+  - PostProcessing
+  - Terra_Vegetation
+  - Terra_Geometry
+  - Player
+  - Target
+  - Weapon
+  - Projectile
+  - PlayerCollisionOnly
+  - Interact
+  - Invisible
+  - InvisibleWall
+  - Examine
+  - Item
+  - RCC
+  - Minimap
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0

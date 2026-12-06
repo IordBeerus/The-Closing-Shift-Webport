@@ -1,0 +1,24 @@
+Replaced 20 compute shader(s). Backups in C:\Users\raypo\Downloads\Output Folder Slop\the closing shift port\ExportedProject\ComputeShaderBackup
+STUB: Assets\ComputeShader\ApplyBlurFilterComputeShader.asset -> ApplyBlurFilterComputeShader.compute  kernels: ApplyBlur
+STUB: Assets\ComputeShader\ApplyDenoisingFilterComputeShader.asset -> ApplyDenoisingFilterComputeShader.compute  kernels: ApplyDenoisingFilter
+STUB: Assets\ComputeShader\AutoExposure.asset -> AutoExposure.compute  kernels: KAutoExposureAvgLuminance_fixed, KAutoExposureAvgLuminance_progressive
+STUB: Assets\ComputeShader\ComputeAccumulationComputeShader.asset -> ComputeAccumulationComputeShader.compute  kernels: AccumulateLighting
+STUB: Assets\ComputeShader\ComputeDataComputeShader.asset -> ComputeDataComputeShader.compute  kernels: ComputeDataBuffer
+STUB: Assets\ComputeShader\ComputeMaximumDepthComputeShader.asset -> ComputeMaximumDepthComputeShader.compute  kernels: ComputeOcclusionTexture
+STUB: Assets\ComputeShader\ComputeVisibleCellsBufferComputeShader.asset -> ComputeVisibleCellsBufferComputeShader.compute  kernels: ComputeVisibleCells, EvaluateDispatchSize
+STUB: Assets\ComputeShader\ExposureHistogram.asset -> ExposureHistogram.compute  kernels: KEyeHistogram, KEyeHistogramClear
+STUB: Assets\ComputeShader\GaussianDownsample.asset -> GaussianDownsample.compute  kernels: KMain
+STUB: Assets\ComputeShader\Histogram.asset -> Histogram.compute  kernels: KHistogramGather, KHistogramClear
+STUB: Assets\ComputeShader\Lut3DBaker.asset -> Lut3DBaker.compute  kernels: KGenLut3D_NoTonemap, KGenLut3D_AcesTonemap, KGenLut3D_NeutralTonemap, KGenLut3D_CustomTonemap
+STUB: Assets\ComputeShader\MultiScaleVODownsample1.asset -> MultiScaleVODownsample1.compute  kernels: MultiScaleVODownsample1, MultiScaleVODownsample1_MSAA
+STUB: Assets\ComputeShader\MultiScaleVODownsample2.asset -> MultiScaleVODownsample2.compute  kernels: MultiScaleVODownsample2, MultiScaleVODownsample2_MSAA
+STUB: Assets\ComputeShader\MultiScaleVORender.asset -> MultiScaleVORender.compute  kernels: MultiScaleVORender, MultiScaleVORender_interleaved, MultiScaleVORender_MSAA, MultiScaleVORender_MSAA_interleaved
+STUB: Assets\ComputeShader\MultiScaleVOUpsample.asset -> MultiScaleVOUpsample.compute  kernels: MultiScaleVOUpSample, MultiScaleVOUpSample_invert, MultiScaleVOUpSample_premin, MultiScaleVOUpSample_blendout, MultiScaleVOUpSample_premin_blendout, MultiScaleVOUpSample_MSAA, MultiScaleVOUpSample_MSAA_invert, MultiScaleVOUpSample_MSAA_premin, MultiScaleVOUpSample_MSAA_blendout, MultiScaleVOUpSample_MSAA_premin_blendout
+STUB: Assets\ComputeShader\RenderLightProbesTextureComputeShader.asset -> RenderLightProbesTextureComputeShader.compute  kernels: RenderlightProbesCoefficientsTexture
+STUB: Assets\ComputeShader\Texture3DLerp.asset -> Texture3DLerp.compute  kernels: KTexture3DLerp, KTexture3DLerpToColor
+STUB: Assets\ComputeShader\Vectorscope.asset -> Vectorscope.compute  kernels: KVectorscopeGather, KVectorscopeClear
+STUB: Assets\ComputeShader\Waveform.asset -> Waveform.compute  kernels: KWaveformGather, KWaveformClear
+STUB: Assets\Resources\shaders\EyeHistogram.asset -> EyeHistogram.compute  kernels: KEyeHistogram
+REF: Assets\MonoBehaviour\PostProcessResources.asset (12 reference(s) updated)
+REF: Assets\Resources\AuraResourcesCollection.asset (7 reference(s) updated)
+REF: Assets\Scenes\TCS_MainMenu.unity (600 reference(s) updated)
